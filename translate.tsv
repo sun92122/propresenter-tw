@@ -187,10 +187,10 @@ APP_REQUIRES_METAL_info	ProPresenter渲染器需要Metal加速才能輸出到螢
 RESOURCE_BUNDLE_CHECK_FAILED_message	ProPresenter 可能無法正常執行	alert message text shown to user when one or more SPM resource bundles cannot be loaded at startup
 RESOURCE_BUNDLE_CHECK_FAILED_info	無法載入某些應用程式資源。請將 ProPresenter 重新安裝到“應用程式”資料夾中。如果問題仍然存在，請嘗試重新下載安裝程式。	alert informative text shown to user when one or more SPM resource bundles cannot be loaded at startup
 		
-SHOW_DIRECTORY_PERMISSION_REQUIRED_message	無法訪問所需檔案	alert message text shown to user when the show directory or a required configuration file cannot be read or modified
+SHOW_DIRECTORY_PERMISSION_REQUIRED_message	無法存取所需檔案	alert message text shown to user when the show directory or a required configuration file cannot be read or modified
 SHOW_DIRECTORY_PERMISSION_REQUIRED_info	ProPresenter 無法讀取或寫入：\n\n%@\n\n請確認該項目未被鎖定，並且您擁有相應的權限。	alert informative text shown to user when the show directory or a required configuration file cannot be read or modified
 		
-VALIDATION_INVALID_TYPE_message	值的型別必須為%@。	Validation error message when the desired type is wrong
+VALIDATION_INVALID_TYPE_message	值的類型必須為%@。	Validation error message when the desired type is wrong
 		
 VALIDATION_INVALID_RANGE_message	值必須大於%@且小於%@。	Validation error message when the value does not fall within the desired range
 		
@@ -689,12 +689,12 @@ UNDO_SLIDE_ELEMENT_BUILD_SET_DELAY_TIME	設定元素漸變延遲時間	Undo titl
 UNDO_SLIDE_BUILD_INSERT	插入漸變	Undo title for when the user inserts a build into the slide
 UNDO_SLIDE_BUILD_REMOVE	移除漸變	Undo title for when the user removes a build from the slide
 UNDO_SLIDE_BUILD_MOVE	移動漸變	Undo title for when the user rearranges a build on the slide
-UNDO_SLIDE_BUILD_SET_START_TYPE	設定開始型別	Undo title for when the user changes the build start type for the slide (as opposed to a build for an element)
+UNDO_SLIDE_BUILD_SET_START_TYPE	設定開始類型	Undo title for when the user changes the build start type for the slide (as opposed to a build for an element)
 UNDO_SLIDE_BUILD_SET_SLIDE_DELAY	設定投影片延遲	Undo title for when the user changes the build delay time for the slide (as opposed to a build delay time for an element)
 UNDO_SLIDE_BUILD_SET_SLIDE_TRANSITION	設定投影片轉場	Undo title for when the user sets a transition for this slide's build
 UNDO_SLIDE_BUILD_IN	設定漸入	Undo title for when the user creates a build in for the slide
 UNDO_SLIDE_BUILD_OUT	設定漸出	Undo title for when the user creates a build out for the slide
-UNDO_SLIDE_TEXT_REVEAL_SET_TYPE	設定文字顯示型別	Undo title for when the user changes how text is shown on the element
+UNDO_SLIDE_TEXT_REVEAL_SET_TYPE	設定文字顯示類型	Undo title for when the user changes how text is shown on the element
 UNDO_SLIDE_TEXT_REVEAL_SET_INDEX	設定來自指標的顯示	Undo title for when the user changes which line of text to start the build-in from. Lines before this "index" are already shown with the element instead of having to build in.
 UNDO_SLIDE_REFLOW_MERGE	合併投影片	Undo title for when the user merges a slide in the reflow editor
 UNDO_SLIDE_REFLOW_BREAK	分隔投影片	Undo title for when the user breaks a slide in the reflow editor
@@ -708,7 +708,7 @@ UNDO_SLIDE_TEXT_SCROLLING_SHOULD_REPEAT	設定是否重複	Undo title for when t
 UNDO_SLIDE_TEXT_SCROLLING_REPEAT_DISTANCE	設定重複距離	Undo title for when the user changes the repeat distance between when the text ends and when it plays again. Only applicable if scrolling text is enabled.
 		
 UNDO_DATA_LINK_VISIBILITY_ENABLED	設定可見性啟用	Undo title for when the user enables a visibility link on an element
-UNDO_DATA_LINK_VISIBILITY_TYPE	設定可見性型別	Undo title for when the user changes what a visibility link is linked to - a video, a timer, or another slide element
+UNDO_DATA_LINK_VISIBILITY_TYPE	設定可見性類型	Undo title for when the user changes what a visibility link is linked to - a video, a timer, or another slide element
 UNDO_DATA_LINK_VISIBILITY_SET_CRITERIA	設定可見性標準	Undo title for when the user changes the criteria (conditions own the criteria) for element visibility - this is generally a reference to another slide element or a timer/video countdown.
 UNDO_DATA_LINK_VISIBILITY_SET_CONDITIONS	設定可見性條件	Undo title for when the user changes the conditions for when an element is visible
 		
@@ -716,7 +716,7 @@ UNDO_DATA_LINK_VISIBILITY_CRITERION	設定元素可見性標準	Undo title for w
 UNDO_DATA_LINK_VISIBILITY_CONDITION_SET_ELEMENT	設定可見性元素條件	Undo title for when the user changes which other slide element is referenced in a visibility link
 UNDO_DATA_LINK_VISIBILITY_CONDITION_SET_TIMER	設定可見計時器條件	Undo title for when the user changes which timer is referenced in a visibility link
 		
-UNDO_DATA_LINK_TEXT_TYPE	設定文字連結型別	Undo title for when the user changes what the text link is getting its text from
+UNDO_DATA_LINK_TEXT_TYPE	設定文字連結類型	Undo title for when the user changes what the text link is getting its text from
 UNDO_DATA_LINK_TEXT_ENABLE	啟用文字連結	Undo title for when the user enables or disables the text link
 UNDO_DATA_LINK_TEXT_SOURCE	設定文字連結源	Undo title for when the user changes which slide (current/next) the linked text should be from
 UNDO_DATA_LINK_TEXT_OPTIONS	設定文字連結選項	Undo title for when the user changes options about where the linked text is coming from - from the current/next slide or the slide notes.
@@ -740,7 +740,7 @@ UNDO_DATA_LINK_TEXT_AUTO_ADVANCE_SOURCE	設定自動換片源	Undo title for whe
 UNDO_DATA_LINK_TEXT_AUTO_ADVANCE_TIMER_FORMAT	設定自動換片時間格式	Undo title for when the user customizes the display format of the auto advance time remaining
 UNDO_DATA_LINK_TEXT_SLIDE_COUNT	設定投影片計數源	Undo title for when the user changes the slide count source
 UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEOS	設定忽略循環影片	Undo title for when the user changes Ignore Looping Videos
-UNDO_DATA_LINK_TEXT_CAPTURE_TEXT_TYPE	設定擷取文字型別	Undo title for when the user changes the capture text type
+UNDO_DATA_LINK_TEXT_CAPTURE_TEXT_TYPE	設定擷取文字類型	Undo title for when the user changes the capture text type
 UNDO_DATA_LINK_TEXT_CAPTURE_TIMER_FORMAT	設定擷取時間格式	Undo title for when the user customizes the display format of the capture elapsed time
 UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_FORMAT	設定影片倒計時格式	Undo title for when the user changes the display format for the time remaining on the currently playing video
 UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_COLOR_TRIGGERS	設定影片倒計時顏色觸發器	Undo title for when the user changes the color triggers for the time value on the video countdown timer
@@ -760,7 +760,7 @@ UNDO_DATA_LINK_TEXT_TICKER_SET_LOOP_DELAY	設定文字播報循環延遲	Undo ti
 UNDO_DATA_LINK_TEXT_TICKER_SET_DELIMITER	設定文字播報分隔符	Undo title for when the user changes the delimiter between items in the text
 UNDO_DATA_LINK_TEXT_TICKER_SET_TEXT	設定播報文字	Undo title for when the user changes the manually input text to be shown in the text ticker
 UNDO_DATA_LINK_TEXT_TICKER_RSS_SET_URL	設定文字播報RSS URL	Undo title for when the user changes the RSS feed's URL which provides data to the text ticker
-UNDO_DATA_LINK_TEXT_TICKER_RSS_SET_CONTENT_TYPE	設定文字播報RSS內容型別	Undo title for when the user changes the way we format data from an RSS feed
+UNDO_DATA_LINK_TEXT_TICKER_RSS_SET_CONTENT_TYPE	設定文字播報RSS內容類型	Undo title for when the user changes the way we format data from an RSS feed
 UNDO_DATA_LINK_TEXT_TICKER_FILE_SET_URL	設定文字播報檔案	Undo title for when the user changes the local file they selected to get text ticker data from
 		
 UNDO_DATA_LINK_TEXT_STAGE_MESSAGE_SHOULD_FLASH	設定舞臺訊息是否閃光	Undo title for when the user enables or disables the stage message flashing on the stage display
@@ -783,11 +783,11 @@ UNDO_DATA_LINK_TEXT_PLAYBACK_MARKER_SET_NAME	設定關聯播放標記名稱	Undo
 		
 UNDO_DATA_LINK_TEXT_PLAYBACK_MARKER_TIME_FORMAT	設定播放標記時間格式	Undo title for when the user customizes the display format of the playback marker time
 		
-UNDO_DATA_LINK_FILL_TYPE	設定填充連結型別	Undo title for when the user changes what type of element fill will be used
+UNDO_DATA_LINK_FILL_TYPE	設定填充連結類型	Undo title for when the user changes what type of element fill will be used
 UNDO_DATA_LINK_FILL_ENABLE	啟用填充連結	Undo title for when the user enables or disables a fill link
 		
 UNDO_DATA_LINK_FILL_PCO_SET_THEME	設定Planning Center直播填充主題	Undo title for when the user changes between light/dark themes for a PCO linked fill
-UNDO_DATA_LINK_FILL_PCO_SET_COUNTDOWN_TYPE	設定Planning Center直播填充倒計時型別	Undo title for when the user changes the countdown timer type in a PCO linked fill
+UNDO_DATA_LINK_FILL_PCO_SET_COUNTDOWN_TYPE	設定Planning Center直播填充倒計時類型	Undo title for when the user changes the countdown timer type in a PCO linked fill
 		
 UNDO_DATA_LINK_FILL_SLIDE_IMAGE_SET_SOURCE	設定關聯的投影片圖片源	Undo title for when the user changes which slide image to show in this linked fill (current or next)
 		
@@ -813,11 +813,11 @@ UNDO_DOCUMENT_CUE_REPLACE_plural	替換提示	Undo title for when the user repla
 		
 UNDO_DOCUMENT_CUE_SET_NAME	設定提示名稱	Undo title for when the user renames a cue
 UNDO_DOCUMENT_CUE_SET_HOTKEY	設定提示熱鍵	Undo title for when the user changes the hotkey on a cue
-UNDO_DOCUMENT_CUE_SET_COMPLETION_TYPE	設定提示完成型別	Undo title for when the user changes the action to take after the cue is completed
+UNDO_DOCUMENT_CUE_SET_COMPLETION_TYPE	設定提示完成類型	Undo title for when the user changes the action to take after the cue is completed
 UNDO_DOCUMENT_CUE_SET_COMPLETION_TIME	設定前往下一個時間	Undo title for when the user changes the time after the completion condition is met when the next cue is completed
 UNDO_DOCUMENT_CUE_SET_COMPLETION_TARGET	設定提示完成目標	Undo title for when the user changes the _next_ cue to be triggered after _this_ cue is completed
 UNDO_DOCUMENT_CUE_SET_COMPLETION_ACTION	設定提示完成動作	Undo title for when the user changes the action that must be completed before the cue is considered completed. This is only used if the completion action type specifies a specific action.
-UNDO_DOCUMENT_CUE_SET_COMPLETION_ACTION_TYPE	設定提示完成動作型別	Undo title for when the user defines the way we determine if the cue is completed
+UNDO_DOCUMENT_CUE_SET_COMPLETION_ACTION_TYPE	設定提示完成動作類型	Undo title for when the user defines the way we determine if the cue is completed
 UNDO_DOCUMENT_CUE_SET_ENABLED	設定提示已啟用	Undo title for when the user enables or disables this cue
 		
 UNDO_DOCUMENT_CUE_ACTION_ADD	新增動作	Undo title for when the user adds an action to a cue
@@ -833,7 +833,7 @@ UNDO_DOCUMENT_CUE_ACTION_DURATION	設定時長	Undo title for when the user chan
 		
 UNDO_DOCUMENT_CUE_ACTION_MEDIA_SET_MEDIA	設定媒體	Undo title for when the user sets the media of a media action to a new media file
 UNDO_DOCUMENT_CUE_ACTION_MEDIA_SET_TRANSITION	設定轉場	Undo title for when the user sets a transition on a media action
-UNDO_DOCUMENT_CUE_ACTION_MEDIA_SET_AUDIO_TYPE	設定音訊型別	Undo title for when the user sets whether an audio file is a song or a sound effect
+UNDO_DOCUMENT_CUE_ACTION_MEDIA_SET_AUDIO_TYPE	設定音訊類型	Undo title for when the user sets whether an audio file is a song or a sound effect
 UNDO_DOCUMENT_CUE_ACTION_MEDIA_SET_LAYER	設定媒體圖層	Undo title for when the user sets the foreground or background layer for an image/video
 		
 UNDO_DOCUMENT_CUE_ACTION_STAGE_SET_IDENTIFICATION	設定舞臺佈局	Undo title for when the user changes the selected stage layout on a stage action
@@ -841,13 +841,13 @@ UNDO_DOCUMENT_CUE_ACTION_STAGE_SET_SCREEN_ASSIGNMENTS	設定螢幕分配	Undo ti
 UNDO_DOCUMENT_CUE_ACTION_STAGE_SET_SLIDE_TARGET	設定投影片目標	Undo title for when the user sets the slides to go to the stage displays, audience displays, or both
 		
 UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_TIMER	設定計時器	Undo title for when the user chooses a timer to be used in a timer action
-UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_ACTION_TYPE	設定計時器動作型別	Undo title for when the user changes whether we start, stop, or reset the timer
+UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_ACTION_TYPE	設定計時器動作類型	Undo title for when the user changes whether we start, stop, or reset the timer
 UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_NO_LIMIT_ON_ELAPSED	設定無限制的計時器	Undo title for when the user allows or disallows an elapsed timer to count up forever
 UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_FROM_TIME	設定起始時間	Undo title for when the user sets the time the timer starts from
 UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_TO_TIME	設定終止時間	Undo title for when the user sets the time the timer counts to
 UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_FORMAT	設定時間格式	Undo title for when the user changes the display format for the timer's value
 UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_MODE	設定計時器模式	Undo title for when the user changes the timer's mode (elapsed time, countdown to time, or countdown)
-UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_ALLOW_OVERRUN	設定計時器允許超時	Undo title for when the user enables or disables the timer's overrun feature, which lets the timer keep counting into a negative value instead of stopping at zero
+UNDO_DOCUMENT_CUE_ACTION_TIMER_SET_ALLOW_OVERRUN	設定計時器允許逾時	Undo title for when the user enables or disables the timer's overrun feature, which lets the timer keep counting into a negative value instead of stopping at zero
 UNDO_DOCUMENT_CUE_ACTION_TIMER_CONFIGURE	配置計時器動作	Undo title for when the user configures properties on the timer action
 		
 UNDO_DOCUMENT_CUE_ACTION_COMMUNICATION_SET_DEVICE	設定通訊裝置	Undo title for when the user sets a communication device to use for a communication action
@@ -1011,7 +1011,7 @@ UNDO_OUTPUT_MOVE	移動輸出	Undo title for when the user moves an output
 UNDO_OUTPUT_RESIZE	調整輸出尺寸	Undo title for when the user resizes an output
 		
 UNDO_SCREEN_SET_NAME	設定ProScreen名稱	Undo title for when the user renames a ProScreen
-UNDO_SCREEN_SET_ARRANGEMENT_TYPE	設定改編型別	Undo title for when the user changes the arrangement of outputs within a ProScreen
+UNDO_SCREEN_SET_ARRANGEMENT_TYPE	設定改編類型	Undo title for when the user changes the arrangement of outputs within a ProScreen
 UNDO_SCREEN_SET_BACKGROUND_COLOR	設定螢幕背景顏色	Undo title for when the user changes the background color of a ProScreen
 UNDO_SCREEN_ENABLE_BACKGROUND_COLOR	啟用螢幕背景顏色	Undo title for when the user enables or disables the background color of a ProScreen
 UNDO_SCREEN_DISABLE_RENDERING	停用渲染	Undo title for when the user disables the rendering of a ProScreen
@@ -1041,7 +1041,7 @@ UNDO_SCREEN_CONFIGURATION_EDGE_BLEND_SET_INTENSITY	設定邊緣圓角強度	Undo
 UNDO_SCREEN_CONFIGURATION_EDGE_BLEND_BLACK_LEVEL_COMPENSATION	設定邊緣圓角黑色等級補償	Undo title for when the user changes how the edge blend compensates for different black levels on each screen
 		
 UNDO_SCREEN_CONFIGURATION_ALPHA_KEY_ENABLE	設定Alpha Key啟用	Undo title for when enables alpha key (transparency) on a ProScreen
-UNDO_SCREEN_CONFIGURATION_ALPHA_KEY_SET_TYPE	設定Alpha Key型別	Undo title for when changes where the transparency key comes from
+UNDO_SCREEN_CONFIGURATION_ALPHA_KEY_SET_TYPE	設定Alpha Key類型	Undo title for when changes where the transparency key comes from
 UNDO_SCREEN_CONFIGURATION_ALPHA_KEY_SET_BLEND_VALUE	設定Alpha Key混合值	Undo title for when changes the amount of transparency, in percentages
 		
 UNDO_SCREEN_CONFIGURATION_SET_OUTPUT_DISPLAY	設定輸出顯示	Undo title for when the user reassigns the physical output used by a ProScreen
@@ -1094,7 +1094,7 @@ UNDO_PRESET_REPLACE_plural	替換預設	Undo title for when the user replaces mu
 UNDO_MESSAGES_NETWORK_VISIBILITY	設定網路可見性	Undo title for when the user changes the network visibility of a message
 UNDO_MESSAGES_TIME_TO_REMOVE	設定移除的時間點	Undo title for when the user changes the removal time of a message
 UNDO_MESSAGES_THEME	設定主題	Undo title for when the user changes the theme of a message
-UNDO_MESSAGES_CLEAR_TYPE	設定清除型別	Undo title for when the user changes the clear type of a message
+UNDO_MESSAGES_CLEAR_TYPE	設定清除類型	Undo title for when the user changes the clear type of a message
 UNDO_MESSAGES_DATE_TOKEN_STYLE	設定日期格式	Undo title for when the user changes the date format in a message
 UNDO_MESSAGES_TIME_TOKEN_STYLE	設定時間格式	Undo title for when the user changes the time format in a message
 UNDO_MESSAGES_24_HOUR_TIME_FORMAT	設定24小時	Undo title for when the user enables or disables a 24-hour time format in a message
@@ -1154,7 +1154,7 @@ UNDO_CANVAS_ELEMENT_FILL_ENABLED	啟用填充	Undo title for when the user enabl
 UNDO_CANVAS_ELEMENT_FILL_DISABLED	停用填充	Undo title for when the user disables fill on an element
 		
 UNDO_CANVAS_ELEMENT_STROKE_ENABLED	啟用描邊	Undo title for when the user enables a stroke around a shape
-UNDO_CANVAS_ELEMENT_STROKE_TYPE	更改描邊型別	Undo title for when the user changes the line type used to stroke the shape
+UNDO_CANVAS_ELEMENT_STROKE_TYPE	更改描邊類型	Undo title for when the user changes the line type used to stroke the shape
 UNDO_CANVAS_ELEMENT_STROKE_WIDTH	設定描邊寬度	Undo title for when the user changes the width of the line around the shape
 UNDO_CANVAS_ELEMENT_STROKE_COLOR	設定描邊色	Undo title for when the user changes the color of the line around the shape
 		
@@ -1183,10 +1183,10 @@ UNDO_CANVAS_ELEMENT_CHORD_PRO_COLOR	設定和絃顏色	Undo title for when the u
 UNDO_CANVAS_ELEMENT_TEXT_LEFT_INDENT	設定左側縮排	Undo title for when the user adjusts the left indent
 UNDO_CANVAS_ELEMENT_TEXT_FIRST_LINE_INDENT	設定首行縮排	Undo title for when the user adjusts the first line indent
 UNDO_CANVAS_ELEMENT_TEXT_RIGHT_INDENT	設定右側縮排	Undo title for when the user adjusts the right indent
-UNDO_CANVAS_ELEMENT_TEXT_TAB_STOP_POSITION	設定製表位位置	Undo title for when the user adjusts the tab stop position
-UNDO_CANVAS_ELEMENT_TEXT_TAB_STOP_TYPE	設定製表位型別	Undo title for when the user adjusts the tab stop type
-UNDO_CANVAS_ELEMENT_TEXT_ADD_TAB_STOP	新增製表位	Undo title for when the user adds a tab stop
-UNDO_CANVAS_ELEMENT_TEXT_REMOVE_TAB_STOP	移除製表位	Undo title for when the user removes a tab stop
+UNDO_CANVAS_ELEMENT_TEXT_TAB_STOP_POSITION	設定定位點位置	Undo title for when the user adjusts the tab stop position
+UNDO_CANVAS_ELEMENT_TEXT_TAB_STOP_TYPE	設定定位點類型	Undo title for when the user adjusts the tab stop type
+UNDO_CANVAS_ELEMENT_TEXT_ADD_TAB_STOP	新增定位點	Undo title for when the user adds a tab stop
+UNDO_CANVAS_ELEMENT_TEXT_REMOVE_TAB_STOP	移除定位點	Undo title for when the user removes a tab stop
 		
 		
 UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_HEIGHT_OFFSET	設定線條填充蒙版高度	Undo title for when the user adjusts the height of the line fills relative to the height of the lines of text
@@ -1237,13 +1237,13 @@ UNDO_EDITOR_TEXT_STROKE_SET_COLOR	設定描邊色	Undo title for when the user c
 UNDO_EDITOR_TEXT_STROKE_SET_WIDTH	設定描邊寬度	Undo title for when the user changes the width of the stroke around the characters
 UNDO_EDITOR_TEXT_STROKE_ENABLE	描邊	Undo title for when the user enables or disables stroke around text
 UNDO_EDITOR_TEXT_SHADOW_ENABLE	陰影	Undo title for when the user enables or disables shadow cast by the text
-UNDO_EDITOR_TEXT_SHADOW_SET_TYPE	設定陰影型別	Undo title for when the user changes the type of shadow cast by the text
+UNDO_EDITOR_TEXT_SHADOW_SET_TYPE	設定陰影類型	Undo title for when the user changes the type of shadow cast by the text
 UNDO_EDITOR_TEXT_SHADOW_SET_ANGLE	設定陰影角度	Undo title for when the user changes the angle at which the text shadow is cast
 UNDO_EDITOR_TEXT_SHADOW_SET_OFFSET	設定陰影位移量	Undo title for when the user changes the distance between the text shadow and the actual text
 UNDO_EDITOR_TEXT_SHADOW_SET_RADIUS	設定陰影半徑	Undo title for when the user changes the blur/sharpness of the text shadow
 UNDO_EDITOR_TEXT_SHADOW_SET_OPACITY	設定陰影不透明度	Undo title for when the user changes the opacity of the text shadow
 UNDO_EDITOR_TEXT_SHADOW_SET_COLOR	設定陰影顏色	Undo title for when the user changes the color of the text shadow
-UNDO_EDITOR_TEXT_LIST_SET_TYPE	設定列表型別	Undo title for when the user changes the type of list marker used in the text list
+UNDO_EDITOR_TEXT_LIST_SET_TYPE	設定列表類型	Undo title for when the user changes the type of list marker used in the text list
 UNDO_EDITOR_TEXT_LIST_SET_INDENT	設定列表縮排	Undo title for when the user changes the indent between the leading edge of the text field and the list marker
 UNDO_EDITOR_TEXT_LIST_SET_TEXT_INDENT	設定文字縮排	Undo title for when the user changes the indent between the list marker and the user's text
 UNDO_EDITOR_TEXT_LIST_MARKER_SET_COLOR	設定列表標記色	Undo title for when the user changes the color of the list markers
@@ -1312,7 +1312,7 @@ UNDO_MEDIA_SET_SOURCE_ROTATION	設定源旋轉	Undo title for when the user chan
 UNDO_MEDIA_SET_CUSTOM_IMAGE_BOUNDS	設定自訂圖片邊界	Undo title for when the user changes the area of the media we use to render. By default this matches the media's size but it can be adjusted to show only a portion of the media.
 UNDO_MEDIA_SET_ALPHA_INVERTED	反轉圖片Alpha	Undo title for when the user inverts the alpha component of an image
 UNDO_MEDIA_SET_CROP_ENABLED	啟用裁剪	Undo title for when the user enables or disables cropping an image/video
-UNDO_MEDIA_CHANGE_ALPHA_MODE	更改Alpha型別	Undo title for when the user changes the alpha type of an image/video
+UNDO_MEDIA_CHANGE_ALPHA_MODE	更改Alpha類型	Undo title for when the user changes the alpha type of an image/video
 UNDO_MEDIA_EFFECT_INSERT	插入特效	Undo title for when the user adds an effect to this media item
 UNDO_MEDIA_EFFECT_INSERT_plural	插入特效	Undo title for when the user adds multiple effects to this media item
 UNDO_MEDIA_EFFECT_REMOVE	移除特效	Undo title for when the user removes an effect from this media item
@@ -1320,7 +1320,7 @@ UNDO_MEDIA_EFFECT_REMOVE_plural	移除特效	Undo title for when the user remove
 UNDO_MEDIA_EFFECT_REPLACE	替換特效	Undo title for when the user replaces an effect on this media item
 UNDO_MEDIA_EFFECT_REPLACE_plural	替換特效	Undo title for when the user replaces multiple effects on this media item
 		
-UNDO_MEDIA_PROPERTIES_VIDEO_SET_FIELD_TYPE	更改欄位型別	Undo title for when the user changes between interlaced and progressive
+UNDO_MEDIA_PROPERTIES_VIDEO_SET_FIELD_TYPE	更改欄位類型	Undo title for when the user changes between interlaced and progressive
 UNDO_MEDIA_PROPERTIES_VIDEO_SET_HARDWARE_DECODING	更改硬體解碼	Undo title for when the user changes the hardware decoding type
 UNDO_MEDIA_PROPERTIES_VIDEO_SET_THUMBNAIL	設定縮圖	Undo title for when the user changes the thumbnail on this media item
 UNDO_MEDIA_PROPERTIES_VIDEO_SET_END_BEHAVIOR	設定結束行為	Undo title for when the user changes the end behavior for this media item
@@ -1385,7 +1385,7 @@ UNDO_TIMERS_MOVE_plural	移動計時器	Undo title for when the user moves multi
 UNDO_TIMERS_SET_plural	設定計時器	Undo title for when the user sets the list of timers
 		
 UNDO_TIMERS_SET_NAME	設定計時器名稱	Undo title for when the user renames a timer
-UNDO_TIMERS_SET_OVERRUN_ENABLE	允許超時	Undo title for when the user enables a timer's overrun, letting it count negative time (past zero seconds)
+UNDO_TIMERS_SET_OVERRUN_ENABLE	允許逾時	Undo title for when the user enables a timer's overrun, letting it count negative time (past zero seconds)
 UNDO_TIMERS_SET_MODE	設定計時器模式	Undo title for when the user changes the timer's mode (i.e. elapsed time, countdown, etc...)
 UNDO_TIMERS_SET_TIME_PERIOD	設定時間區間	Undo title for when the user changes the "countdown to time" from AM to PM or vice versa
 UNDO_TIMERS_SET_TIME_FORMAT	設定時間格式	Undo title for when the user changes the display format for the timer's value
@@ -1441,7 +1441,7 @@ UNDO_TEXT_SCROLLER_SET_STARTS_OFF_SCREEN	設定滾動起始螢幕	Undo title for
 UNDO_CLEAR_GROUP_NAME	設定清除群組名稱	Undo title for when the user sets the name of a clear group
 UNDO_CLEAR_GROUP_IS_HIDDEN_IN_PREVIEW	設定清除群組在預覽中可見	Undo title for when the user sets the clear group visible in preview area
 UNDO_CLEAR_GROUP_ICON	設定清除群組圖示	Undo title for when the user sets the clear group icon
-UNDO_CLEAR_GROUP_ICON_TYPE	設定清除群組圖示型別	Undo title for when the user sets the clear group icon type
+UNDO_CLEAR_GROUP_ICON_TYPE	設定清除群組圖示類型	Undo title for when the user sets the clear group icon type
 UNDO_CLEAR_GROUP_TARGETS	設定清除群組目標	Undo title for when the user sets the clear group targets
 UNDO_CLEAR_GROUP_ADD	新增清除群組	Undo title for when the user adds a clear group
 UNDO_CLEAR_GROUP_REMOVE	移除清除群組	Undo title for when the user removes a clear group
@@ -1935,7 +1935,7 @@ GRAPHIC_FILL_VIDEO_INPUT_title	視訊輸入	The title of an element fill that is
 GRAPHIC_FILL_LINKED_OBJECT_title	關聯物件	The title of an element fill that is from another slide element
 GRAPHIC_FILL_BACKGROUND_EFFECT_BLUR_AMOUNT_WARNING_title	一張投影片上的所有物件都使用同一個模糊百分比。	The label show below The Background Effect Blur Amount to alert customers to is shared use across all blurs
 		
-TEXT_LINK_NONE_SELECTED_PLACEHOLDER_title	選擇型別	Placeholder for a text link that hasn't been configured yet
+TEXT_LINK_NONE_SELECTED_PLACEHOLDER_title	選擇類型	Placeholder for a text link that hasn't been configured yet
 TEXT_LINK_SLIDE_OBJECT_title	投影片物件	Name for a text link to another slide object
 		
 TEXT_LINK_COUNTDOWN_TIMER_title	計時器	Name for a text link to a timer
@@ -2042,7 +2042,7 @@ TEXT_TICKER_SOURCE_FILE_title	檔案源	Title for data link source from a text f
 		
 TEXT_LINK_KEY_VALUE_PLACEHOLDER_title	來自鍵	Preview text for a text link to a particular key in a key/value store
 		
-VISIBILITY_LINK_NONE_PLACEHOLDER_title	選擇型別	Placeholder for visibility link type when the user hasn't configured it yet
+VISIBILITY_LINK_NONE_PLACEHOLDER_title	選擇類型	Placeholder for visibility link type when the user hasn't configured it yet
 VISIBILITY_LINK_SLIDE_OBJECT_title	投影片物件	Title for a visibility link to another object
 VISIBILITY_LINK_TIMER_title	計時器	Title for a visibility link to a timer
 VISIBILITY_LINK_VIDEO_COUNTDOWN_title	影片倒計時	Title for a visibility link to the currently playing video's time
@@ -2429,7 +2429,7 @@ MEDIA_BIN_ADD_VIDEO_INPUT_label	新增視訊輸入	Label for the button shown if
 		
 MEDIA_BIN_CONTEXT_MENU_BEHAVIOR_title	行為	Title for the menu item to change the media layer behavior
 MEDIA_BIN_CONTEXT_MENU_SCALING_title	縮放	Title for the menu item to change the media scaling behavior
-MEDIA_BIN_CONTEXT_MENU_ALPHA_TYPE_title	Alpha型別	Title for the menu item to change the media alpha type
+MEDIA_BIN_CONTEXT_MENU_ALPHA_TYPE_title	Alpha類型	Title for the menu item to change the media alpha type
 MEDIA_BIN_CONTEXT_MENU_ALPHA_TYPE_STRAIGHT_title	平直	Title for the menu item to change the media Alpha Type to Straight
 MEDIA_BIN_CONTEXT_MENU_ALPHA_TYPE_PREMULTIPLIED_title	預乘	Title for the menu item to change the media Alpha Type to Premultiplied
 MEDIA_BIN_CONTEXT_MENU_PLAYBACK_title	播放行為	Title for the menu item to change the media playback behavior
@@ -2446,7 +2446,7 @@ MEDIA_BIN_CONTEXT_MENU_NEXT_CUE_title	下一個提示	Title for the menu item to
 MEDIA_BIN_CONTEXT_MENU_INSPECTOR_title	檢查器…	Contextual menu item to open the inspector for this cue
 MEDIA_BIN_CONTEXT_MENU_TRANSITIONS_title	轉場…	Title for the menu item to change the transition
 MEDIA_BIN_CONTEXT_MENU_CLEAN_UP_BY_title	清理條件	Title for the menu item to sort the playlist by a certain property
-MEDIA_BIN_CONTEXT_MENU_CLEAN_UP_BY_TYPE_title	型別	Title for the menu item to sort by type
+MEDIA_BIN_CONTEXT_MENU_CLEAN_UP_BY_TYPE_title	類型	Title for the menu item to sort by type
 MEDIA_BIN_CONTEXT_MENU_CLEAN_UP_BY_NAME_title	名稱	Title for the menu item to sort by name
 MEDIA_BIN_CONTEXT_MENU_CLEAN_UP_BY_PATH_title	路徑	Title for the menu item to sort by path
 MEDIA_BIN_CONTEXT_MENU_CLEAN_UP_BY_KIND_title	種類	Title for the menu item to sort by kind
@@ -2581,7 +2581,7 @@ PRESENTATION_TOOLBAR_EASY_VIEW_SHOW_MEDIA_ACTIONS_title	顯示媒體動作和背
 		
 PRESENTATION_TOOLBAR_GRID_VIEW_BACKGROUND_COLOR_explanation	僅在縮圖預覽中作為背景顏色繪製	Explanation of the background color option
 		
-PRESENTATION_TOOLBAR_EASY_VIEW_tooltip	簡易檢視	Tooltip for the button to select easy view
+PRESENTATION_TOOLBAR_EASY_VIEW_tooltip	方便檢視	Tooltip for the button to select easy view
 		
 PRESENTATION_TOOLBAR_EASY_VIEW_BACKGROUND_COLOR_explanation	僅在縮圖預覽中作為背景顏色繪製	Explanation of the background color option
 		
@@ -2803,7 +2803,7 @@ PRESENTATION_QUICK_SEARCH_LIBRARY_placeholder	資源庫	Placeholder text for the
 		
 PRESENTATION_QUICK_SEARCH_MULTITRACKS_CHORDS_AND_AUTOMATION_title	歌詞與和絃	Title for the MultiTracks import window checkbox to download chords and annotations
 		
-PRESENTATION_QUICK_SEARCH_MULTITRACKS_CHORDS_AND_AUTOMATION_tooltip	歌詞與和絃僅適用於使用ProPresenter外掛的Chart Pro訂閱者。完全自動化也可以使用MultiTracks.com MIDI Cues實現，可以透過訂閱Cloud Pro PLUS或更高版本解鎖。請訪問%@獲取更多資訊。	ToolTip and shown for chord and annotations help button
+PRESENTATION_QUICK_SEARCH_MULTITRACKS_CHORDS_AND_AUTOMATION_tooltip	歌詞與和絃僅適用於使用ProPresenter外掛的Chart Pro訂閱者。完全自動化也可以使用MultiTracks.com MIDI Cues實現，可以透過訂閱Cloud Pro PLUS或更高版本解鎖。請造訪%@獲取更多資訊。	ToolTip and shown for chord and annotations help button
 		
 PRESENTATION_QUICK_SEARCH_MULTITRACKS_KEY_title	鍵	Title for the MultiTracks import window to specify the music key for the song
 		
@@ -2970,9 +2970,9 @@ AUDIO_BIN_FOOTER_SHUFFLE_BUTTON_tooltip	變換音軌	the tool tip for the shuffl
 		
 AUDIO_BIN_FOOTER_TRANSITION_DURATION_SLIDER_tooltip	轉場時長	the tool tip for the transition duration slider in the footer of the audio bin
 		
-AUDIO_BIN_PLAYLIST_ITEM_CONTEXT_MENU_SET_AS_SOUND_EFFECT_title	設定為音效型別	the title for the context menu option on a playlist item to "set as sound effect type"
+AUDIO_BIN_PLAYLIST_ITEM_CONTEXT_MENU_SET_AS_SOUND_EFFECT_title	設定為音效類型	the title for the context menu option on a playlist item to "set as sound effect type"
 		
-AUDIO_BIN_PLAYLIST_ITEM_CONTEXT_MENU_SET_AS_AUDIO_TRACK_title	設定為音軌型別	the title for the context menu option on a playlist item to "Set as Audio Track type"
+AUDIO_BIN_PLAYLIST_ITEM_CONTEXT_MENU_SET_AS_AUDIO_TRACK_title	設定為音軌類型	the title for the context menu option on a playlist item to "Set as Audio Track type"
 		
 AUDIO_BIN_PLAYLIST_ITEM_CONTEXT_MENU_DOWNLOAD_FROM_ICLOUD_title	從iCloud下載	the title of the contextual menu item to download an audio file from iCloud
 		
@@ -3418,7 +3418,7 @@ SCREEN_CONFIGURATION_CORNER_PIN_RESET_ALL_title	重置全部	Title for the butto
 		
 SCREEN_CONFIGURATION_ALPHA_KEY_TAB_title	Alpha Key	Title for the alpha key tab
 		
-SCREEN_CONFIGURATION_ALPHA_KEY_TAB_TYPE_title	Alpha型別：	Text shown left of the alpha type drop down selection
+SCREEN_CONFIGURATION_ALPHA_KEY_TAB_TYPE_title	Alpha類型：	Text shown left of the alpha type drop down selection
 		
 SCREEN_CONFIGURATION_ALPHA_KEY_TAB_TYPE_NONE_KEY_label	無	Label shown when no alpha is selected for the Output
 		
@@ -3430,7 +3430,7 @@ SCREEN_CONFIGURATION_PREVIEW_THUMBNAIL_FILL_NAME_label	填充：\n%@	Label shown
 		
 SCREEN_CONFIGURATION_PREVIEW_THUMBNAIL_KEY_NAME_label	按鍵：\n%@	Label shown when seperate key and fill outputs are selected to identify the key output
 		
-SCREEN_CONFIGURATION_ALPHA_KEY_TAB_BLACKMAGIC_TYPE_label	按鍵型別：	Label for the type of key
+SCREEN_CONFIGURATION_ALPHA_KEY_TAB_BLACKMAGIC_TYPE_label	按鍵類型：	Label for the type of key
 		
 SCREEN_CONFIGURATION_ALPHA_KEY_TAB_BLACKMAGIC_TYPE_EXTERNAL_KEY_label	外部	Label for an external key
 		
@@ -3943,7 +3943,7 @@ RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_IN_USE_message	選取的終端群組已
 RESI_STREAM_ERROR_CODE_UNKNOWN_title	未知錯誤	
 		
 RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_DELETED_title	終端群組已移除	
-RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_DELETED_message	選取的終端群組已從控制檯移除。選取一個可用的終端群組可以開始直播。	
+RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_DELETED_message	選取的終端群組已從控制台移除。選取一個可用的終端群組可以開始直播。	
 		
 NETWORK_PREFERENCES_NETWORK_FALLBACK_name	ProPresenter	Fall back Network name to use in Network settings Network Name field.
 		
@@ -4039,7 +4039,7 @@ DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_NEXT_SLIDE_label	下一個投�
 DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_PREVIOUS_SLIDE_label	上一個投影片：	The label for the text field which holds the MIDI note to go to the previous slide
 DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_START_TIMELINE_label	開始時間軸：	The label for the text field which holds the MIDI note to start the presentation's timeline
 DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_STOP_TIMELINE_label	停止時間軸：	The label for the text field which holds the MIDI note to stop the presentation's timeline
-DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_REWIND_TIMELINE_label	倒轉時間軸：	The label for the text field which holds the MIDI note to rewind the presentation's timeline
+DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_REWIND_TIMELINE_label	迴轉時間軸：	The label for the text field which holds the MIDI note to rewind the presentation's timeline
 		
 DEVICES_PREFERENCES_MIDI_MAP_SELECT_BY_INDEX_HEADER_label	透過指標選擇	The header label for a section of commands which control the currently selected item in the UI
 DEVICES_PREFERENCES_MIDI_MAP_SELECT_PLAYLIST_label	選擇播放清單：	The label for the text field which holds the MIDI note to select a library playlist
@@ -4076,7 +4076,7 @@ DEVICES_PREFERENCES_GLOBAL_CACHE_OUTPUT_OFF_WITH_TIME_DESCRIPTION	在一段時�
 		
 		
 COMMUNICATION_DEVICE_DMX_title	DMX	Information about DMX devices and their use case with ProPresenter
-COMMUNICATION_DEVICE_DMX_description	DMX允許透過基於Art-Net的網路從燈光控制檯控制ProPresenter。	
+COMMUNICATION_DEVICE_DMX_description	DMX允許透過基於Art-Net的網路從燈光控制台控制ProPresenter。	
 		
 COMMUNICATION_DEVICE_MIDI_title	MIDI	Information about MIDI devices and their use case with ProPresenter
 COMMUNICATION_DEVICE_MIDI_description	允許透過CoreMIDI介面接收MIDI指令。	
@@ -4089,7 +4089,7 @@ COMMUNICATION_DEVICE_AMP_title	AMP	Information about AMP devices and their use c
 COMMUNICATION_DEVICE_AMP_description	AMP允許使用AMP協議來控制媒體播放，特別是透過影片切換器。	
 		
 COMMUNICATION_DEVICE_CITP_title	CITP	Information about CITP devices and their use case with ProPresenter
-COMMUNICATION_DEVICE_CITP_description	CITP支援把縮圖轉移到燈光控制檯。	
+COMMUNICATION_DEVICE_CITP_description	CITP支援把縮圖轉移到燈光控制台。	
 		
 COMMUNICATION_DEVICE_GLOBAL_CACHE_title	GlobalCache	Information about GlobalCache devices and their use case with ProPresenter
 COMMUNICATION_DEVICE_GLOBAL_CACHE_description	透過網路控制GlobalCache iTach裝置。	
@@ -4159,7 +4159,7 @@ SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_CANCELLED_message	已取消	Pla
 SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_UNKNOWN_message	無法從Planning Center中檢索資料	Planning center error message for when there is an unknown error.
 SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_SLOW_DOWN_message	減速錯誤：%@	Planning center error message for when we're requesting too much information too quickly. %@ is the detailed message.
 SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ACCOUNT_ERROR_title	檢索Planning Center帳戶資訊失敗	Planning center error title for when there is an error when fetching account info.
-SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_ACCESS_DENIED_message	訪問被拒：%@	Planning center error message for when the server denies the request. %@ is the detailed message.
+SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_ACCESS_DENIED_message	存取被拒：%@	Planning center error message for when the server denies the request. %@ is the detailed message.
 SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_REFRESH_ERROR_title	重新整理Planning Center資料失敗	Planning center error title for when there is an error when refreshing all data.
 SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_FOLDER_CONTENTS_ERROR_title	獲取資料夾內容失敗	Planning center error title for when there is an error when fetching contents of a folder.
 SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_SERVICE_CONTENTS_ERROR_title	獲取服務內容失敗	Planning center error title for when there is an error when fetching contents of a service.
@@ -4193,7 +4193,7 @@ SYNC_PREFERENCES_ALERT_REPLACE_SYNC_UP_message	此操作可能會導致資源庫
 SYNC_PREFERENCES_ALERT_ENABLE_MANAGE_MEDIA_AUTOMATICALLY_info	要繼續嗎？	
 		
 SYNC_PREFERENCES_ALERT_REPLACE_SYNC_DOWN_message	此操作可能會導致ProPresenter工作區中的檔案被刪除或覆蓋。	Alert shown when the sync process will delete or overwrite a file from the local files used by ProPresenter. Shown in order to verify the change by the user.
-SYNC_PREFERENCES_ALERT_REPOSITORY_INCOMPATIBLE_message	此功能會把ProPresenter檔案同步到一個可以由多臺電腦訪問的公用資源庫。\n\n在選取的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。	Alert shown when the selected repository folder has non-ProPresenter files
+SYNC_PREFERENCES_ALERT_REPOSITORY_INCOMPATIBLE_message	此功能會把ProPresenter檔案同步到一個可以由多臺電腦存取的公用資源庫。\n\n在選取的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。	Alert shown when the selected repository folder has non-ProPresenter files
 		
 SYNC_PREFERENCES_ALERT_DELETE_info	此操作不可撤消。	Alert info shown to indicate that the user will not be able to undo the deletion of the file.
 		
@@ -4380,7 +4380,7 @@ ACTION_PALETTE_TIMER_CONFIGURATION_START_title	開始	The title for configuring 
 		
 ACTION_PALETTE_TIMER_CONFIGURATION_END_title	結束	The title for configuring the end time for elapse timers in the timer action dialog
 		
-ACTION_PALETTE_TIMER_CONFIGURATION_OVERRUN_title	允許超時	The title for allowing overrun in the timer action dialog
+ACTION_PALETTE_TIMER_CONFIGURATION_OVERRUN_title	允許逾時	The title for allowing overrun in the timer action dialog
 		
 ACTION_PALETTE_TIMER_OPEN_TIMERS_title	開啟計時器…	The title for the button that opens the timers view in the timer action dialog
 		
@@ -4682,7 +4682,7 @@ TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_TO_TIME_text	倒計時到%@	Text shown when c
 		
 TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_title	倒計時器	Title for the countdown timer type
 		
-TIMERS_WINDOW_TIMER_TYPE_title	型別：	Title for the type field for timers
+TIMERS_WINDOW_TIMER_TYPE_title	類型：	Title for the type field for timers
 		
 TIMERS_WINDOW_TIMER_TYPE_ELAPSED_TIME_title	執行時間	Title for the elapsed time timer type
 		
@@ -4706,7 +4706,7 @@ TIMERS_WINDOW_ELAPSED_END_title	結束：	Title for the ending time field for el
 		
 TIMERS_WINDOW_ELAPSED_NO_LIMIT_placeholder	無限制	Placeholder for elapsed timers indicating no ending time
 		
-TIMERS_WINDOW_OVERRUN_title	允許超時	Title for the overrun option
+TIMERS_WINDOW_OVERRUN_title	允許逾時	Title for the overrun option
 		
 		
 		
@@ -4776,7 +4776,7 @@ MESSAGES_WINDOW_CLEAR_ALL_BUTTON_tooltip	清除全部訊息
 		
 MESSAGES_WINDOW_CLEAR_MESSAGE_tooltip	清除訊息	Tooltip for button that clears a single message
 		
-MESSAGES_WINDOW_SHOW_WEB_MESSAGES_tooltip	顯示網路訪問	Tooltip for button that shows web access to ProPresenter messages
+MESSAGES_WINDOW_SHOW_WEB_MESSAGES_tooltip	顯示網路存取	Tooltip for button that shows web access to ProPresenter messages
 		
 MESSAGES_WINDOW_ADD_NEW_MESSAGE_BUTTON_tooltip	建立新訊息	Tooltip for button that creates a new message
 		
@@ -4829,7 +4829,7 @@ MESSAGES_WINDOW_ADD_MESSAGE_label	新增訊息	Label for button shown if no mess
 		
 MESSAGES_WINDOW_ADD_CUSTOM_TOKEN_BUTTON_tooltip	新增自訂權杖	Tooltip for button that adds a user-customized token to the list of available tokens
 		
-MESSAGES_WINDOW_TIMER_OVERRUN_CHECKBOX_title	允許超時	Title for checkbox that allows a timer to overrun when started from triggering a message
+MESSAGES_WINDOW_TIMER_OVERRUN_CHECKBOX_title	允許逾時	Title for checkbox that allows a timer to overrun when started from triggering a message
 		
 MESSAGES_WINDOW_COUNTDOWN_DURATION_title	持續時間	Title for the duration field for countdown timers
 		
@@ -4948,7 +4948,7 @@ REGISTRATION_ERROR_UNKNOWN_ALERT_info	出現未知的錯誤。 [%@]	Alert info t
 REGISTRATION_ERROR_HOST_FILE_MODIFIED_ALERT_info	主機檔案已被修改，不再有效。	Alert info text for when the user has modified their system's hosts file
 		
 REGISTRATION_ERROR_BIBLE_ACCESS_info	必須擁有有效的ProPresenter授權，方可使用已購買的聖經。	Alert informative text for a registration error cause when the license doesn't have access to the bible
-REGISTRATION_ERROR_BIBLE_ACCESS_message	無法訪問已購買的聖經	Alert message text for a registration error cause when the license doesn't have access to the bible
+REGISTRATION_ERROR_BIBLE_ACCESS_message	無法存取已購買的聖經	Alert message text for a registration error cause when the license doesn't have access to the bible
 REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_info	在當前授權中，此聖經尚未啟用。	Alert informative text for a registration error caused by the user trying to download a bible that is not activated on their license
 REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_message	聖經啟用不成功	Alert message text for a registration error caused by the user trying to download a bible that is not activated on their license
 REGISTRATION_ERROR_BIBLE_NOT_FOUND_info	這本聖經不存在或無法找到。	alert informative text for a registration error caused when a bible cannot be found
@@ -5062,7 +5062,7 @@ CALENDAR_VIEW_ALERT_CHANGE_REPEAT_EVENT_ALL_FUTURE_EVENTS_BUTTON_title	全部未
 		
 CALENDAR_VIEW_ALERT_CHANGE_REPEAT_EVENT_ONLY_THIS_EVENT_BUTTON_title	僅該事件	Title for the only this event button
 		
-CALENDAR_VIEW_ALERT_CHANGE_REPEAT_EVENT_TYPE_title	正在更改事件的重複型別	Title for the alert when changing the type of a repeat event
+CALENDAR_VIEW_ALERT_CHANGE_REPEAT_EVENT_TYPE_title	正在更改事件的重複類型	Title for the alert when changing the type of a repeat event
 		
 CALENDAR_VIEW_ALERT_CHANGE_REPEAT_EVENT_TYPE_description	這將更改全部事件將來的發生。確定要繼續嗎？	Description for the alert when changing the type of a repeat event
 		
@@ -5202,9 +5202,9 @@ BIBLE_LOADING_label	正在載入…	Label for when Bibles are being loaded
 BIBLE_SETTINGS_ERROR_CREATING_BIBLES_DIRECTORY_ALERT_message	無法在磁碟上儲存下載的聖經，因為終端目錄無法建立。	Alert shown when ProPresenter tries to download a Bible but cannot create the required directory to store that Bible in.
 		
 BIBLE_SETTINGS_FORCE_BREAK_ON_NEW_VERSE_ALERT_message	每節換頁	Alert shown when the user selects multiple translations but doesn't have the "Break on new verse" option selected. This is shown before the option is automatically enabled.
-BIBLE_SLIDE_GENERATION_CANCELLED_title	投影片生成已取消！	Shown in bibles when user cancels generating bible slides .
+BIBLE_SLIDE_GENERATION_CANCELLED_title	投影片產生已取消！	Shown in bibles when user cancels generating bible slides .
 		
-BIBLE_SETTINGS_FORCE_BREAK_ON_NEW_VERSE_ALERT_info	目前，每節換頁的選項未啟用。當有多種譯本時，才能透過每節換頁來生成投影片。	
+BIBLE_SETTINGS_FORCE_BREAK_ON_NEW_VERSE_ALERT_info	目前，每節換頁的選項未啟用。當有多種譯本時，才能透過每節換頁來產生投影片。	
 		
 BIBLE_ADD_TRANSLATION_ALL_BIBLES_USED_ALERT_message	全部可用的聖經都在使用中。	Alert shown when the user tries to install a Bible translation but doesn't have any more available licenses for that translation.
 BIBLE_ADD_TRANSLATION_ALL_BIBLES_USED_ALERT_info	如果想要新增另一種譯文，請安裝更多聖經。	
@@ -5475,7 +5475,7 @@ WELCOME_WINDOW_SCREEN_CONFIG_STAGE_explanation	顯示舞臺內容的螢幕	Expla
 		
 WELCOME_WINDOW_SCREEN_CONFIG_ADDITIONAL_SCREENS_explanation	額外的觀眾和舞臺螢幕可以在螢幕配置彈窗中進行配置。	Explanation of the more in-depth screen config window
 		
-WELCOME_WINDOW_SCREEN_CONFIG_ACCESS_explanation	您可以隨時訪問螢幕配置，只要在應用選單中選擇“螢幕 > 配置…”即可。	Explanation of how to access the screen config window
+WELCOME_WINDOW_SCREEN_CONFIG_ACCESS_explanation	您可以隨時進入螢幕配置，只要在應用選單中選擇“螢幕 > 配置…”即可。	Explanation of how to access the screen config window
 		
 WELCOME_WINDOW_SCREEN_CONFIG_HELP_LINK_title	關於螢幕配置…	Title for the web link on screen configuration
 		
@@ -5539,7 +5539,7 @@ ONBOARDING_JOIN_WORKSPACE_LAST_MODIFICATION_label	最後修改時間： %@  |  %
 		
 ONBOARDING_CREATE_WORKSPACE_title	建立工作區	Title for the create workspace screen during onboarding
 		
-ONBOARDING_CREATE_WORKSPACE_subtitle	工作區將所有內容和配置在單個ProPresenter例項中井井有條地組織起來。	Subtitle for the create workspace screen during onboarding
+ONBOARDING_CREATE_WORKSPACE_subtitle	工作區將所有內容和配置在單個ProPresenter執行個體中井井有條地組織起來。	Subtitle for the create workspace screen during onboarding
 		
 ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_title	雲工作空間	Title for the create workspace "cloud workspace" section of onboarding
 		
@@ -5597,7 +5597,7 @@ ONBOARDING_CONFIGURE_SCREENS_title	配置螢幕	Title for the screen configurati
 		
 ONBOARDING_CONFIGURE_SCREENS_subtitle	將輸出連線至您想要的位置，即可顯示您的內容。	Subtitle for the screen configuration screen during onboarding
 		
-ONBOARDING_CONFIGURE_SCREENS_CONFIGURE_title	您可隨時透過應用選單選擇「螢幕 > 配置螢幕」… 新增螢幕並訪問螢幕配置功能。	Label for instructions on how to navigate to screen configuration
+ONBOARDING_CONFIGURE_SCREENS_CONFIGURE_title	您可隨時透過應用選單選擇「螢幕 > 配置螢幕」… 新增螢幕並存取螢幕配置功能。	Label for instructions on how to navigate to screen configuration
 		
 ONBOARDING_CONTINUE_title	繼續	Label for the continue button on the various onboarding screens
 		
@@ -5693,8 +5693,8 @@ FILE_CONFLICT_ALERT_REPLACE_MEDIA_ATTACHMENT_message	“%@”已經存在於Rene
 FILE_CONFLICT_ALERT_MISSING_FILE_message	缺失檔案	Alert shown when we try to import a missing file
 FILE_CONFLICT_ALERT_MISSING_FILE_info	%@中的檔案有缺失。	
 		
-FILE_CONFLICT_ALERT_UNHANDLED_FILE_message	未處理過的檔案型別	Alert shown when we try to import a file type we don't support
-FILE_CONFLICT_ALERT_UNHANDLED_FILE_info	%@中的檔案不是我們可以管理的媒體型別。	
+FILE_CONFLICT_ALERT_UNHANDLED_FILE_message	未處理過的檔案類型	Alert shown when we try to import a file type we don't support
+FILE_CONFLICT_ALERT_UNHANDLED_FILE_info	%@中的檔案不是我們可以管理的媒體類型。	
 		
 		
 INVALID_FILENAME_NAME_IN_USE_message	名稱“%@”已被佔用。請使用其他名稱。	Message for the alert when a filename is already in use
@@ -5744,7 +5744,7 @@ CUE_INSPECTOR_INFO_TAB_THUMBNAIL_label	縮圖	Label for the thumbnail
 		
 CUE_INSPECTOR_INFO_TAB_SET_TO_CURRENT_FRAME_title	設定到當前幀	Title for the button to set the thumbnail to the current frame
 		
-CUE_INSPECTOR_INFO_TAB_TYPE_label	型別	Label for the media type
+CUE_INSPECTOR_INFO_TAB_TYPE_label	類型	Label for the media type
 		
 CUE_INSPECTOR_INFO_TAB_DURATION_label	持續時間	Label for the duration
 		
@@ -5808,7 +5808,7 @@ CUE_INSPECTOR_PROPERTIES_TAB_CROP_BOTTOM_label	底部	Label for the number of pi
 		
 CUE_INSPECTOR_PROPERTIES_TAB_NATIVE_ROTATION_label	旋轉	Label for the option to change the native rotation of the media
 		
-CUE_INSPECTOR_PROPERTIES_TAB_ALPHA_TYPE_label	Alpha型別	Title for the Cue Inspector's Alpha Type section header
+CUE_INSPECTOR_PROPERTIES_TAB_ALPHA_TYPE_label	Alpha類型	Title for the Cue Inspector's Alpha Type section header
 		
 CUE_INSPECTOR_PROPERTIES_TAB_ALPHA_TYPE_STRAIGHT_label	平直	Title for the Alpha Type menu's Straight option
 		
@@ -6090,7 +6090,7 @@ IMPORT_POWERPOINT_ERROR_MOVING_PICTURE_TO_RESOURCES_message	移動匯出的Power
 IMPORT_POWERPOINT_ERROR_UNKNOWN_message	未知的PowerPoint匯入錯誤	Mac PowerPoint error for any unknown PowerPoint error
 		
 IMPORT_POWERPOINT_PROGRESS_FINALIZING	最終化文件	Mac PowerPoint import status for when we're finishing the import
-IMPORT_POWERPOINT_PROGRESS_SLIDE_IMAGE_GENERATION_label	正在生成投影片圖片%ld/%ld	Mac PowerPoint import status for when we're generating slide images from the PowerPoint slides. %ld represents the current slide and total slides, respectively.
+IMPORT_POWERPOINT_PROGRESS_SLIDE_IMAGE_GENERATION_label	正在產生投影片圖片%ld/%ld	Mac PowerPoint import status for when we're generating slide images from the PowerPoint slides. %ld represents the current slide and total slides, respectively.
 IMPORT_POWERPOINT_PROGRESS_SLIDE_CREATION_label	正在建立投影片%ld/%ld	Mac PowerPoint import status for when we're creating slides from the PowerPoint slides. %ld represents the current slide and total slides, respectively.
 IMPORT_POWERPOINT_PROGRESS_OPENING_label	正在開啟PowerPoint	Mac PowerPoint import status for when we're waiting for PowerPoint to open.
 		
@@ -6134,7 +6134,7 @@ IMPORT_ERROR_TEMPORARY_DIRECTORY_description	檔案錯誤	The error message give
 IMPORT_ERROR_TEMPORARY_DIRECTORY_info	寫入一個臨時的目錄失敗	
 		
 IMPORT_ERROR_INVALID_FILE_description	檔案無效	The error message given when an invalid file URL is encountered during import.
-IMPORT_ERROR_INVALID_FILE_info	ProPresenter無法處理%@路徑下的檔案型別	
+IMPORT_ERROR_INVALID_FILE_info	ProPresenter無法處理%@路徑下的檔案類型	
 		
 IMPORT_ERROR_UNZIP_description	解壓縮檔案時出錯	The error message given when ProPresenter is unable to unzip a file.
 IMPORT_ERROR_UNZIP_info	解壓縮%@路徑下的檔案失敗	
@@ -6388,15 +6388,15 @@ ERROR_SET_LOOP_DURATION	請輸入一個正數值的時長秒數。	An error show
 DIRECTX_ALERT_message	ProPresenter需要1個相容DirectX的顯示卡和驅動。請確保您系統中的顯示卡驅動是最新的。	Alert shown when ProPresenter could not create a DirectX context from any graphics device
 		
 FILEIO_ERROR_title	檔案初始化錯誤	Title for file input/output errors
-FOLDER_PERMISSION_ALERT_message	ProPresenter需要訪問“%@”。請確保您有權訪問該資料夾以及其中的檔案。	Message for the alert shown when a folder on disk could not be accessed
+FOLDER_PERMISSION_ALERT_message	ProPresenter需要存取“%@”。請確保您有權存取該資料夾以及其中的檔案。	Message for the alert shown when a folder on disk could not be accessed
 FOLDER_PERMISSION_FALLBACK_DEFAULT_BUTTON_title	恢復為預設值	Fallback to default ProPresenter workspace button content
-FILEIO_ERROR_TIMEDOUT_message	嘗試訪問檔案'%@'超時。\n\n請嘗試重啟ProPresenter並重試。	Alert message for timed out errors while waiting on a file operation to complete
-FOLDER_PERMISSION_ALERT_info	如需瞭解更多資訊，請訪問	Info for the alert shown when a folder on disk could not be accessed, precedes a link to a help webpage
+FILEIO_ERROR_TIMEDOUT_message	嘗試存取檔案'%@'逾時。\n\n請嘗試重啟ProPresenter並重試。	Alert message for timed out errors while waiting on a file operation to complete
+FOLDER_PERMISSION_ALERT_info	如需瞭解更多資訊，請造訪	Info for the alert shown when a folder on disk could not be accessed, precedes a link to a help webpage
 FILEIO_ERROR_NOT_FOUND_message	無法定位到'%@'。\n\n請確保此檔案已經存在，重啟ProPresenter並重試。	Alert message for missing files or directories
 FOLDER_PERMISSION_ALERT_WEBPAGE_title	透過非管理員使用者在Windows中開啟ProPresenter 7	Title for the help webpage
 		
 		
-FILEIO_ERROR_NOT_AUTHORIZED_message	無法訪問'%@'。\n\n請確保您擁有訪問此檔案的權限。	Alert shown when we cannot access a file due to permissions
+FILEIO_ERROR_NOT_AUTHORIZED_message	無法存取'%@'。\n\n請確保您擁有訪問此檔案的權限。	Alert shown when we cannot access a file due to permissions
 FILEIO_ERROR_GENERIC_message	無法對'%@'進行操作。\n\n請重啟ProPresenter並重試。如果問題依然存在，請聯絡技術支援。	Alert message when we don't have a specific detail about the file IO error
 FILEIO_ERROR_EXCEPTION_message	無法對'%@'進行操作：\n\n\"%@\"\n\n請重啟ProPresenter並重試。如果問題依然存在，請聯絡技術支援。	Alert message when we don't have a specific detail about the file IO error, but we do have an Exception message
 		
@@ -6515,7 +6515,7 @@ SONGSELECT_ERROR_MISSING_SONG_ID	沒有有效的歌曲識別符號無法獲取�
 SONGSELECT_ERROR_GENERAL_OAUTH	SongSelect目前無法處理請求。如果問題仍然存在，請嘗試在ProPresenter的設定中，先退出再重新登入SongSelect。如果還是不行，請聯絡支援並提供以下資訊：	SongSelect Error Description - General API error
 SONGSELECT_ERROR_EMPTY_SEARCH_TERM	沒有有效的搜尋詞，無法執行搜尋。	SongSelect Error Description - Empty Search Term
 SONGSELECT_ERROR_INVALID_AUTHORIZATION	授權不再有效。請在ProPresenter的設定中登入。	SongSelect Error Description - Invalid Authorization
-SONGSELECT_ERROR_CODE_CHALLENGE_FAILED	無法生成有效的程式碼挑戰。請在ProPresenter的設定中登入。	SongSelect Error Description - Unable To Create Code Challenge
+SONGSELECT_ERROR_CODE_CHALLENGE_FAILED	無法產生有效的程式碼挑戰。請在ProPresenter的設定中登入。	SongSelect Error Description - Unable To Create Code Challenge
 SONGSELECT_ERROR_UNABLE_TO_PARSE_RESPONSE	無法解析伺服器的響應。%@	SongSelect Error Description - Unable to parse response
 SONGSELECT_ERROR_NOT_LOGGED_IN	未登入。請在ProPresenter的設定中登入。	SongSelect Error Description - User not logged in
 		
@@ -6529,11 +6529,11 @@ MULTITRACKS_ERROR_CONTACT_MULTITRACKS_ACCOUNT	請聯絡MultiTracks技術支援�
 MULTITRACKS_ERROR_INTERNAL_GENERAL	請聯絡ProPresenter技術支援並上報這個問題。	MultiTracks -- Error for general internal errors with ProPresenter.
 MULTITRACKS_ERROR_UNABLE_TO_PROCESS_REQUEST	MultiTracks目前無法處理請求。如果問題仍然存在，請嘗試在ProPresenter的設定中，先退出再重新登入MultiTracks。如果還是不行，請聯絡ProPresenter支援並提供以下資訊：%@	MultiTracks -- Error message for general errors that do not have more specific guidance.
 MULTITRACKS_ERROR_EMPTY_SEARCH_TERM	搜尋詞為空。	MultiTracks -- Error message for having an empty search term.
-MULTITRACKS_ERROR_UNABLE_TO_GENERATE_SEARCH_REQUEST	無法生成MultiTracks伺服器的搜尋請求。	MultiTracks -- Error message for failing to generate a search request with MultiTracks.
-MULTITRACKS_ERROR_UNABLE_TO_GENERATE_CHORDS_REQUEST	無法生成MultiTracks伺服器的歌曲和絃請求。	MultiTracks -- Error message for failing to generate a song chords request.
-MULTITRACKS_ERROR_UNABLE_TO_GENERATE_LYRICS_REQUEST	無法生成MultiTracks伺服器的歌曲歌詞請求。	MultiTracks -- Error message for failing to generate a song lyrics request.
-MULTITRACKS_ERROR_UNABLE_TO_GENERATE_SONG_RENEWAL	無法生成MultiTracks伺服器的歌曲更新請求。	MultiTracks -- Error message for failing to generate a song renewal request.
-MULTITRACKS_ERROR_UNABLE_TO_GENERATE_USER_INFORMATION	無法生成MultiTracks伺服器的使用者資訊請求。	MultiTracks -- Error for failing ot generate a user information request.
+MULTITRACKS_ERROR_UNABLE_TO_GENERATE_SEARCH_REQUEST	無法產生MultiTracks伺服器的搜尋請求。	MultiTracks -- Error message for failing to generate a search request with MultiTracks.
+MULTITRACKS_ERROR_UNABLE_TO_GENERATE_CHORDS_REQUEST	無法產生MultiTracks伺服器的歌曲和絃請求。	MultiTracks -- Error message for failing to generate a song chords request.
+MULTITRACKS_ERROR_UNABLE_TO_GENERATE_LYRICS_REQUEST	無法產生MultiTracks伺服器的歌曲歌詞請求。	MultiTracks -- Error message for failing to generate a song lyrics request.
+MULTITRACKS_ERROR_UNABLE_TO_GENERATE_SONG_RENEWAL	無法產生MultiTracks伺服器的歌曲更新請求。	MultiTracks -- Error message for failing to generate a song renewal request.
+MULTITRACKS_ERROR_UNABLE_TO_GENERATE_USER_INFORMATION	無法產生MultiTracks伺服器的使用者資訊請求。	MultiTracks -- Error for failing ot generate a user information request.
 MULTITRACKS_ERROR_UNABLE_TO_IDENTIFY_SONG_CHORDS	無法識別要匯入MultiTracks的歌曲和絃。	MultiTracks -- Error getting song chords for a provided song identifier.
 MULTITRACKS_ERROR_UNABLE_TO_IDENTIFY_SONG_LYRICS	無法識別要匯入MultiTracks的歌曲歌詞。	MultiTracks -- Error getting song lyrics for the provided song identifier.
 		
@@ -6545,7 +6545,7 @@ THUMBNAIL_OVERLAY_DOWNLOAD_IN_PROGRESS_title	下載進行中	Title for the text 
 THUMBNAIL_OVERLAY_RELINK_VIDEOINPUT_title	點選連線視訊輸入	Title for the text displayed in the thumbnail when video input is disconnected
 THUMBNAIL_OVERLAY_MISSING_MEDIA_title	無法找到媒體檔案	Title for the text displayed in the thumbnail when the piece of media is missing
 		
-VIDEO_INPUT_ALPHA_TYPE_title	Alpha型別	Title for the Alpha Type dropdown in Video Input settings
+VIDEO_INPUT_ALPHA_TYPE_title	Alpha類型	Title for the Alpha Type dropdown in Video Input settings
 VIDEO_INPUT_ALPHA_TYPE_STRAIGHT_title	平直	Title for the Alpha Type dropdown in Video Input settings
 VIDEO_INPUT_ALPHA_TYPE_PREMULTIPLIED_title	預乘	Title for the Alpha Type dropdown in Video Input settings
 		
@@ -6620,7 +6620,7 @@ USER_FEEDBACK_CONTACT_FOLLOWUP_OPTIONAL_label	我希望Renewed Vision的支援�
 USER_FEEDBACK_FORM_EMAIL_label	郵箱	Label for the text field where the user can input their email address
 USER_FEEDBACK_FORM_NAME_label	全名	Label for the text field where the user can input their full name
 USER_FEEDBACK_DETAILS_title	詳情	Label for the header of the details section where the user can enter their request type and description /* no longer used macOS; left to keep Windows happy */
-USER_FEEDBACK_FORM_REQUEST_TYPE_label	請求型別	Label for the popup button where the user can select what type of request they want to report
+USER_FEEDBACK_FORM_REQUEST_TYPE_label	請求類型	Label for the popup button where the user can select what type of request they want to report
 USER_FEEDBACK_FORM_REQUEST_TYPE_NO_SELECTION_title	選擇…	Title for the popup button option before the user has made any selection
 USER_FEEDBACK_FORM_REQUEST_TYPE_TECHNICAL_ISSUE_title	我遇到了一個技術問題	Title for the popup button option where the user can report a technical issue they have with our product
 USER_FEEDBACK_FORM_REQUEST_TYPE_FEATURE_REQUEST_title	我有一個功能請求	Title for the popup button option where the user can send us a feature request for a future version
@@ -6689,9 +6689,9 @@ USER_FEEDBACK_UPLOAD_ERROR_HARDWARE_IDENTIFIER_PROMISE_message	內部錯誤：�
 USER_FEEDBACK_ATTACHMENT_ERROR_NOT_DELETABLE_message	附件不可刪除	Message for an error thrown upon an internal logic error where the user attempts to delete an attachment we marked as "not deletable"
 USER_FEEDBACK_ATTACHMENT_ERROR_FILE_SIZE_NOT_FOUND_message	無法確定附件的檔案大小	Message for an error thrown when the specified file metadata doesn't include information about the file size
 USER_FEEDBACK_ATTACHMENT_ERROR_FILE_URL_NOT_SPECIFIED_message	未指定附件的檔案URL	Message for an error thrown upon an internal logic error when the attachment URL was accessed by the attachment is still being gathered and doesn't yet have a URL
-USER_FEEDBACK_ATTACHMENT_ERROR_INVALID_FILE_TYPE_message	不允許使用檔案型別\"%@\"。允許的型別是：%@	Message for an error thrown when the user tries to attach a file type that isn't allowed. %@ represents the file type the user wanted to attach and the allowed file types, respectively.
+USER_FEEDBACK_ATTACHMENT_ERROR_INVALID_FILE_TYPE_message	不允許使用檔案類型\"%@\"。允許的類型是：%@	Message for an error thrown when the user tries to attach a file type that isn't allowed. %@ represents the file type the user wanted to attach and the allowed file types, respectively.
 USER_FEEDBACK_ATTACHMENT_ERROR_FILE_TOO_BIG_message	該檔案為%@位元組。最大允許位元組數為%@位元組。	Message for an error thrown when the user tries to attach a file that is too big. %@ represents the proposed file's size and the maximum allowable size, respectively.
-USER_FEEDBACK_ATTACHMENT_ERROR_TOO_MANY_OF_TYPE_message	僅允許使用%@個\"%@\"型別的附件	Message for an error thrown when the user tries to attach too many files of a specific type. %@ represents the maximum number of that type of file and the name of the file type, respectively.
+USER_FEEDBACK_ATTACHMENT_ERROR_TOO_MANY_OF_TYPE_message	僅允許使用%@個\"%@\"類型的附件	Message for an error thrown when the user tries to attach too many files of a specific type. %@ represents the maximum number of that type of file and the name of the file type, respectively.
 USER_FEEDBACK_ATTACHMENT_ERROR_TOO_MANY_message	僅允許%@個附件	Message for an error thrown when the user tries to attach too many files. %@ represents the maximum number of attachments.
 USER_FEEDBACK_ATTACHMENT_ERROR_INVALID_UPLOAD_URL_message	內部錯誤：附件上傳URL無效	Message for an error thrown when the client application attempts to upload to an invalid URL provided by our servers
 USER_FEEDBACK_ATTACHMENT_ERROR_TEMP_DIRECTORY_message	內部錯誤：無法建立臨時目錄	Message for an error thrown when the client application is unable to create a temporary directory
@@ -6728,7 +6728,7 @@ REGISTRATION_FIRST_SIGN_UP_title	註冊	The title for the first launch pop-up wi
 REGISTRATION_FIRST_SKIP_FOR_NOW_title	暫時跳過	The title for the skip for now button in the first launch pop-up window i
 REGISTRATION_LEGACY_SKIP_FOR_NOW_title	暫時跳過	The title for the skip for now button in the legacy license pop-up window
 REGISTRATION_LEGACY_GET_STARTED_label	開始使用	The label shown in the legacy license window prompting to migrate to a subscription
-REGISTRATION_LEGACY_MIGRATE_label	將您現有的授權遷移到訂閱，即可享用靈活定價、裝置管理、使用者賬戶等更多功能。	The label shown in the legacy license window prompting to migrate to a subscription
+REGISTRATION_LEGACY_MIGRATE_label	將您現有的授權遷移到訂閱，即可享用靈活定價、裝置管理、使用者帳戶等更多功能。	The label shown in the legacy license window prompting to migrate to a subscription
 REGISTRATION_LEGACY_MIGRATE_title	遷移	The title for the legacy license pop-up window for migrate button
 REGISTRATION_NO_SEATS_AVAILABLE_LEGACY_CANCEL_REGISTRATION_title	取消註冊	The title of the button to cancel registration
 REGISTRATION_NO_SEATS_AVAILABLE_LEGACY_CONTINUE_WITH_WATERMARKS_title	使用水印繼續	The title of the button to continue in seat inactive mode
@@ -6790,8 +6790,8 @@ BANNER_UPDATE_AVAILABLE_title	有可用的更新	The title of the update availab
 		
 SETTINGS_WINDOW_WINDOWS_title	ProPresenter 設定	Title of the settings window shown on windows when using the alt/tab window switcher
 SETTINGS_ACCOUNT_PAGE_title	帳戶	A title for the Accounts Page
-SETTINGS_ACCOUNT_PAGE_title_alternate	帳戶、使用者、登入、退出、登入、退出、註冊、註冊、解鎖程式碼、ProPresenter、ProContent、啟用、Renewed Vision、訪問、啟用程式碼、組織	Alternate titles for the Accounts settings page name. This is mainly used as synonyms for searching.
-SETTINGS_ACCOUNT_ACCOUNT_TYPE_label	帳戶型別	Label shown in Account tab of the Settings window for the account type
+SETTINGS_ACCOUNT_PAGE_title_alternate	帳戶、使用者、登入、退出、登入、退出、註冊、註冊、解鎖程式碼、ProPresenter、ProContent、啟用、Renewed Vision、存取、啟用程式碼、組織	Alternate titles for the Accounts settings page name. This is mainly used as synonyms for searching.
+SETTINGS_ACCOUNT_ACCOUNT_TYPE_label	帳戶類型	Label shown in Account tab of the Settings window for the account type
 SETTINGS_ACCOUNT_ADD_SEATS_BUTTON_title	新增席位...	Title shown in Account tab of the Settings window for the add seats button
 SETTINGS_ACCOUNT_AVAILABLE_SEATS_label	可用的席位	Label shown in Account tab of the Settings window for the available seats
 SETTINGS_ACCOUNT_CONFIRMATION_CODE_HELP_label	啟用碼可在啟用過程的最後一頁找到。想要啟用ProPresenter的話，請登入您的帳戶。	The help balloon text shown for the help image in the activation window
@@ -6826,13 +6826,13 @@ SETTINGS_ACCOUNT_SEAT_INACTIVE_label	未啟用	Label shown in Account tab of the
 SETTINGS_ACCOUNT_SEAT_STATE_ACTIVE_title	啟用	Title shown in Account tab of the Settings window of the seat state pop up menu for an active seat
 SETTINGS_ACCOUNT_SEAT_STATE_INACTIVE_title	未啟用	Title shown in Account tab of the Settings window of the seat state pop up menu for an inactive seat
 SETTINGS_ACCOUNT_SIGN_IN_BUTTON_title	登入	Title shown in Account tab of the Settings window for the sign in button
-SETTINGS_ACCOUNT_SIGN_IN_TO_ACCESS_PROCONTENT_label	登入訪問ProContent	Label shown in Account tab of the Settings window indicating that ProContent sign in is required
-SETTINGS_ACCOUNT_SIGN_IN_label	登入您的Renewed Vision帳戶\n以啟用ProPresenter並訪問ProContent。	Label shown in Account tab of the Settings window indicating that ProPresenter sign in is required
-SETTINGS_ACCOUNT_MIGRATE_label	將您現有的授權遷移到訂閱，即可享用靈活定價、裝置管理、使用者賬戶等更多功能！立即開始體驗吧！	Label shown in Account tab of the Settings window indicating that ProPresenter wants to be migrated to subscription
+SETTINGS_ACCOUNT_SIGN_IN_TO_ACCESS_PROCONTENT_label	登入以存取ProContent	Label shown in Account tab of the Settings window indicating that ProContent sign in is required
+SETTINGS_ACCOUNT_SIGN_IN_label	登入您的Renewed Vision帳戶\n以啟用ProPresenter並存取ProContent。	Label shown in Account tab of the Settings window indicating that ProPresenter sign in is required
+SETTINGS_ACCOUNT_MIGRATE_label	將您現有的授權遷移到訂閱，即可享用靈活定價、裝置管理、使用者帳戶等更多功能！立即開始體驗吧！	Label shown in Account tab of the Settings window indicating that ProPresenter wants to be migrated to subscription
 SETTINGS_ACCOUNT_SIGN_OUT_BUTTON_title	退出	Title shown in Account tab of the Settings window for the sign out button
 SETTINGS_ACCOUNT_SIGN_OUT_WARNING_message	您確定要退出嗎？	Message shown in an alert when signing out
 SETTINGS_ACCOUNT_SIGN_OUT_WARNING_info	退出%@的帳戶將使ProPresenter席位失效。	Information shown in an alert when signing out
-SETTINGS_ACCOUNT_SIGN_OUT_WARNING_WITH_CLOUD_info	退出 %@的賬戶將停用 ProPresenter 授權，所有已下載的雲工作區將停止同步。	Information shown in an alert when signing out with cloud
+SETTINGS_ACCOUNT_SIGN_OUT_WARNING_WITH_CLOUD_info	退出 %@的帳戶將停用 ProPresenter 授權，所有已下載的雲工作區將停止同步。	Information shown in an alert when signing out with cloud
 SETTINGS_ACCOUNT_SIGN_UP_BUTTON_title	註冊	Title shown in Account tab of the Settings window for the sign up button
 SETTINGS_ACCOUNT_MIGRATE_BUTTON_title	遷移	Title shown in Account tab of the Settings window for the migrate button
 SETTINGS_ACCOUNT_LEARN_MORE_BUTTON_title	瞭解更多	Title shown in Account tab of the Settings window for the learn more button
@@ -7004,11 +7004,11 @@ SETTINGS_NETWORK_TCP_CONNECTION_PORT_title	埠	A title for settings TCP connecti
 SETTINGS_NETWORK_API_DOCUMENTATION_BUTTON_title	API文件…	Title for the button to open the API documentation page
 		
 SETTINGS_INPUTS_PAGE_title	輸入	A title for the Inputs Page
-SETTINGS_INPUTS_PAGE_title_alternate	影片、音訊、聲音、輸入、配置、連線、攝像頭、麥克風、SDI、NDI、Blackmagic、裝置、直播	Alternate titles for the inputs settings page name. This is mainly used as synonyms for searching.
+SETTINGS_INPUTS_PAGE_title_alternate	影片、音訊、聲音、輸入、配置、連線、攝影機、麥克風、SDI、NDI、Blackmagic、裝置、直播	Alternate titles for the inputs settings page name. This is mainly used as synonyms for searching.
 SETTINGS_INPUTS_AUDIO_TRANSITION_DURATION_title	輸入音訊轉場時長	A title for the slider that sets the input audio transition time
 SETTINGS_INPUTS_NDI_INPUT_DISCOVERY_title	NDI輸入發現	A title for the button to open NDI inputs settings page
 SETTINGS_INPUTS_VIDEO_INPUTS_title	視訊輸入	A title for the tab button to show the video inputs user interface
-SETTINGS_INPUTS_VIDEO_INPUTS_title_alternate	影片、攝像頭、SDI、NDI、Blackmagic、裝置、直播	Alternate titles for the inputs settings video inputs. This is mainly used as synonyms for searching.
+SETTINGS_INPUTS_VIDEO_INPUTS_title_alternate	影片、攝影機、SDI、NDI、Blackmagic、裝置、直播	Alternate titles for the inputs settings video inputs. This is mainly used as synonyms for searching.
 SETTINGS_INPUTS_AUDIO_INPUTS_title	音訊輸入	A title for the tab button to show the audio inputs user interface
 SETTINGS_INPUTS_AUDIO_INPUTS_title_alternate	音訊、聲音、麥克風、裝置、頻道	Alternate titles for the inputs settings audio inputs. This is mainly used as synonyms for searching.
 SETTINGS_INPUTS_VIDEO_INPUT_NAME_title	名稱	A title for allowing to rename the video input
@@ -7088,7 +7088,7 @@ SETTINGS_INPUTS_AIRCAST_ALERT_RETRY_DOWNLOAD_BUTTON_title	重試下載	title of 
 		
 SETTINGS_DEVICES_PAGE_title	裝置	A title for the Devices Settings Page
 SETTINGS_DEVICE_SETTINGS_PAGE_title	裝置設定	A title for the settings Page for specific device (midi, dmx, syphon etc)
-SETTINGS_DEVICE_SETTINGS_PAGE_title_alternate	輸出、輸出、連線、連線、斷開、DMX、MIDI、硬體、源、目標、Art-Net、AMP、RossTalk、CITP、全域性快取、Ross、切換器、燈光、控制檯、伴侶	Alternate titles for the devices settings page name. This is mainly used as synonyms for searching.
+SETTINGS_DEVICE_SETTINGS_PAGE_title_alternate	輸出、輸出、連線、連線、斷開、DMX、MIDI、硬體、源、目標、Art-Net、AMP、RossTalk、CITP、全域性快取、Ross、切換器、燈光、控制台、伴侶	Alternate titles for the devices settings page name. This is mainly used as synonyms for searching.
 SETTINGS_DEVICE_SETTINGS_PAGE_ADD_DEVICE_label	新增裝置	The title used for the + button when no devices are present in the list
 SETTINGS_DEVICE_SETTINGS_PAGE_DEVICE_NAME_label	裝置名稱	The label used in the Device Settings page to mark the Device's name
 SETTINGS_DEVICE_SETTINGS_PAGE_DEVICE_NAME_prompt	裝置名稱	The placeholder text used for the Device's name in the Device Settings page
@@ -7336,8 +7336,8 @@ SETTINGS_PAGE_NETWORK_LINK_COULD_NOT_ADD_ERROR_message	無法新增連線	Messag
 SETTINGS_PAGE_NETWORK_LINK_COULD_NOT_ADD_ERROR_info	無法連線到“%@”。請再次核對機器中的設定並重試。	Info shown when creating a group is unsuccessful because the connection couldn't be established to the other computer. %@ is the name of the other computer.
 SETTINGS_PAGE_NETWORK_LINK_JOIN_GROUP_ERROR_message	無法加入群組	Message shown when joining a group is unsuccessful
 SETTINGS_PAGE_NETWORK_LINK_JOIN_GROUP_ERROR_info	目前無法加入“%@”。請檢查您的設定。	Info shown when joining a group is unsuccessful. The "%@" is the name of the group we tried to join.
-SETTINGS_PAGE_NETWORK_LINK_TIMEOUT_ERROR_message	新增連線超時	Message shown when a timout occurs when trying to add a connection.  creating a group is unsuccessful
-SETTINGS_PAGE_NETWORK_LINK_TIMEOUT_ERROR_info	在嘗試連線到埠“%@”上的“%@”時超時。請再次確認IP地址和埠是否正確並重試。	Info shown when creating a group is unsuccessful because the connection wasn't made within the expected amount of time. The first "%@" is the IP address we tried to connect to. The second "%@" is the port number.
+SETTINGS_PAGE_NETWORK_LINK_TIMEOUT_ERROR_message	新增連線逾時	Message shown when a timout occurs when trying to add a connection.  creating a group is unsuccessful
+SETTINGS_PAGE_NETWORK_LINK_TIMEOUT_ERROR_info	在嘗試連線到埠“%@”上的“%@”時逾時。請再次確認IP地址和埠是否正確並重試。	Info shown when creating a group is unsuccessful because the connection wasn't made within the expected amount of time. The first "%@" is the IP address we tried to connect to. The second "%@" is the port number.
 SETTINGS_PAGE_NETWORK_LINK_ADD_MEMBER_ERROR_message	無法新增成員	Message shown when the device the user attempted to connect to is already part of a group
 SETTINGS_PAGE_NETWORK_LINK_ADD_MEMBER_ERROR_info	“%@”已經是“%@”群組的成員	Info shown explaining that a device is already a member of a ProLink group
 SETTINGS_PAGE_NETWORK_LINK_INVALID_IP_ERROR_message	無效IP	Message shown when adding an invalid IP
@@ -7481,7 +7481,7 @@ SETTINGS_PLANNING_CENTER_LOGOUT_BUTTON_title	退出	A title for the planning cen
 		
 SETTINGS_MULTITRACKS_PAGE_title	MultiTracks	A title for the multitracks settings Page
 SETTINGS_MULTITRACKS_PAGE_title_alternate	曲目、和絃、自動化、歌詞、和絃圖、歌曲、匯入	Alternate titles for the multitracks settings page name. This is mainly used as synonyms for searching.
-SETTINGS_MULTITRACKS_MARKETING_description	利用MultiTracks搜尋可以匯入歌曲，訪問可自動生成的圖表和歌詞，並啟用播放功能自動更改投影片。	A description for multitracks marketing
+SETTINGS_MULTITRACKS_MARKETING_description	利用MultiTracks搜尋可以匯入歌曲，存取可自動產生的圖表和歌詞，並啟用播放功能自動更改投影片。	A description for multitracks marketing
 SETTINGS_MULTITRACKS_USER_title	使用者	A title for the multitracks user account name
 SETTINGS_MULTITRACKS_ORGANIZATION_title	組織	A title for the multitracks organization name
 SETTINGS_MULTITRACKS_LOGIN_BUTTON_title	登入	A title for the multitracks account Login button
@@ -7489,7 +7489,7 @@ SETTINGS_MULTITRACKS_LOGOUT_BUTTON_title	退出	A title for the multitracks acco
 		
 SETTINGS_SONGSELECT_PAGE_title	CCLI的SongSelect	A title for the songselect settings Page
 SETTINGS_SONGSELECT_PAGE_title_alternate	SongSelect、CCLI、歌詞、歌曲、匯入、版權	Alternate titles for the songselect settings page name. This is mainly used as synonyms for searching.
-SETTINGS_SONGSELECT_MARKETING_description	使用CCLI的SongSelect可直接訪問您的SongSelect帳戶，匯入歌詞和授權資訊，並透過ProPresenter自動報告歌曲的使用量。	A description for songselect marketing
+SETTINGS_SONGSELECT_MARKETING_description	使用CCLI的SongSelect可直接存取您的SongSelect帳戶，匯入歌詞和授權資訊，並透過ProPresenter自動報告歌曲的使用量。	A description for songselect marketing
 SETTINGS_SONGSELECT_USER_title	使用者	A title for the songselect user account name
 SETTINGS_SONGSELECT_AUTO_REPORT_USAGE_title	自動報告歌曲使用量到CCLI	A title for the songselect auto report song usage
 SETTINGS_SONGSELECT_LOGIN_BUTTON_title	登入	A title for the songselect account Login button
@@ -7579,7 +7579,7 @@ SETTINGS_SYNC_ALERT_ENABLE_MANAGE_MEDIA_AUTOMATICALLY_message	同步媒體將自
 SETTINGS_SYNC_ALERT_ENABLE_MANAGE_MEDIA_AUTOMATICALLY_info	要繼續嗎？	
 SETTINGS_SYNC_ALERT_REPLACE_SYNC_UP_message	此操作可能會導致資源庫中的檔案被刪除或覆蓋。	Alert shown when the sync process will delete or overwrite a file from the repository. Shown in order to verify the change by the user.
 SETTINGS_SYNC_ALERT_REPLACE_SYNC_DOWN_message	此操作可能會導致ProPresenter工作區中的檔案被刪除或覆蓋。	Alert shown when the sync process will delete or overwrite a file from the local files used by ProPresenter. Shown in order to verify the change by the user.
-SETTINGS_SYNC_ALERT_REPOSITORY_INCOMPATIBLE_message	此功能會把ProPresenter檔案同步到一個可以由多臺電腦訪問的公用資源庫。 \n\n在選取的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。	Alert shown when the selected repository folder has non-ProPresenter files
+SETTINGS_SYNC_ALERT_REPOSITORY_INCOMPATIBLE_message	此功能會把ProPresenter檔案同步到一個可以由多臺電腦存取的公用資源庫。 \n\n在選取的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。	Alert shown when the selected repository folder has non-ProPresenter files
 SETTINGS_SYNC_ALERT_DELETE_info	此操作不可撤消。	Alert info shown to indicate that the user will not be able to undo the deletion of the file.
 SETTINGS_SYNC_READY_SYNC_DOWN_title	已準備好從資源庫同步檔案	A title when read to sync files down from respository
 SETTINGS_SYNC_READY_SYNC_UP_title	已準備好同步資源庫中的檔案	A title when read to sync files up to the respository
@@ -7767,7 +7767,7 @@ TOOLBAR_EDITOR_MENU_INSERT_SHAPE_title	形狀	Title for menu item that adds a sh
 		
 MEDIA_MANAGER_FAILED_LAUNCH_AGENT_INSTALLATION_ALERT_title	安裝媒體管理器啟動代理失敗	Title for an alert when failing to install a launch agent for media management
 		
-MEDIA_MANAGER_FAILED_LAUNCH_AGENT_INSTALLATION_ALERT_info	ProPresenter無法安裝用於管理媒體和縮圖生成的輔助程序。繼續在此狀態下執行ProPresenter可能導致媒體永久性缺失縮圖。\n錯誤：%@	Informative description for an alert when failing to install a launch agent for media management
+MEDIA_MANAGER_FAILED_LAUNCH_AGENT_INSTALLATION_ALERT_info	ProPresenter無法安裝用於管理媒體和縮圖產生的輔助程式。繼續在此狀態下執行ProPresenter可能導致媒體永久性缺失縮圖。\n錯誤：%@	Informative description for an alert when failing to install a launch agent for media management
 		
 MEDIA_MANAGER_INTERNAL_FAILURE_ALERT_title	內部媒體管理器故障	Title for an alert shown when encountering an internal issue related to media management
 		
@@ -7827,9 +7827,9 @@ APP_BOOTSTRAP_ALERT_heading	ProPresenter啟動錯誤	Alert heading used when boo
 		
 APP_BOOTSTRAP_ALERT_message	ProPresenter服務在啟動過程中出現錯誤。應用程式將立即關閉。 \n若問題持續存在，請聯絡Renewed Vision技術支援。	Alert message used when bootstrapping core application fails.
 		
-LAUNCH_AGENTS_DISABLED_ALERT_message	後臺程序已停用	Alert title text notifying the user that they have disabled helpers for ProPresenter
+LAUNCH_AGENTS_DISABLED_ALERT_message	背景程式已停用	Alert title text notifying the user that they have disabled helpers for ProPresenter
 		
-LAUNCH_AGENTS_DISABLED_ALERT_info	ProPresenter需要後臺程序才能正常執行。在系統設定 > 通用 > 登入項中，請確保ProPresenter旁的開關已開啟。啟用後，請點選“重試”按鈕。	Alert informative text notifying the user that they have disabled helpers for ProPresenter, which must be enabled from System Settings > General > Login Items to function properly
+LAUNCH_AGENTS_DISABLED_ALERT_info	ProPresenter需要背景程式才能正常執行。在系統設定 > 通用 > 登入項中，請確保ProPresenter旁的開關已開啟。啟用後，請點選“重試”按鈕。	Alert informative text notifying the user that they have disabled helpers for ProPresenter, which must be enabled from System Settings > General > Login Items to function properly
 		
 LAUNCH_AGENTS_DISABLED_OPEN_SYSTEM_SETTINGS_button	開啟系統設定	Alert button title for opening system settings
 		
@@ -7841,7 +7841,7 @@ ACCOUNT_INFO_POPUP_SIGN_OUT_BUTTON_title	退出	Title of the Sign Out button in 
 		
 LOCALWORKSPACE_WORKSPACE_HEADER_title	工作區	The title for the Workspaces heading
 LOCALWORKSPACE_ACTIVE_WORKSPACE_title	啟用中的工作區	The title for the active workspace
-LOCALWORKSPACE_WORKSPACE_DESCRIPTION_title	更改在此ProPresenter例項中引用的工作區或支援檔案。	Label for the description of the workspace selection feature
+LOCALWORKSPACE_WORKSPACE_DESCRIPTION_title	更改在此ProPresenter執行個體中引用的工作區或支援檔案。	Label for the description of the workspace selection feature
 LOCALWORKSPACE_ADD_WORKSPACE_MENU_ITEM_title	新增工作區	The title for the add workspace menu item
 LOCALWORKSPACE_CREATE_NEW_WORKSPACE_MENU_ITEM_title	建立新工作區…	The title for the create new workspace menu item
 LOCALWORKSPACE_DUPLICATE_WORKSPACE_MENU_ITEM_title	Duplicate…	The title for the duplicate active workspace menu item
@@ -7898,7 +7898,7 @@ CLOUDWORKSPACE_CONVERT_TO_CLOUD_CONFIRM_button	遷移至雲端	The button title 
 CLOUDWORKSPACE_NEW_WORKSPACE_DIALOG_CHECKBOX_title	使雲工作區	The title for the checkbox to create a cloud workspace
 CLOUDWORKSPACE_NEW_WORKSPACE_DIALOG_subtext	未檢測到網路連線。只能建立本地工作區。 	The subtext to indicate cloud workspace can be created only when online
 CLOUDWORKSPACE_DIALOG_REMOVE_WORKSPACE_description	您確定要刪除此工作區嗎？	The description within the remove cloud workspace dialog shown to the user
-CLOUDWORKSPACE_DIALOG_REMOVE_WORKSPACE_subtext	此操作只能從您的本地裝置中移除工作區，但可以隨時重新下載。\n\n您的組織管理員可以在帳戶門戶中永久刪除此工作區。	The subtext on the remove cloud workspace dialog shown to the user
+CLOUDWORKSPACE_DIALOG_REMOVE_WORKSPACE_subtext	此操作只能從您的本地裝置中移除工作區，但可以隨時重新下載。\n\n您的組織管理員可以在帳戶平台中永久刪除此工作區。	The subtext on the remove cloud workspace dialog shown to the user
 CLOUDWORKSPACE_DIALOG_REMOVE_CLOUD_WORKSPACE_button	從裝置中刪除工作區	The title for remove button in the remove cloud workspace dialog shown to the user
 CLOUDWORKSPACE_WORKSPACE_DIALOG_DELETE_description	您確定要刪除 %@ 工作區嗎？	The description within the delete workspace dialog shown to the user if a cloud workspace
 CLOUDWORKSPACE_MAKE_LOCAL_COPY_MENU_ITEM_title	製作本地副本	The menu item title to make a local copy of the cloud workspace
@@ -8028,7 +8028,7 @@ CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_description	隨時隨地與團隊協
 CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_learn_more	瞭解更多	learn more button text for cloud onboarding returning users value page
 CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_easy_collaboration_title	輕鬆協作	title for easy collaboration section in cloud onboarding returning users value page
 CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_easy_collaboration_description	看看對方的編輯——順利、沒有衝突。	description for easy collaboration section in cloud onboarding returning users value page
-CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_access_anywhere_title	隨處訪問	title for access anywhere section in cloud onboarding returning users value page
+CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_access_anywhere_title	隨處存取	title for access anywhere section in cloud onboarding returning users value page
 CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_access_anywhere_description	從任何裝置開啟並編輯您的工作區。	description for access anywhere section in cloud onboarding returning users value page
 CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_auto_backup_title	自動打包	title for auto backup section in cloud onboarding returning users value page
 CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_auto_backup_description	自動同步到雲端，這樣您的工作就會受到保護。	description for auto backup section in cloud onboarding returning users value page
