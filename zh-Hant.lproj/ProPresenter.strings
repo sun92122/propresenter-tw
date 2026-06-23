@@ -726,9 +726,9 @@
 /* Title for menu item for importing PowerPoint as images */
 "MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_IMAGES_title" = "PowerPoint 轉換為圖片…";
 /* Title for menu item for importing PowerPoint as objects and Text */
-"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_OBJECTS_AND_TEXT_title" = "作為物件的電源點和文字…";
+"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_OBJECTS_AND_TEXT_title" = "PowerPoint 轉換為物件和文字…";
 /* Title for menu item for the new native PowerPoint importer */
-"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_PRESENTATION_title" = "PowerPoint作為簡報…";
+"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_PRESENTATION_title" = "PowerPoint 作為簡報…";
 /* Title for menu item that imports a song from SongSelect's API and converts the lyrics into a new presentation */
 "MAIN_MENU_FILE_IMPORT_SONGSELECT_title" = "CCLI的SongSelect…";
 /* Title for menu item that imports a song from MultiTracks's API and converts the lyrics into a new presentation */

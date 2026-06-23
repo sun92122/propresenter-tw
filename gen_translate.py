@@ -1,11 +1,11 @@
 """
-Usage: uv run gen_translate.py < original.tsv > zh-TW.lproj/ProPresenter.strings
+Usage: uv run gen_translate.py < original.tsv > zh-Hant.lproj/ProPresenter.strings
 
 original.tsv:
 KEY    VALUE    COMMENT
 KEY    VALUE    
 
-zh-TW.lproj/ProPresenter.strings:
+zh-Hant.lproj/ProPresenter.strings:
 /* Comment */
 "KEY" = "VALUE";
 """
