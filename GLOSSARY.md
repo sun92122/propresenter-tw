@@ -46,7 +46,7 @@
 | Alternate         | 替代         |
 | Announcement      | 公告         |
 | Arrange           | 排列         |
-| Arrangement       | 配置         |
+| Arrangement       | 改編         |
 | Aspect Ratio      | 長寬比       |
 | Assignment        | 分配         |
 | Audience          | 觀眾         |
@@ -70,7 +70,7 @@
 | Configuration     | 配置         |
 | Convert           | 轉換         |
 | Copy              | 拷貝         |
-| Corner Pinning    | 邊角固定     |
+| Corner Pinning    | 邊角定位     |
 | Create            | 建立         |
 | Cue               | 提示         |
 | Description       | 描述         |

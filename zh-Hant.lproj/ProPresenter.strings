@@ -148,7 +148,7 @@
 "GLOBAL_LOGOUT_title" = "退出";
 
 /* Global Enable title */
-"GLOBAL_DISABLE_title" = "禁用";
+"GLOBAL_DISABLE_title" = "停用";
 
 /* Global Enable title */
 "GLOBAL_ENABLE_title" = "啟用";
@@ -211,7 +211,7 @@
 "GLOBAL_MULTIPLE_VALUES" = "多重值";
 
 /* Global "No Selection" text used as a placeholder when the user needs to pick an item but hasn't yet */
-"GLOBAL_NO_SELECTION" = "未選中";
+"GLOBAL_NO_SELECTION" = "未選取";
 
 /* Title for the "Cut" action with regard to the clipboard */
 "GLOBAL_CUT_ACTION" = "剪下";
@@ -329,19 +329,19 @@
 "PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_STOP_MENU_ITEM_title" = "停止";
 
 /* Playback Behavior "Loop" menu item and/or button title, can be seen in playlist item context menus */
-"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_MENU_ITEM_title" = "迴圈";
+"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_MENU_ITEM_title" = "循環";
 
 /* Playback Behavior "Loop For Play Count" menu item and/or button title, can be seen in playlist item context menus */
-"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_COUNT_MENU_ITEM_title" = "迴圈播放次數…";
+"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_COUNT_MENU_ITEM_title" = "循環播放次數…";
 
 /* Playback Behavior "Loop For Play Count" menu item and/or button title, can be seen in playlist item context menus */
-"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_COUNT_title" = "播放迴圈次數";
+"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_COUNT_title" = "播放循環次數";
 
 /* Playback Behavior "Loop For Time" menu item and/or button title, can be seen in playlist item context menus */
-"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_TIME_MENU_ITEM_title" = "迴圈時間…";
+"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_TIME_MENU_ITEM_title" = "循環時間…";
 
 /* Playback Behavior "Loop For Time" menu item and/or button title, can be seen in playlist item context menus */
-"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_TIME_title" = "播放迴圈時長";
+"PLAYLIST_ITEM_GLOBAL_PLAYBACK_BEHAVIOR_LOOP_FOR_TIME_title" = "播放循環時長";
 
 /* Cue Completion Behavior "Next" menu item, can be seen in playlist item context menus */
 "PLAYLIST_ITEM_GLOBAL_CUE_COMPLETION_NEXT_MENU_ITEM_title" = "下一個";
@@ -471,7 +471,7 @@
 "ACTION_TYPE_CAPTURE_title" = "擷取";
 
 /* The title for the action which triggers an item in a playlist from the user's library */
-"ACTION_TYPE_LIBRARY_PLAYLIST_title" = "播放清單庫";
+"ACTION_TYPE_LIBRARY_PLAYLIST_title" = "播放清單資源庫";
 
 /* The title for the message action type */
 "ACTION_TYPE_MESSAGE_title" = "訊息";
@@ -522,7 +522,7 @@
 "MEDIA_SCALE_BEHAVIOR_STRETCH_TO_FILL_title" = "拉伸填充";
 
 /* Title for the custom fit behavior */
-"MEDIA_SCALE_BEHAVIOR_CUSTOM_FIT_title" = "自定義適配";
+"MEDIA_SCALE_BEHAVIOR_CUSTOM_FIT_title" = "自訂適配";
 
 /* Title for the scale and blur behavior */
 "MEDIA_SCALE_BEHAVIOR_SCALE_AND_BLUR_title" = "縮放 + 模糊";
@@ -600,7 +600,7 @@
 /* The shape name for a custom shape that isn't closed. This is just a curved line. */
 "GLOBAL_SHAPE_LINE" = "線條";
 /* The shape name for a custom shape that is closed */
-"GLOBAL_SHAPE_CUSTOM" = "自定義";
+"GLOBAL_SHAPE_CUSTOM" = "自訂";
 
 
 /* Title for a generic video input device */
@@ -714,7 +714,7 @@
 /* Title for menu item that creates a new, empty playlist */
 "MAIN_MENU_FILE_NEW_PLAYLIST_title" = "新建播放清單";
 /* Title for menu item that creates a new, empty library */
-"MAIN_MENU_FILE_NEW_LIBRARY_title" = "新建庫";
+"MAIN_MENU_FILE_NEW_LIBRARY_title" = "新增資源庫";
 /* Title for submenu that contains various ways the user can import presentations */
 "MAIN_MENU_FILE_IMPORT_SUBMENU_title" = "匯入";
 /* Title for menu item that imports a ProPresenter document from disk */
@@ -726,9 +726,9 @@
 /* Title for menu item for importing PowerPoint as images */
 "MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_IMAGES_title" = "PowerPoint 轉換為圖片…";
 /* Title for menu item for importing PowerPoint as objects and Text */
-"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_OBJECTS_AND_TEXT_title" = "PowerPoint 轉換為物件和文字…";
+"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_OBJECTS_AND_TEXT_title" = "作為物件的電源點和文字…";
 /* Title for menu item for the new native PowerPoint importer */
-"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_PRESENTATION_title" = "PowerPoint 作為簡報…";
+"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_PRESENTATION_title" = "PowerPoint作為簡報…";
 /* Title for menu item that imports a song from SongSelect's API and converts the lyrics into a new presentation */
 "MAIN_MENU_FILE_IMPORT_SONGSELECT_title" = "CCLI的SongSelect…";
 /* Title for menu item that imports a song from MultiTracks's API and converts the lyrics into a new presentation */
@@ -834,7 +834,7 @@
 /* Title for menu item that shows the currently triggered presentation on the announcements layer in the UI. Useful for when the user opens a different presentation and wants to jump back to the currently triggered presentation on the announcements layer. */
 "MAIN_MENU_PRESENTATION_SHOW_TRIGGERED_ANNOUNCEMENT_title" = "顯示已觸發的公告";
 /* Title for menu item that shows the presentation in the library. Useful when the user is on a presentation contained within a playlist and wants to see that same presentation in the library. */
-"MAIN_MENU_PRESENTATION_REVEAL_IN_LIBRARY_title" = "在庫中顯示";
+"MAIN_MENU_PRESENTATION_REVEAL_IN_LIBRARY_title" = "在資源庫中顯示";
 /* Title for menu item that allows the user to trigger slides only on stage screens instead of audience screens */
 "MAIN_MENU_PRESENTATION_SLIDE_ON_STAGE_SCREEN_ONLY_title" = "僅在舞臺螢幕顯示投影片";
 
@@ -917,7 +917,7 @@
 /* Title for menu item that sets text to be vertically middle/center aligned */
 "MAIN_MENU_EDITOR_TEXT_ALIGNMENT_MIDDLE_title" = "中部對齊";
 /* Title for menu item that contains a submenu to modify the element's arrangement within the current slide */
-"MAIN_MENU_EDITOR_ARRANGEMENT_SUBMENU_title" = "配置";
+"MAIN_MENU_EDITOR_ARRANGEMENT_SUBMENU_title" = "改編";
 /* Title for menu item that moves the selected item up by one in the z-order */
 "MAIN_MENU_EDITOR_ARRANGEMENT_BRING_FORWARD_title" = "上移一層";
 /* Title for menu item that moves the selected item to the top of the z-order */
@@ -1034,7 +1034,7 @@
 /* Title for menu item that enables stage screens (key is used for key mapping only) */
 "MAIN_MENU_SCREEN_ENABLE_STAGE_title" = "啟用舞臺";
 /* Title for menu item that disables audience/stage screens (key is used twice for both types of screen) */
-"MAIN_MENU_SCREEN_DISABLE_title" = "禁用";
+"MAIN_MENU_SCREEN_DISABLE_title" = "停用";
 /* Title for menu item showing the current audience look, which is appended programmatically so the end result will be "Live: {Audience Look Name}" */
 "MAIN_MENU_SCREEN_CURRENT_AUDIENCE_LOOK_title" = "直播：";
 /* Title for menu item that opens the Audience Looks window */
@@ -1159,7 +1159,7 @@
 /* Undo title for when the user sets the list of elements on the slide */
 "UNDO_SLIDE_ELEMENT_SET_plural" = "設定元素";
 /* Undo title for when the user rearranges their elements on the slide, changing the z-order */
-"UNDO_SLIDE_ELEMENT_ARRANGE" = "部署元素";
+"UNDO_SLIDE_ELEMENT_ARRANGE" = "排列元素";
 /* Undo title for when the user changes what causes an element to start building in or out */
 "UNDO_SLIDE_ELEMENT_BUILD_SET_START_TYPE" = "設定元素漸變開始";
 /* Undo title for when the user changes the delay between the build triggering and changes being rendered on the output */
@@ -1259,7 +1259,7 @@
 /* Undo title for when the user changes the playlist item source */
 "UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM" = "設定播放清單項目源";
 /* Undo title for when the user changes the show arrangement option */
-"UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM_SHOW_ARRANGEMENT" = "設定顯示部署";
+"UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM_SHOW_ARRANGEMENT" = "設定顯示改編";
 /* Undo title for when the user changes auto advance source type */
 "UNDO_DATA_LINK_TEXT_AUTO_ADVANCE_SOURCE" = "設定自動換片源";
 /* Undo title for when the user customizes the display format of the auto advance time remaining */
@@ -1267,7 +1267,7 @@
 /* Undo title for when the user changes the slide count source */
 "UNDO_DATA_LINK_TEXT_SLIDE_COUNT" = "設定投影片計數源";
 /* Undo title for when the user changes Ignore Looping Videos */
-"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEOS" = "設定忽略迴圈影片";
+"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEOS" = "設定忽略循環影片";
 /* Undo title for when the user changes the capture text type */
 "UNDO_DATA_LINK_TEXT_CAPTURE_TEXT_TYPE" = "設定擷取文字型別";
 /* Undo title for when the user customizes the display format of the capture elapsed time */
@@ -1279,7 +1279,7 @@
 /* Undo title for when the user changes the Video Countdown Source */
 "UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_SOURCE" = "設定影片倒計時源";
 /* Undo title for when the user changes Ignore Looping Audio */
-"UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_IGNORE_LOOPING_AUDIO" = "設定忽略迴圈音訊";
+"UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_IGNORE_LOOPING_AUDIO" = "設定忽略循環音訊";
 /* Undo title for when the user changes the display format for the time remaining on the currently playing audio */
 "UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_SET_FORMAT" = "設定音訊倒計時格式";
 /* Undo title for when the user changes the color triggers for the time value on the audio countdown timer */
@@ -1298,9 +1298,9 @@
 /* Undo title for when the user changes how fast the text ticker scrolls across the output */
 "UNDO_DATA_LINK_TEXT_TICKER_SET_PLAYRATE" = "設定文字播報的播放速度";
 /* Undo title for when the user enables or disables text looping on the output */
-"UNDO_DATA_LINK_TEXT_TICKER_LOOP_ENABLE" = "啟用文字播報迴圈";
+"UNDO_DATA_LINK_TEXT_TICKER_LOOP_ENABLE" = "啟用文字播報循環";
 /* Undo title for when the user changes the delay between when the text ends and when it plays again. Only applicable if text ticker loop is enabled. */
-"UNDO_DATA_LINK_TEXT_TICKER_SET_LOOP_DELAY" = "設定文字播報迴圈延時";
+"UNDO_DATA_LINK_TEXT_TICKER_SET_LOOP_DELAY" = "設定文字播報循環延遲";
 /* Undo title for when the user changes the delimiter between items in the text */
 "UNDO_DATA_LINK_TEXT_TICKER_SET_DELIMITER" = "設定文字播報分隔符";
 /* Undo title for when the user changes the manually input text to be shown in the text ticker */
@@ -1547,7 +1547,7 @@
 /* Undo title for when the user sets up a slide show on a presentation */
 "UNDO_DOCUMENT_PRESENTATION_SET_SLIDE_SHOW_DURATION" = "設定投影片顯示時長";
 /* Undo title for when the user changes the presentation's arrangement */
-"UNDO_DOCUMENT_PRESENTATION_SET_ARRANGEMENT" = "設定選中的部署";
+"UNDO_DOCUMENT_PRESENTATION_SET_ARRANGEMENT" = "設定選取的改編";
 /* Undo title for when the user sets the document to display as a presentation or an announcement */
 "UNDO_DOCUMENT_PRESENTATION_SET_CONTENT_DESTINATION" = "設定內容終端";
 /* Undo title for when the user changes the presentation's chord chart */
@@ -1573,19 +1573,19 @@
 /* Undo title for when the user moves multiple groups within a presentation */
 "UNDO_DOCUMENT_PRESENTATION_GROUP_MOVE_plural" = "移動群組";
 /* Undo title for when the user adds an arrangement to a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD" = "新增部署";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD" = "新增改編";
 /* Undo title for when the user adds multiple arrangements to a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD_plural" = "新增部署";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD_plural" = "新增改編";
 /* Undo title for when the user removes an arrangement from a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE" = "移除部署";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE" = "移除改編";
 /* Undo title for when the user removes multiple arrangements from a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_plural" = "移除部署";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_plural" = "移除改編";
 /* Undo title for when the user removes all arrangements from a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_ALL" = "移除全部部署";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_ALL" = "移除全部改編";
 /* Undo title for when the user sets the arrangements in a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_SET" = "設定部署";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_SET" = "設定改編";
 /* Undo title for when the user moves an arrangement within a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_MOVE" = "移動部署";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_MOVE" = "移動改編";
 
 /* Undo title for when the user enables or disables the slide */
 "UNDO_DOCUMENT_PRESENTATION_SLIDE_SET_ENABLED" = "設定投影片已啟用";
@@ -1595,31 +1595,31 @@
 "UNDO_DOCUMENT_PRESENTATION_SLIDE_SET_HOTKEY" = "設定投影片熱鍵";
 
 /* Undo title for when the user changes the timecode enable state for a presentation's timeline */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_TIMECODE_ENABLE" = "設定時間線啟用時間碼";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_TIMECODE_ENABLE" = "設定時間軸啟用時間碼";
 /* Undo title for when the user sets the base timecode value for a presentation's timeline */
 "UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_BASE_TIMECODE_TIME" = "設定基線時間碼時間";
 /* Undo title for when the user changes the audio track to play in the presentation's timeline */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_AUDIO_TRACK" = "設定選中時間線音軌";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_AUDIO_TRACK" = "設定選取時間軸音軌";
 /* Undo title for when the user changes the duration of the timeline */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_DURATION" = "設定時間線時長";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_DURATION" = "設定時間軸時長";
 /* Undo title for when the user enables or disables looping on the timeline */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_LOOP" = "設定時間線是否迴圈";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_SET_LOOP" = "設定時間軸是否循環";
 /* Undo title for when the user changes the zoom level of the timeline */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_ZOOM" = "設定時間線縮放";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_ZOOM" = "設定時間軸縮放";
 /* Undo title for when the user adds a timeline cue. This is distinctly different from a "cue" and belongs only in the timeline. */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_INSERT" = "插入時間線提示";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_INSERT" = "插入時間軸提示";
 /* Undo title for when the user adds multiple timeline cues */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_INSERT_plural" = "插入時間線提示";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_INSERT_plural" = "插入時間軸提示";
 /* Undo title for when the user removes a timeline cue */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REMOVE" = "移除時間線提示";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REMOVE" = "移除時間軸提示";
 /* Undo title for when the user removes multiple timeline cues */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REMOVE_plural" = "移除時間線提示";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REMOVE_plural" = "移除時間軸提示";
 /* Undo title for when the user replaces a timeline cue */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REPLACE" = "替換時間線提示";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REPLACE" = "替換時間軸提示";
 /* Undo title for when the user replaces multiple timeline cues */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REPLACE_plural" = "替換時間線提示";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_REPLACE_plural" = "替換時間軸提示";
 /* Undo title for when the user moves a timeline cue within the timeline */
-"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_MOVE" = "移動時間線提示";
+"UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_MOVE" = "移動時間軸提示";
 /* Undo title for when the user sets the trigger time of a timeline cue */
 "UNDO_DOCUMENT_PRESENTATION_TIMELINE_CUE_SET_TRIGGER_TIME" = "設定觸發器時間";
 /* Undo title for when the user sets the presentation cue to be triggered by the timeline cue /* Not used on macOS - kept to keep Window happy */ */
@@ -1702,7 +1702,7 @@
 /* Undo title for when the user enables props in an audience look */
 "UNDO_AUDIENCE_LOOK_ENABLE_PROPS" = "啟用道具";
 /* Undo title for when the user disables props in an audience look */
-"UNDO_AUDIENCE_LOOK_DISABLE_PROPS" = "禁用道具";
+"UNDO_AUDIENCE_LOOK_DISABLE_PROPS" = "停用道具";
 /* Undo title for when the user enables messages in an audience look */
 "UNDO_AUDIENCE_LOOK_ENABLE_MESSAGES" = "開啟訊息";
 /* Undo title for when the user disables messages in an audience look */
@@ -1710,21 +1710,21 @@
 /* Undo title for when the user enables announcements in an audience look */
 "UNDO_AUDIENCE_LOOK_ENABLE_ANNOUNCEMENTS" = "啟用公告";
 /* Undo title for when the user disables announcements in an audience look */
-"UNDO_AUDIENCE_LOOK_DISABLE_ANNOUNCEMENTS" = "禁用公告";
+"UNDO_AUDIENCE_LOOK_DISABLE_ANNOUNCEMENTS" = "停用公告";
 /* Undo title for when the user changes the alternate theme to be used on triggered slides using this audience look */
 "UNDO_AUDIENCE_LOOK_SET_ALTERNATE_THEME" = "設定備用主題";
 /* Undo title for when the user enables showing slides in this audience look */
 "UNDO_AUDIENCE_LOOK_ENABLE_FOREGROUND" = "啟用投影片";
 /* Undo title for when the user disables showing slides in this audience look */
-"UNDO_AUDIENCE_LOOK_DISABLE_FOREGROUND" = "禁用投影片";
+"UNDO_AUDIENCE_LOOK_DISABLE_FOREGROUND" = "停用投影片";
 /* Undo title for when the user enables showing background media in this audience look */
 "UNDO_AUDIENCE_LOOK_ENABLE_BACKGROUND" = "啟用媒體";
 /* Undo title for when the user disables showing background media in this audience look */
-"UNDO_AUDIENCE_LOOK_DISABLE_BACKGROUND" = "禁用媒體";
+"UNDO_AUDIENCE_LOOK_DISABLE_BACKGROUND" = "停用媒體";
 /* Undo title for when the user enables showing video inputs in this audience look */
 "UNDO_AUDIENCE_LOOK_ENABLE_VIDEO_INPUT" = "啟用視訊輸入";
 /* Undo title for when the user disables showing video inputs in this audience look */
-"UNDO_AUDIENCE_LOOK_DISABLE_VIDEO_INPUT" = "禁用視訊輸入";
+"UNDO_AUDIENCE_LOOK_DISABLE_VIDEO_INPUT" = "停用視訊輸入";
 /* Undo title for when the user reorders an audience look in the list of audience looks */
 "UNDO_AUDIENCE_LOOK_MOVE" = "移動檢視";
 /* Undo title for when the user inserts a new audience look into the list of audience looks */
@@ -1762,13 +1762,13 @@
 /* Undo title for when the user renames a ProScreen */
 "UNDO_SCREEN_SET_NAME" = "設定ProScreen名稱";
 /* Undo title for when the user changes the arrangement of outputs within a ProScreen */
-"UNDO_SCREEN_SET_ARRANGEMENT_TYPE" = "設定部署型別";
+"UNDO_SCREEN_SET_ARRANGEMENT_TYPE" = "設定改編型別";
 /* Undo title for when the user changes the background color of a ProScreen */
 "UNDO_SCREEN_SET_BACKGROUND_COLOR" = "設定螢幕背景顏色";
 /* Undo title for when the user enables or disables the background color of a ProScreen */
 "UNDO_SCREEN_ENABLE_BACKGROUND_COLOR" = "啟用螢幕背景顏色";
 /* Undo title for when the user disables the rendering of a ProScreen */
-"UNDO_SCREEN_DISABLE_RENDERING" = "禁用渲染";
+"UNDO_SCREEN_DISABLE_RENDERING" = "停用渲染";
 /* Undo title for when the user enables the rendering of a ProScreen */
 "UNDO_SCREEN_ENABLE_RENDERING" = "啟用渲染";
 
@@ -1789,7 +1789,7 @@
 /* Undo title for when the user enables the corner pinning option, which allows the user to customize where the corners of the screen are. This allows non-rectangular screens. */
 "UNDO_SCREEN_CONFIGURATION_ENABLE_CORNER_PINNING" = "啟用邊角定位";
 /* Undo title for when the user disables the corner pinning option */
-"UNDO_SCREEN_CONFIGURATION_DISABLE_CORNER_PINNING" = "禁用邊角定位";
+"UNDO_SCREEN_CONFIGURATION_DISABLE_CORNER_PINNING" = "停用邊角定位";
 /* Undo title for when the user changes the red color level on the output */
 "UNDO_SCREEN_CONFIGURATION_SET_RED_LEVEL" = "設定螢幕紅色等級";
 /* Undo title for when the user changes the green color level on the output */
@@ -1830,7 +1830,7 @@
 /* Undo title for when the user changes the resolution, frame rate, etc... of an output */
 "UNDO_SCREEN_CONFIGURATION_SET_OUTPUT_MODE" = "設定輸出模式";
 /* Undo title for when the user changes the video delay of an output */
-"UNDO_SCREEN_CONFIGURATION_SET_VIDEO_DELAY" = "設定影片延時";
+"UNDO_SCREEN_CONFIGURATION_SET_VIDEO_DELAY" = "設定影片延遲";
 /* Undo title for when the user changes a corner pinning value */
 "UNDO_SCREEN_CONFIGURATION_ADJUST_CORNER_PINNING" = "邊角定位調節";
 /* Undo title for when the user resets all corner pinning values to the defaults */
@@ -1861,7 +1861,7 @@
 /* Undo title for when the user enables an effect */
 "UNDO_EFFECT_ENABLE" = "設定特效已啟用";
 /* Undo title for when the user disables an effect */
-"UNDO_EFFECT_DISABLE" = "設定特效已禁用";
+"UNDO_EFFECT_DISABLE" = "設定特效已停用";
 /* Undo title for when the user inserts an effect into a list of effects */
 "UNDO_EFFECTS_INSERT" = "插入特效";
 /* Undo title for when the user inserts multiple effects into a list of effects */
@@ -2027,7 +2027,7 @@
 /* Undo title for when the user enables fill on an element */
 "UNDO_CANVAS_ELEMENT_FILL_ENABLED" = "啟用填充";
 /* Undo title for when the user disables fill on an element */
-"UNDO_CANVAS_ELEMENT_FILL_DISABLED" = "禁用填充";
+"UNDO_CANVAS_ELEMENT_FILL_DISABLED" = "停用填充";
 
 /* Undo title for when the user enables a stroke around a shape */
 "UNDO_CANVAS_ELEMENT_STROKE_ENABLED" = "啟用描邊";
@@ -2242,13 +2242,13 @@
 "UNDO_PREFERENCES_IMPORT_SET_DURATION" = "偏好設定時長";
 
 /* Undo title for when the user moves an item from one library to another library */
-"UNDO_LIBRARY_MOVE_ITEM" = "移動庫項目";
+"UNDO_LIBRARY_MOVE_ITEM" = "移動資源庫項目";
 /* Undo title for when the user moves multiple items from one library to another library */
-"UNDO_LIBRARY_MOVE_ITEM_plural" = "移動庫項目";
+"UNDO_LIBRARY_MOVE_ITEM_plural" = "移動資源庫項目";
 /* Undo title for when the user copies an item from one library to another library */
-"UNDO_LIBRARY_COPY_ITEM" = "拷貝庫項目";
+"UNDO_LIBRARY_COPY_ITEM" = "拷貝資源庫項目";
 /* Undo title for when the user copies multiple items from one library to another library */
-"UNDO_LIBRARY_COPY_ITEM_plural" = "拷貝庫項目";
+"UNDO_LIBRARY_COPY_ITEM_plural" = "拷貝資源庫項目";
 
 /* Undo title for when the user adds a playlist */
 "UNDO_PLAYLIST_ADD" = "新增播放清單";
@@ -2323,7 +2323,7 @@
 /* Undo title for when the user changes the rotation for custom scaling */
 "UNDO_MEDIA_SET_SOURCE_ROTATION" = "設定源旋轉";
 /* Undo title for when the user changes the area of the media we use to render. By default this matches the media's size but it can be adjusted to show only a portion of the media. */
-"UNDO_MEDIA_SET_CUSTOM_IMAGE_BOUNDS" = "設定自定義圖片邊界";
+"UNDO_MEDIA_SET_CUSTOM_IMAGE_BOUNDS" = "設定自訂圖片邊界";
 /* Undo title for when the user inverts the alpha component of an image */
 "UNDO_MEDIA_SET_ALPHA_INVERTED" = "反轉圖片Alpha";
 /* Undo title for when the user enables or disables cropping an image/video */
@@ -2352,11 +2352,11 @@
 /* Undo title for when the user changes the end behavior for this media item */
 "UNDO_MEDIA_PROPERTIES_VIDEO_SET_END_BEHAVIOR" = "設定結束行為";
 /* Undo title for when the user enables soft loop (loop, but with a dissolve transition) */
-"UNDO_MEDIA_PROPERTIES_VIDEO_SOFT_LOOP_ENABLE" = "啟用軟迴圈";
+"UNDO_MEDIA_PROPERTIES_VIDEO_SOFT_LOOP_ENABLE" = "啟用軟循環";
 /* Undo title for when the user disables soft loop */
-"UNDO_MEDIA_PROPERTIES_VIDEO_SOFT_LOOP_DISABLE" = "禁用軟迴圈";
+"UNDO_MEDIA_PROPERTIES_VIDEO_SOFT_LOOP_DISABLE" = "停用軟循環";
 /* Undo title for when the user changes the time for the dissolve transition between the end of the video and the start of when it plays again */
-"UNDO_MEDIA_PROPERTIES_VIDEO_SOFT_LOOP_SET_TIME" = "設定軟迴圈時間";
+"UNDO_MEDIA_PROPERTIES_VIDEO_SOFT_LOOP_SET_TIME" = "設定軟循環時間";
 
 /* Undo title for when the user changes how fast or slow the media plays */
 "UNDO_MEDIA_PROPERTIES_AUDIO_SET_PLAY_RATE" = "更改播放速度";
@@ -2379,9 +2379,9 @@
 /* Undo title for when the user changes whether the video stops, loops, etc... */
 "UNDO_MEDIA_PROPERTIES_AUDIO_SET_PLAYBACK_BEHAVIOR" = "設定播放行為";
 /* Undo title for when the user sets how long the video should loop for */
-"UNDO_MEDIA_PROPERTIES_AUDIO_SET_LOOP_TIME" = "設定迴圈時間";
+"UNDO_MEDIA_PROPERTIES_AUDIO_SET_LOOP_TIME" = "設定循環時間";
 /* Undo title for when the user sets how many times the video should loop */
-"UNDO_MEDIA_PROPERTIES_AUDIO_SET_TIMES_TO_LOOP" = "設定迴圈的次數";
+"UNDO_MEDIA_PROPERTIES_AUDIO_SET_TIMES_TO_LOOP" = "設定循環的次數";
 /* Undo title for when the end point for the audio is changed */
 "UNDO_MEDIA_PROPERTIES_AUDIO_SET_END_POINT" = "設定音訊結束點";
 /* Undo title for when the user changes the audio volume for the media */
@@ -2420,7 +2420,7 @@
 /* Undo title for when the user enables the ProPresenter calendar to schedule triggering items at specific times */
 "UNDO_CALENDAR_ENABLE" = "啟用行事曆";
 /* Undo title for when the user disables the ProPresenter calendar */
-"UNDO_CALENDAR_DISABLE" = "禁用行事曆";
+"UNDO_CALENDAR_DISABLE" = "停用行事曆";
 /* Undo title for when the user inserts a calendar event */
 "UNDO_CALENDAR_EVENT_INSERT" = "插入事件";
 /* Undo title for when the user inserts multiple calendar events */
@@ -2726,7 +2726,7 @@
 /* Title for a menu item that changes the zoom level. %i is the zoom percentage as an integer. %% is a percent symbol. The result looks like "25%" */
 "EDITOR_ZOOM_MENU_ITEM_title" = "%i%%";
 /* Title for a menu item that allows the user to type in a custom zoom percentage */
-"EDITOR_ZOOM_CUSTOM_ITEM_title" = "自定義…";
+"EDITOR_ZOOM_CUSTOM_ITEM_title" = "自訂…";
 /* Title for a menu item that sets the zoom level to automatically fit the slide to the editor */
 "EDITOR_ZOOM_FIT_title" = "適應";
 
@@ -2810,7 +2810,7 @@
 /* Title for menu item that moves the selected elements to the bottom of the Z-order */
 "EDITOR_MENU_SEND_BACK_title" = "置於底層";
 /* Title for menu item that shows for the insertion of a custom shape in the editor */
-"EDITOR_MENU_INSERT_CUSTOM_SHAPE_title" = "自定義形狀";
+"EDITOR_MENU_INSERT_CUSTOM_SHAPE_title" = "自訂形狀";
 
 /* Label shown above the outline when editing presentations, but no presentation is selected. Usually not shown in the UI. */
 "EDITOR_OUTLINE_PRESENTATION_label" = "投影片";
@@ -2880,7 +2880,7 @@
 /* Label for a popover shown when beginning a custom drawing */
 "EDITOR_POPOVER_CUSTOM_SHAPE_DRAWING_STEP_ONE_label" = "點選任意地方可以開始您的路徑。";
 /* Shown after the first point has been placed. Instructs the user how to create and manipulate lines */
-"EDITOR_POPOVER_CUSTOM_SHAPE_DRAWING_STEP_TWO_label" = "點選可以建立一條線。\n點選並拖拽可以建立一條曲線。";
+"EDITOR_POPOVER_CUSTOM_SHAPE_DRAWING_STEP_TWO_label" = "點選可以建立一條線。\n點選並拖曳可以建立一條曲線。";
 /* Shown after the second point has been placed. Instructs the user how to close the path or end the drawing */
 "EDITOR_POPOVER_CUSTOM_SHAPE_DRAWING_STEP_THREE_label" = "點選第一個點即可閉合路徑。\n按下ESC鍵可以結束編輯。";
 
@@ -2940,7 +2940,7 @@
 /* Label for the popup button that changes the size of the slides in the current presentation */
 "EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_SIZE_label" = "大小";
 /* The label displayed next to the slide size menu when the slide's size does not match any available screen sizes */
-"EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_SIZE_MISMATCH_label" = "選中尺寸和任何已配置的螢幕都不匹配";
+"EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_SIZE_MISMATCH_label" = "選取尺寸和任何已配置的螢幕都不匹配";
 /* The button title for the button that resizes the slides to match the available screen size */
 "EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_SIZE_MISMATCH_BUTTON_title" = "調整大小";
 /* The text in the size popup button when no size is selected. This should never happen but this text is to cover the possibility it does. */
@@ -2950,7 +2950,7 @@
 /* Header in the slide size popup menu for a list of common screen sizes (1920x1080 for example) */
 "EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_COMMON_SCREEN_SIZES_HEADER_label" = "常用尺寸";
 /* Title for the menu item that allows the user to enter a custom size for their slide */
-"EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_CUSTOM_SCREEN_SIZE_ITEM_title" = "自定義尺寸…";
+"EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_CUSTOM_SCREEN_SIZE_ITEM_title" = "自訂尺寸…";
 /* Instructions for the custom size dialog that lets the user set a custom slide width and height */
 "EDITOR_PRESENTATION_PRESENTATION_INSPECTOR_CUSTOM_SIZE_DESCRIPTION_label" = "輸入投影片的寬度和高度。";
 /* Instructions for the window that lets the user resize their slide to the resolution of one of their screens */
@@ -3039,7 +3039,7 @@
 /* Tooltip for the button that ensures width and height are locked relative to each other, so the shape's width to height ratio doesn't change */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_ASPECT_RATIO_LOCK_BUTTON_tooltip" = "保留高寬比";
 /* Tooltip shown over the disabled height control when the user sets the height to automatically adjust based on the size of its text */
-"EDITOR_PRESENTATION_SHAPE_INSPECTOR_HEIGHT_CHANGE_DISABLED_tooltip" = "一個或更多已選的元素高度由文字決定。在文字標籤頁上禁用文字縮放即可手動設定高度。";
+"EDITOR_PRESENTATION_SHAPE_INSPECTOR_HEIGHT_CHANGE_DISABLED_tooltip" = "一個或更多已選的元素高度由文字決定。在文字標籤頁上停用文字縮放即可手動設定高度。";
 /* Label for transformations that can be applied to the shape */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_TRANSFORM_label" = "變形";
 /* Label for the control for the shape's rotation */
@@ -3067,7 +3067,7 @@
 /* Informative text shown within an alert for when the user inputs an invalid URL */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_FILL_INVALID_URL_info" = "請輸入有效的URL來設定網路填充";
 /* Label for the current URL when no URL is selected */
-"EDITOR_PRESENTATION_SHAPE_INSPECTOR_NO_FILE_SELECTED_label" = "未選中檔案";
+"EDITOR_PRESENTATION_SHAPE_INSPECTOR_NO_FILE_SELECTED_label" = "未選取檔案";
 /* Title for button which allows the user to select a media file */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_CHOOSE_FILE_BUTTON_title" = "選擇";
 /* Title for button which allows the user to replace their selected media file with a different media file */
@@ -3109,7 +3109,7 @@
 /* Menu item for showing the slide element when none of the specified conditions are met */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_VISIBILITY_NO_CONDITIONS_MET_title" = "以下沒有條件符合";
 /* Placeholder menu item for when multiple slide elements are selected with different "Object is shown when:" selections */
-"EDITOR_PRESENTATION_SHAPE_INSPECTOR_VISIBILITY_MULTIPLE_CONDITIONS_SELECTED_label" = "已選中多個條件";
+"EDITOR_PRESENTATION_SHAPE_INSPECTOR_VISIBILITY_MULTIPLE_CONDITIONS_SELECTED_label" = "已選取多個條件";
 
 
 /* Title for the text inspector */
@@ -3125,7 +3125,7 @@
 /* Title for the checkbox for text strikethrough */
 "EDITOR_PRESENTATION_TEXT_POPOVER_STRIKETHROUGH_BUTTON_title" = "刪除線";
 /* Title for the checkbox for enabling custom underline color */
-"EDITOR_PRESENTATION_TEXT_POPOVER_UNDERLINE_COLOR_BUTTON_title" = "自定義下劃線顏色";
+"EDITOR_PRESENTATION_TEXT_POPOVER_UNDERLINE_COLOR_BUTTON_title" = "自訂下劃線顏色";
 /* Label for the control that sets the text background color */
 "EDITOR_PRESENTATION_TEXT_POPOVER_TEXT_BACKGROUND_label" = "文字背景";
 /* Label for the control that sets capitalization style */
@@ -3320,7 +3320,7 @@
 /* Label for how fast the text ticker scrolls text across the screen */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_SCROLL_SPEED_label" = "滾動速度";
 /* Label for controls regarding text ticker looping the text */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_LOOP_label" = "迴圈";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_LOOP_label" = "循環";
 /* Title for button that enables the loop on the text ticker */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_LOOP_ENABLE_BUTTON_title" = "啟用：";
 /* Label for the delay between text looping in the text ticker */
@@ -3424,7 +3424,7 @@
 /* Title of the button to retry preauthorizing content use */
 "EDITOR_MULTITRACKS_LICENSED_UNAUHTORIZED_RETRY_BUTTON_title" = "重試";
 /* Notice display in overlay when checking status of MultiTracks account */
-"EDITOR_MULTITRACKS_CHECK_ACCOUNT_STATUS_label" = "正在檢查賬號狀態...";
+"EDITOR_MULTITRACKS_CHECK_ACCOUNT_STATUS_label" = "正在檢查帳戶狀態...";
 
 /* Title of the of the menu to add left tab stop */
 "EDITOR_ADD_LEFT_TABSTOP_title" = "左齊欄標";
@@ -3518,7 +3518,7 @@
 /* Title for a menu item with specific links to the next slide's group text */
 "TEXT_LINK_GROUP_NAME_NEXT_SLIDE_title" = "下一個投影片";
 /* Title for a menu item with specific links to the next group text */
-"TEXT_LINK_GROUP_NAME_NEXT_GROUP_title" = "部署中的下一個";
+"TEXT_LINK_GROUP_NAME_NEXT_GROUP_title" = "改編中的下一個";
 /* Title for a menu item for current slide label data link in stage editor */
 "TEXT_LINK_SLIDE_LABEL_CURRENT_SLIDE_title" = "當前投影片";
 /* Title for a menu item for next slide label data link in stage editor */
@@ -3546,7 +3546,7 @@
 /* Placeholder for a text link to the current playlist */
 "TEXT_LINK_PLAYLIST_ITEM_PARENT_PLAYLIST_PLACEHOLDER_title" = "播放清單名稱";
 /* Name for the option to display the arrangement name along with the playlist item */
-"TEXT_LINK_PLAYLIST_ITEM_SHOW_ARRANGEMENT_title" = "顯示部署";
+"TEXT_LINK_PLAYLIST_ITEM_SHOW_ARRANGEMENT_title" = "顯示改編";
 /* Placeholder for a text link to either the current or next playlist item */
 "TEXT_LINK_PLAYLIST_ITEM_PLACEHOLDER_title" = "播放清單項目名稱";
 /* Placeholder for a text link to either the current or next playlist header */
@@ -3593,11 +3593,11 @@
 /* Name for a text link to the remaining time on the currently playing video. Shown for stage layouts. */
 "TEXT_LINK_VIDEO_COUNTDOWN_title" = "影片倒計時";
 /* Option for the video countdown text link that doesn't show the current time remaining when the video is set to loop */
-"TEXT_LINK_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEO_OPTION_title" = "忽略迴圈影片";
+"TEXT_LINK_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEO_OPTION_title" = "忽略循環影片";
 /* Name for the audio countdown text link, used in stage layouts to show the countdown till the audio is finished playing */
 "TEXT_LINK_AUDIO_COUNTDOWN_title" = "音訊倒計時";
 /* Option for the audio countdown text link that doesn't show the current time remaining when the audio is set to loop */
-"TEXT_LINK_AUDIO_COUNTDOWN_IGNORE_LOOPING_AUDIO_OPTION_title" = "忽略迴圈音訊";
+"TEXT_LINK_AUDIO_COUNTDOWN_IGNORE_LOOPING_AUDIO_OPTION_title" = "忽略循環音訊";
 /* Name for a text link to CCLI information. Shown for the CCLI editor. */
 "TEXT_LINK_CCLI_title" = "CCLI";
 /* Name for a text link to the current timecode value */
@@ -3705,9 +3705,9 @@
 /* Title for the condition where the currently triggered video is not playing. See "VISIBILITY_LINK_VIDEO_COUNTDOWN_title" */
 "VISIBILITY_LINK_CONDITION_VIDEO_COUNTDOWN_IS_NOT_PLAYING_title" = "未播放";
 /* Title for the condition where the currently triggered video is set to loop. See "VISIBILITY_LINK_VIDEO_COUNTDOWN_title" */
-"VISIBILITY_LINK_CONDITION_VIDEO_COUNTDOWN_IS_LOOPING_title" = "是迴圈的";
+"VISIBILITY_LINK_CONDITION_VIDEO_COUNTDOWN_IS_LOOPING_title" = "是循環的";
 /* Title for the condition where the currently triggered video is not set to loop. See "VISIBILITY_LINK_VIDEO_COUNTDOWN_title" */
-"VISIBILITY_LINK_CONDITION_VIDEO_COUNTDOWN_IS_NOT_LOOPING_title" = "是不迴圈的";
+"VISIBILITY_LINK_CONDITION_VIDEO_COUNTDOWN_IS_NOT_LOOPING_title" = "是不循環的";
 
 /* Title for the condition where the currently playing audio has time remaining. See "VISIBILITY_LINK_AUDIO_COUNTDOWN_title" */
 "VISIBILITY_LINK_CONDITION_AUDIO_COUNTDOWN_HAS_TIME_REMAINING_title" = "有剩餘時間";
@@ -3718,18 +3718,18 @@
 /* Title for the condition where the currently triggered audio is not playing. See "VISIBILITY_LINK_AUDIO_COUNTDOWN_title" */
 "VISIBILITY_LINK_CONDITION_AUDIO_COUNTDOWN_IS_NOT_PLAYING_title" = "未播放";
 /* Title for the condition where the currently triggered audio is set to loop. See "VISIBILITY_LINK_AUDIO_COUNTDOWN_title" */
-"VISIBILITY_LINK_CONDITION_AUDIO_COUNTDOWN_IS_LOOPING_title" = "在迴圈";
+"VISIBILITY_LINK_CONDITION_AUDIO_COUNTDOWN_IS_LOOPING_title" = "在循環";
 /* Title for the condition where the currently triggered audio is not set to loop. See "VISIBILITY_LINK_AUDIO_COUNTDOWN_title" */
-"VISIBILITY_LINK_CONDITION_AUDIO_COUNTDOWN_IS_NOT_LOOPING_title" = "未迴圈";
+"VISIBILITY_LINK_CONDITION_AUDIO_COUNTDOWN_IS_NOT_LOOPING_title" = "未循環";
 
 /* Title for the condition where capture session is active" */
-"VISIBILITY_LINK_CONDITION_CAPTURE_SESSION_ACTIVE_title" = "是活躍的";
+"VISIBILITY_LINK_CONDITION_CAPTURE_SESSION_ACTIVE_title" = "已啟用";
 /* Title for the condition where capture session is inactive" */
-"VISIBILITY_LINK_CONDITION_CAPTURE_SESSION_INACTIVE_title" = "是不活躍的";
+"VISIBILITY_LINK_CONDITION_CAPTURE_SESSION_INACTIVE_title" = "未啟用";
 /* Title for the condition where the target video input is active */
-"VISIBILITY_LINK_CONDITION_VIDEO_INPUT_IS_ACTIVE_title" = "是活躍的";
+"VISIBILITY_LINK_CONDITION_VIDEO_INPUT_IS_ACTIVE_title" = "已啟用";
 /* Title for the condition where the target video input is inactive */
-"VISIBILITY_LINK_CONDITION_VIDEO_INPUT_IS_INACTIVE_title" = "是不活躍的";
+"VISIBILITY_LINK_CONDITION_VIDEO_INPUT_IS_INACTIVE_title" = "未啟用";
 /* Title for choosing a video input for visibility link */
 "VISIBILITY_LINK_CONDITION_VIDEO_INPUT_CHOOSE_INPUT_title" = "視訊輸入：";
 /* The title when undoing setting the index of A video input visibility link */
@@ -3759,7 +3759,7 @@
 "THEMES_TEMPLATE_PLACEHOLDER_ITEM_title" = "主題";
 
 /* Title for the menu item that takes the selected slide and creates a new theme from it */
-"THEMES_MENU_NEW_THEME_FROM_SELECTION_title" = "從已選中新建主題";
+"THEMES_MENU_NEW_THEME_FROM_SELECTION_title" = "從已選取新建主題";
 /* Title for the submenu item that takes the selected slide and adds a new themes to the parent theme */
 "THEMES_MENU_ADD_SELECTION_TO_THEME_title" = "將所選新增到主題";
 /* Title for the menu item that creates a new blank slide */
@@ -3810,7 +3810,7 @@
 "THEMES_POPOVER_BROWSE_PROCONTENT_THEMES_tooltip" = "使用ProContent瀏覽主題";
 
 /* Alert shown when applying a theme to multiple presentations. Only shown on Windows. */
-"THEMES_ALERT_APPLY_TO_ALL_PRESENTATIONS_message" = "您確定要更改全部選中簡報的主題嗎？";
+"THEMES_ALERT_APPLY_TO_ALL_PRESENTATIONS_message" = "您確定要更改全部選取簡報的主題嗎？";
 
 /* Message for the alert shown when deleting a theme */
 "THEMES_ALERT_DELETE_THEME_message" = "您確定要刪除主題“%@”嗎？";
@@ -3818,7 +3818,7 @@
 "THEMES_ALERT_DELETE_THEME_info" = "您無法撤銷此操作";
 
 /* Alert shown when the user tries to create a template from the selected slide(s) but no slides are selected */
-"THEMES_ALERT_NO_SELECTED_SLIDES_message" = "未選中投影片";
+"THEMES_ALERT_NO_SELECTED_SLIDES_message" = "未選取投影片";
 
 /* The title for the New Theme window */
 "THEMES_CREATE_WINDOW_title" = "新建主題";
@@ -3862,10 +3862,10 @@
 "MAIN_TOOLBAR_SEARCH_BUTTON_label" = "搜尋";
 
 /* Main toolbar: search button tool tip */
-"MAIN_TOOLBAR_SEARCH_BUTTON_toolTip" = "搜尋庫，MultiTracks和SongSelect";
+"MAIN_TOOLBAR_SEARCH_BUTTON_toolTip" = "搜尋資源庫，MultiTracks和SongSelect";
 
 /* Main toolbar: search button tool tip */
-"MAIN_TOOLBAR_SEARCH_BUTTON_NON_HOW_toolTip" = "搜尋庫";
+"MAIN_TOOLBAR_SEARCH_BUTTON_NON_HOW_toolTip" = "搜尋資源庫";
 
 /* Main toolbar: text style view button label */
 "MAIN_TOOLBAR_TEXT_STYLE_BUTTON_label" = "文字";
@@ -3889,13 +3889,13 @@
 "MAIN_TOOLBAR_EDIT_BUTTON_label" = "編輯";
 
 /* Main toolbar: tool tip for button to switch to edit view */
-"MAIN_TOOLBAR_EDIT_BUTTON_toolTip" = "編輯選中的簡報";
+"MAIN_TOOLBAR_EDIT_BUTTON_toolTip" = "編輯選取的簡報";
 
 /* Main toolbar: label for button to switch to reflow view */
 "MAIN_TOOLBAR_REFLOW_BUTTON_label" = "重排";
 
 /* Main toolbar: tool tip for button to switch to reflow view */
-"MAIN_TOOLBAR_REFLOW_BUTTON_toolTip" = "重排選中的簡報";
+"MAIN_TOOLBAR_REFLOW_BUTTON_toolTip" = "重排選取的簡報";
 
 /* Main toolbar: label for button to switch to bible view */
 "MAIN_TOOLBAR_BIBLE_BUTTON_label" = "聖經";
@@ -3967,7 +3967,7 @@
 "MAIN_TOOLBAR_LOOK_BUTTON_label" = "視圖";
 
 /* Main toolbar: tool tip for look button to change the active look */
-"MAIN_TOOLBAR_LOOK_BUTTON_toolTip" = "名為\"%@\"的檢視是活躍的。\n\n請更改活躍檢視";
+"MAIN_TOOLBAR_LOOK_BUTTON_toolTip" = "名為\"%@\"的檢視已啟用。\n\n請更改作用中檢視";
 
 /* Main toolbar: label for live button to manage live capture */
 "MAIN_TOOLBAR_LIVE_BUTTON_label" = "直播";
@@ -4015,7 +4015,7 @@
 "LIBRARY_PLAYLIST_EXTERNAL_MOD_ALERT_LoadTitle" = "載入更改";
 
 /* Default name of a new user-created library */
-"LIBRARY_PLAYLIST_NEW_LIBRARY_name" = "新建庫";
+"LIBRARY_PLAYLIST_NEW_LIBRARY_name" = "新增資源庫";
 
 /* Default name of a new playlist */
 "LIBRARY_PLAYLIST_NEW_PLAYLIST_name" = "新建播放清單";
@@ -4036,7 +4036,7 @@
 "LIBRARY_PLAYLIST_OUTLINE_HEADER_PLAYLIST_title" = "播放清單";
 
 /* Title for the menu item to add a new library */
-"LIBRARY_PLAYLIST_OUTLINE_NEW_MENU_NEW_LIBRARY_title" = "新建庫";
+"LIBRARY_PLAYLIST_OUTLINE_NEW_MENU_NEW_LIBRARY_title" = "新增資源庫";
 
 /* Title for the menu item to add a new presentation */
 "LIBRARY_PLAYLIST_OUTLINE_NEW_MENU_NEW_PRESENTATION_title" = "新建簡報";
@@ -4123,7 +4123,7 @@
 "LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_RESIZE_title" = "調整大小";
 
 /* Title for the menu item to change the arrangement of a presentation */
-"LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_ARRANGEMENT_title" = "配置";
+"LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_ARRANGEMENT_title" = "改編";
 
 /* Title for the master arrangement */
 "LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_ARRANGEMENT_MASTER_title" = "母版";
@@ -4147,7 +4147,7 @@
 "LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_CONTENT_DESTINATION_ANNOUNCEMENTS_title" = "公告";
 
 /* Title for the menu item to show the selected presentation in its library */
-"LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_SHOW_IN_LIBRARY_title" = "在庫中顯示";
+"LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_SHOW_IN_LIBRARY_title" = "在資源庫中顯示";
 
 /* Title for the menu item to export the selected items as a bundle */
 "LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_EXPORT_BUNDLE_title" = "打包匯出…";
@@ -4162,7 +4162,7 @@
 "LIBRARY_PLAYLIST_EXPORT_MULTIPLE_PLAYLISTS_SAVE_NAME_title" = "播放清單";
 
 /* Label for the dialog to select a library */
-"LIBRARY_PLAYLIST_SELECTOR_DIALOG_label" = "選擇一個庫";
+"LIBRARY_PLAYLIST_SELECTOR_DIALOG_label" = "選擇一個資源庫";
 
 /* Label for the progress dialog that shows we're looking to find a matching PCO item within the user's local files */
 "LIBRARY_PLAYLIST_PROGRESS_PCO_MATCHING_message" = "正在查詢庫的匹配項…%@";
@@ -4172,18 +4172,18 @@
 "LIBRARY_PLAYLIST_ALERT_INVALID_CHARACTERS_LIBRARY_NAME_info" = "請使用其他名稱。";
 
 /* Alert shown when trying to rename a library to the same name as an existing library */
-"LIBRARY_PLAYLIST_ALERT_DUPLICATE_LIBRARY_NAME_message" = "其他相同名稱的庫已經存在。";
+"LIBRARY_PLAYLIST_ALERT_DUPLICATE_LIBRARY_NAME_message" = "其他相同名稱的資源庫已經存在。";
 "LIBRARY_PLAYLIST_ALERT_DUPLICATE_LIBRARY_NAME_info" = "請使用其他名稱。";
 
 /* Alert shown when removing libraries */
-"LIBRARY_PLAYLIST_ALERT_REMOVE_LIBRARIES_message" = "您確定要移除全部選中的庫嗎？";
+"LIBRARY_PLAYLIST_ALERT_REMOVE_LIBRARIES_message" = "您確定要移除全部選取的資源庫嗎？";
 "LIBRARY_PLAYLIST_ALERT_REMOVE_LIBRARIES_info" = "此操作不可撤消。";
 
 /* Alert shown when removing a single presentations */
-"LIBRARY_PLAYLIST_ALERT_REMOVE_PRESENTATION_message" = "您確定要從庫中移除\"%@\"嗎？";
+"LIBRARY_PLAYLIST_ALERT_REMOVE_PRESENTATION_message" = "您確定要從資源庫中移除\"%@\"嗎？";
 "LIBRARY_PLAYLIST_ALERT_REMOVE_PRESENTATION_info" = "您無法撤銷此操作。";
 /* Alert shown when removing multiple presentations */
-"LIBRARY_PLAYLIST_ALERT_REMOVE_PRESENTATION_PLURAL_message" = "您確定要從庫中移除%d個簡報嗎？";
+"LIBRARY_PLAYLIST_ALERT_REMOVE_PRESENTATION_PLURAL_message" = "您確定要從資源庫中移除%d個簡報嗎？";
 "LIBRARY_PLAYLIST_ALERT_REMOVE_PRESENTATION_PLURAL_info" = "您無法撤銷此操作。";
 
 
@@ -4193,7 +4193,7 @@
 /* Alert shown when removing a Planning Center playlist. Mac does not show this alert. */
 "LIBRARY_PLAYLIST_ALERT_PCO_CONVERSION_label" = "您確定要將此PCO播放清單轉換成非PCO播放清單嗎？此操作不可撤消。";
 /* Alert shown when importing a presentation with no playlist selected. Mac does not show this alert. */
-"LIBRARY_PLAYLIST_ALERT_NO_PLAYLIST_SELECTED_label" = "簡報已新增到庫，但是未選中播放清單。";
+"LIBRARY_PLAYLIST_ALERT_NO_PLAYLIST_SELECTED_label" = "簡報已新增到資源庫，但是未選取播放清單。";
 
 /* Alert shown when converting a Planning Center playlist with unlinked items */
 "LIBRARY_PLAYLIST_ALERT_CONVERT_PCO_TO_STANDARD_message" = "取消關聯PCO播放清單中的項目";
@@ -4286,11 +4286,11 @@
 /* Title for the menu item to change the media playback behavior */
 "MEDIA_BIN_CONTEXT_MENU_PLAYBACK_title" = "播放行為";
 /* Title for the menu item to change the media loop behavior */
-"MEDIA_BIN_CONTEXT_MENU_LOOP_BEHAVIOR_title" = "迴圈行為";
+"MEDIA_BIN_CONTEXT_MENU_LOOP_BEHAVIOR_title" = "循環行為";
 /* Title for the menu item to change the standard loop duration */
 "MEDIA_BIN_CONTEXT_MENU_PLAYBACK_STANDARD_LOOP_title" = "標準";
 /* Title for the menu item to change the soft loop duration */
-"MEDIA_BIN_CONTEXT_MENU_PLAYBACK_SOFT_LOOP_title" = "軟迴圈";
+"MEDIA_BIN_CONTEXT_MENU_PLAYBACK_SOFT_LOOP_title" = "軟循環";
 /* Title for the menu item to change the media end behavior */
 "MEDIA_BIN_CONTEXT_MENU_END_BEHAVIOR_title" = "結束行為";
 /* Title for the menu item to change the media end behavior to hold last frame */
@@ -4348,9 +4348,9 @@
 "MEDIA_BIN_TABLE_VIEW_COLUMN_PRODUCER_title" = "製作人";
 
 /* Message for the alert shown when deleting media items */
-"MEDIA_BIN_DELETE_MEDIA_ALERT_message" = "您確定要刪除選中的媒體提示嗎？";
+"MEDIA_BIN_DELETE_MEDIA_ALERT_message" = "您確定要刪除選取的媒體提示嗎？";
 /* Info for the alert shown when deleting media items */
-"MEDIA_BIN_DELETE_MEDIA_ALERT_info" = "\"刪除提示\"僅會從ProPresenter媒體庫中移除提示內容。\"移至廢紙簍\"操作將導致所有引用該素材的ProPresenter位置出現媒體檔案缺失。";
+"MEDIA_BIN_DELETE_MEDIA_ALERT_info" = "\"刪除提示\"僅會從ProPresenter 媒體箱中移除提示內容。\"移至垃圾桶\"操作將導致所有引用該素材的ProPresenter位置出現媒體檔案缺失。";
 /* Info for the alert shown when deleting media items that have no file association, e.g. video inputs */
 "MEDIA_BIN_DELETE_MEDIA_ALERT_NO_FILE_info" = "“刪除提示”將僅從ProPresenter中移除。";
 /* Title of alert shown when a user chooses "Show in Finder" on a cue who's file cannot be found on disk */
@@ -4360,7 +4360,7 @@
 "MEDIA_BIN_OUTLINE_CONTEXT_MENU_BROWSE_MORE_title" = "瀏覽更多…";
 
 /* Label shown when no presentation is selected */
-"PRESENTATION_NO_SELECTION_label" = "未選中簡報";
+"PRESENTATION_NO_SELECTION_label" = "未選取簡報";
 
 /* Tooltip for the warning shown when the presentation does not match any available screen sizes */
 "PRESENTATION_HEADER_SIZE_MISMATCH_tooltip" = "簡報尺寸與任何配置的螢幕解析度都不匹配";
@@ -4385,10 +4385,10 @@
 "PRESENTATION_HEADER_SLIDE_SHOW_ACTIVE_BUTTON_tooltip" = "投影片播放：%@s";
 
 /* Title for the menu item to specify a custom slide show time */
-"PRESENTATION_HEADER_SLIDE_SHOW_MENU_CUSTOM_title" = "自定義…";
+"PRESENTATION_HEADER_SLIDE_SHOW_MENU_CUSTOM_title" = "自訂…";
 
 /* Label for the text field to specify a custom slide show time */
-"PRESENTATION_HEADER_SLIDE_SHOW_CUSTOM_label" = "為每張投影片輸入自定義時長：";
+"PRESENTATION_HEADER_SLIDE_SHOW_CUSTOM_label" = "為每張投影片輸入自訂時長：";
 
 /* Tooltip for the button to open the notes section */
 "PRESENTATION_HEADER_NOTES_tooltip" = "備註";
@@ -4403,10 +4403,10 @@
 "CLOUD_DOWNLOAD_PRESENTATION_message" = "正在從雲端下載簡報。\n內容即將顯示。";
 
 /* Tooltip for the button to open the arrangements section */
-"PRESENTATION_HEADER_ARRANGEMENTS_tooltip" = "部署";
+"PRESENTATION_HEADER_ARRANGEMENTS_tooltip" = "改編";
 
 /* Tooltip for the button to open the timeline section */
-"PRESENTATION_HEADER_TIMELINE_tooltip" = "時間線";
+"PRESENTATION_HEADER_TIMELINE_tooltip" = "時間軸";
 
 /* Title for the menu item to add an media to the timeline media track */
 "PRESENTATION_HEADER_TIMELINE_MEDIA_TRACK_MENU_ADD_title" = "新增媒體";
@@ -4448,10 +4448,10 @@
 "PRESENTATION_HEADER_TIMELINE_STOP_RECORD_tooltip" = "停止錄製";
 
 /* Tooltip for the button to toggle looping */
-"PRESENTATION_HEADER_TIMELINE_LOOP_tooltip" = "迴圈";
+"PRESENTATION_HEADER_TIMELINE_LOOP_tooltip" = "循環";
 
 /* Tooltip for the slider to adjust the zoom level of the timeline */
-"PRESENTATION_HEADER_TIMELINE_ZOOM_tooltip" = "縮放時間線";
+"PRESENTATION_HEADER_TIMELINE_ZOOM_tooltip" = "縮放時間軸";
 
 /* Tooltip for the button to control the destination settings */
 "PRESENTATION_HEADER_DESTINATION_tooltip" = "簡報終端目標";
@@ -4475,31 +4475,31 @@
 "PRESENTATION_HEADER_ARRANGEMENTS_DEFAULT_GROUP_name" = "群組";
 
 /* Display name for an arrangement that doesn't have a name set */
-"PRESENTATION_HEADER_ARRANGEMENTS_DEFAULT_ARRANGEMENT_name" = "未命名部署";
+"PRESENTATION_HEADER_ARRANGEMENTS_DEFAULT_ARRANGEMENT_name" = "未命名改編";
 
 /* Label shown in the panel when there is no arrangement selected */
-"PRESENTATION_HEADER_ARRANGEMENTS_SELECT_ARRANGEMENT_label" = "母版 - 選擇一個部署來自定義簡報流程。";
+"PRESENTATION_HEADER_ARRANGEMENTS_SELECT_ARRANGEMENT_label" = "母版 - 選擇一個改編來自訂簡報流程。";
 
 /* Label shown in the panel when the selected arrangement has no groups in it */
-"PRESENTATION_HEADER_ARRANGEMENTS_EMPTY_label" = "空部署 - 把群組令牌拖拽到這裡可以開始。";
+"PRESENTATION_HEADER_ARRANGEMENTS_EMPTY_label" = "空改編 - 把群組權杖拖曳到這裡可以開始。";
 
 /* Title for the menu item to return to the presentation's master/default arrangement */
 "PRESENTATION_HEADER_ARRANGEMENTS_MENU_MASTER_title" = "母版";
 
 /* Title for the menu item that opens the new arrangement dialog */
-"PRESENTATION_HEADER_ARRANGEMENTS_MENU_NEW_ARRANGEMENT_title" = "新建部署…";
+"PRESENTATION_HEADER_ARRANGEMENTS_MENU_NEW_ARRANGEMENT_title" = "新建改編…";
 
 /* Title for the menu item that opens arrangement editor. */
-"PRESENTATION_HEADER_ARRANGEMENTS_MENU_EDIT_ARRANGEMENTS_title" = "編輯部署…";
+"PRESENTATION_HEADER_ARRANGEMENTS_MENU_EDIT_ARRANGEMENTS_title" = "編輯改編…";
 
 /* Title for the new arrangement dialog */
-"PRESENTATION_HEADER_ARRANGEMENTS_NEW_ARRANGEMENT_title" = "新建部署";
+"PRESENTATION_HEADER_ARRANGEMENTS_NEW_ARRANGEMENT_title" = "新建改編";
 
 /* Title for the arrangement editor window */
-"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_title" = "%@部署";
+"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_title" = "%@改編";
 
 /* Alert shown when the user tries to create another arrangement with a name that already exists */
-"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_DUPLICATE_NAME_message" = "已經有相同名稱的部署。請選擇其他名稱。";
+"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_DUPLICATE_NAME_message" = "已經有相同名稱的改編。請選擇其他名稱。";
 
 /* Tooltip for the button to add a slide */
 "PRESENTATION_TOOLBAR_ADD_BUTTON_tooltip" = "新增投影片";
@@ -4523,7 +4523,7 @@
 "PRESENTATION_TOOLBAR_GRID_VIEW_BACKGROUND_COLOR_explanation" = "僅在縮圖預覽中作為背景顏色繪製";
 
 /* Tooltip for the button to select easy view */
-"PRESENTATION_TOOLBAR_EASY_VIEW_tooltip" = "方便檢視";
+"PRESENTATION_TOOLBAR_EASY_VIEW_tooltip" = "簡易檢視";
 
 /* Explanation of the background color option */
 "PRESENTATION_TOOLBAR_EASY_VIEW_BACKGROUND_COLOR_explanation" = "僅在縮圖預覽中作為背景顏色繪製";
@@ -4586,7 +4586,7 @@
 "PRESENTATION_CONTEXT_MENU_ENABLE_title" = "啟用";
 
 /* Title for the menu item to disable a slide */
-"PRESENTATION_CONTEXT_MENU_DISABLE_title" = "禁用";
+"PRESENTATION_CONTEXT_MENU_DISABLE_title" = "停用";
 
 /* Title for the menu item to set the transition on a slide */
 "PRESENTATION_CONTEXT_MENU_TRANSITIONS_title" = "轉場…";
@@ -4736,7 +4736,7 @@
 "PRESENTATION_LABEL_DIALOG_LABEL_label" = "標籤：";
 
 /* Message for the alert shown when renaming a group that is saved in preferences */
-"PRESENTATION_LABEL_DIALOG_CONFIRM_MUTLIPLE_LABELS_COLOR_CHANGE_message" = "此動作將更改全部選中標籤的顏色。";
+"PRESENTATION_LABEL_DIALOG_CONFIRM_MUTLIPLE_LABELS_COLOR_CHANGE_message" = "此動作將更改全部選取標籤的顏色。";
 
 /* Label for the label color */
 "PRESENTATION_LABEL_DIALOG_COLOR_label" = "顏色：";
@@ -4818,7 +4818,7 @@
 "PRESENTATION_LOOK_ACTION_OPEN_AUDIENCE_LOOKS_WINDOW_title" = "開啟觀眾檢視…";
 
 /* Title for placeholder menu item when the user hasn't selected an audience look to use */
-"PRESENTATION_LOOK_ACTION_NO_LOOK_SELECTED_title" = "未選中觀眾檢視";
+"PRESENTATION_LOOK_ACTION_NO_LOOK_SELECTED_title" = "未選取觀眾檢視";
 
 /* Title for placeholder menu item when there are no audience looks to choose from */
 "PRESENTATION_LOOK_ACTION_NO_LOOKS_AVAILABLE_title" = "無可用";
@@ -4872,7 +4872,7 @@
 "PRESENTATION_QUICK_SEARCH_MULTITRACKS_NAME_title" = "名稱";
 
 /* Message displayed when a duplicate presentation exists in the selected library */
-"PRESENTATION_QUICK_SEARCH_MULTITRACKS_DUPLICATE_DESTINATION_title" = "庫中已存在含項目名稱的簡報";
+"PRESENTATION_QUICK_SEARCH_MULTITRACKS_DUPLICATE_DESTINATION_title" = "資源庫中已存在含項目名稱的簡報";
 
 /* Title for the button to import from MultiTracks */
 "PRESENTATION_QUICK_SEARCH_MULTITRACKS_IMPORT_title" = "匯入";
@@ -4957,7 +4957,7 @@
 "PRESENTATION_RESIZE_PROGRESS_label" = "正在調整尺寸，%li/%li…";
 
 /* Title for menu item that lets the user enter a custom resolution for their presentation */
-"PRESENTATION_RESIZE_CUSTOM_SIZE_title" = "自定義尺寸…";
+"PRESENTATION_RESIZE_CUSTOM_SIZE_title" = "自訂尺寸…";
 
 
 /* Clears everything from the output */
@@ -4997,7 +4997,7 @@
 "TRANSPORT_PRESENTATION_TAB_tooltip" = "簡報";
 
 /* Text for when the preview has no screen selected */
-"SIDEBAR_OUTPUT_SELECTOR_BUTTON_NO_SELECTION_title" = "未選中螢幕";
+"SIDEBAR_OUTPUT_SELECTOR_BUTTON_NO_SELECTION_title" = "未選取螢幕";
 
 /* Tooltip for the button that switches to the announcements transport controls tab */
 "TRANSPORT_ANNOUNCEMENTS_TAB_tooltip" = "公告";
@@ -5118,7 +5118,7 @@
 "AUDIO_BIN_PLAYLIST_ITEM_CONTEXT_MENU_RELINK_title" = "從Finder關聯媒體";
 
 /* Alert shown when the user tries to delete cues from the audio bin */
-"AUDIO_BIN_DELETE_CUES_ALERT_message" = "您確定要刪除選中的音訊提示嗎？";
+"AUDIO_BIN_DELETE_CUES_ALERT_message" = "您確定要刪除選取的音訊提示嗎？";
 "AUDIO_BIN_DELETE_CUES_ALERT_info" = "“刪除提示”將僅從ProPresenter中移除。“移至垃圾桶”會移除ProPresenter中的提示，同時將檔案移至垃圾桶。";
 
 
@@ -5317,7 +5317,7 @@
 "RECORDING_WINDOW_CODEC_HAPQAlpha_title" = "HAP Q Alpha";
 
 /* the title for Custom resolution option */
-"RECORDING_WINDOW_ENCODING_CUSTOM_title" = "自定義編碼…";
+"RECORDING_WINDOW_ENCODING_CUSTOM_title" = "自訂編碼…";
 
 /* the label for Video Bitrate */
 "RECORDING_WINDOW_ENCODING_VIDEO_BITRATE_label" = "影片位元率：";
@@ -5462,7 +5462,7 @@
 "RECORDING_WINDOW_GET_RESI_ENCODER_PROFILES_ERROR_message" = "獲取Resi編碼器描述檔案時出錯。";
 
 /* the message when resi error happened when trying to fetch about ino profiles */
-"RECORDING_WINDOW_GET_RESI_ABOUT_INFO_ERROR_message" = "獲取Resi賬號訊息時出錯。";
+"RECORDING_WINDOW_GET_RESI_ABOUT_INFO_ERROR_message" = "獲取Resi帳戶訊息時出錯。";
 
 /* info shown when a message related to network connection is displayed */
 "RECORDING_WINDOW_CHECK_NETWORK_SETTINGS_info" = "請檢查您的網路設定。";
@@ -5519,7 +5519,7 @@
 "RECORDING_WINDOW_RESI_SELECT_GROUP_label" = "選擇群組…";
 
 /* label for the signed in Resi account.  field is for the account username */
-"RECORDING_WINDOW_RESI_ACCOUNT_label" = "賬號：%@";
+"RECORDING_WINDOW_RESI_ACCOUNT_label" = "帳戶：%@";
 
 /* label for the registered encoder id. field is for the encoder id */
 "RECORDING_WINDOW_RESI_ENCODER_label" = "編碼器ID：%@";
@@ -5539,7 +5539,7 @@
 /* Resi Login window title */
 "RESI_LOGIN_WINDOW_title" = "Resi登入";
 
-"RESI_CUSTOM_URL_ALERT_message" = "您的裝置上已自定義了Resi URL。如果您沒有進行此更改，請聯絡技術支援。";
+"RESI_CUSTOM_URL_ALERT_message" = "您的裝置上已自訂了Resi URL。如果您沒有進行此更改，請聯絡技術支援。";
 
 /* Title for the screen configuration window */
 "SCREEN_CONFIGURATION_title" = "螢幕配置";
@@ -5554,7 +5554,7 @@
 "SCREEN_CONFIGURATION_PLACEHOLDER_name" = "佔位符";
 
 /* Label shown when there is no screen selected */
-"SCREEN_CONFIGURATION_NO_SCREEN_SELECTED_label" = "未選中螢幕";
+"SCREEN_CONFIGURATION_NO_SCREEN_SELECTED_label" = "未選取螢幕";
 
 /* Explanation of how to add a screen */
 "SCREEN_CONFIGURATION_ADD_SCREEN_explanation" = "點選“加號（+）”按鈕可以新增一個新的觀眾或舞臺螢幕。";
@@ -5608,7 +5608,7 @@
 "SCREEN_CONFIGURATION_HARDWARE_TAB_OUTPUT_TARGET_FULL_title" = "完整";
 
 /* Title for the option to define a custom subrect */
-"SCREEN_CONFIGURATION_HARDWARE_TAB_OUTPUT_TARGET_CUSTOM_title" = "自定義";
+"SCREEN_CONFIGURATION_HARDWARE_TAB_OUTPUT_TARGET_CUSTOM_title" = "自訂";
 
 /* Title for the option to use the left or right side of the output */
 "SCREEN_CONFIGURATION_HARDWARE_TAB_OUTPUT_TARGET_TWO_BY_ONE_title" = "2 x 1";
@@ -5620,7 +5620,7 @@
 "SCREEN_CONFIGURATION_HARDWARE_TAB_OUTPUT_TARGET_THREE_BY_ONE_title" = "3 x 1";
 
 /* Label for the output mode */
-"SCREEN_CONFIGURATION_HARDWARE_TAB_CUSTOM_MODE_label" = "自定義…";
+"SCREEN_CONFIGURATION_HARDWARE_TAB_CUSTOM_MODE_label" = "自訂…";
 
 /* Label for the option to select which partition of the output to use */
 "SCREEN_CONFIGURATION_HARDWARE_TAB_OUTPUT_ALIGNMENT_label" = "對齊";
@@ -5679,7 +5679,7 @@
 "SCREEN_CONFIGURATION_HARDWARE_TAB_DEVICE_MENU_NEW_PLACEHOLDER_title" = "新建佔位符";
 
 /* Title for the menu item to create a custom placeholder */
-"SCREEN_CONFIGURATION_HARDWARE_TAB_DEVICE_MENU_PLACEHOLDER_CUSTOM_SIZE_title" = "自定義尺寸…";
+"SCREEN_CONFIGURATION_HARDWARE_TAB_DEVICE_MENU_PLACEHOLDER_CUSTOM_SIZE_title" = "自訂尺寸…";
 
 /* Title for the menu item to create a new grouped screen */
 "SCREEN_CONFIGURATION_HARDWARE_TAB_DEVICE_MENU_GROUPED_title" = "已群組…";
@@ -5730,7 +5730,7 @@
 "SCREEN_CONFIGURATION_NEW_SYPHON_title" = "新建Syphon輸出";
 
 /* Text shown in a popup when creating a Syphon output with a custom width and height. Mac only. */
-"SCREEN_CONFIGURATION_NEW_SYPHON_SIZE_PROMPT_label" = "輸入自定義寬度和高度";
+"SCREEN_CONFIGURATION_NEW_SYPHON_SIZE_PROMPT_label" = "輸入自訂寬度和高度";
 
 /* Placeholder for a text field that allows the user to edit the selected screen's name */
 "SCREEN_CONFIGURATION_SCREEN_NAME_placeholder" = "螢幕名稱";
@@ -5926,7 +5926,7 @@
 "GENERAL_PREFERENCES_DIRECTX_BETA_BUTTON_title" = "測試 - 使用DirectX渲染";
 
 /* The title for the button that disables DirectX rendering mode */
-"GENERAL_PREFERENCES_DISABLE_DIRECTX_BUTTON_title" = "禁用DirectX渲染";
+"GENERAL_PREFERENCES_DISABLE_DIRECTX_BUTTON_title" = "停用DirectX渲染";
 
 /* Info for alert message shown when ensabling DirectX render mode */
 "GENERAL_PREFERENCES_DIRECTX_ENABLE_DESCRIPTION_info" = "使用DirectX進行的渲染將在應用重新啟動後啟用。";
@@ -5941,7 +5941,7 @@
 "GENERAL_PREFERENCES_CCLI_LAYOUT_COPYRIGHT_FORMAT_LABEL_title" = "版權格式";
 
 /* The title for a text field with unused tokens the user could choose to use when displaying data */
-"GENERAL_PREFERENCES_CCLI_LAYOUT_AVAILABLE_TOKENS_LABEL_title" = "可用的令牌";
+"GENERAL_PREFERENCES_CCLI_LAYOUT_AVAILABLE_TOKENS_LABEL_title" = "可用的權杖";
 
 /* The title for a button that opens the Slide Editor, so the user can change the audience-facing appearance */
 "GENERAL_PREFERENCES_CCLI_LAYOUT_EDIT_TEMPLATE_BUTTON_title" = "編輯模板";
@@ -5959,7 +5959,7 @@
 "GENERAL_PREFERENCES_CCLI_LAYOUT_TOKEN_COPYRIGHT_YEAR_title" = "版權年份";
 
 /* The title for the token which represents the user's CCLI license number */
-"GENERAL_PREFERENCES_CCLI_LAYOUT_TOKEN_CCLI_LICENSE_NUMBER_title" = "許可證號";
+"GENERAL_PREFERENCES_CCLI_LAYOUT_TOKEN_CCLI_LICENSE_NUMBER_title" = "授權號";
 
 /* Within a table view describing CCLI reporting data, this is the tooltip for not auto-reported status because not logged into SongSelect /* no longer used Windows; left to keep macOS happy */ */
 "GENERAL_PREFERENCES_CCLI_REPORTING_LOG_IN_TO_AUTO_REPORT_tooltip" = "登入SongSelec可以自動報告";
@@ -6211,7 +6211,7 @@
 "LABEL_PREFERENCES_DEFAULT_GROUP_BLANK_title" = "空白";
 
 /* Menu item title to select a custom color for the given group or label */
-"LABEL_PREFERENCES_COLOR_MENU_CUSTOM_title" = "自定義";
+"LABEL_PREFERENCES_COLOR_MENU_CUSTOM_title" = "自訂";
 
 
 /* Title for the button to open the screen configuration window */
@@ -6323,10 +6323,10 @@
 "PRO_CONTENT_MEDIA_BIN_UNAUTHORIZED_DOWNLOAD_message" = "該內容需要已啟用的 ProContent訂閱。";
 
 /* Text shown in a dialog for when downloading an asset but is unauthorized */
-"PRO_CONTENT_MEDIA_BIN_UNAUTHORIZED_DOWNLOAD_text" = "想要繼續的話，您需要建立一個使用者賬號。";
+"PRO_CONTENT_MEDIA_BIN_UNAUTHORIZED_DOWNLOAD_text" = "想要繼續的話，您需要建立一個使用者帳戶。";
 
 /* Text shown in a dialog for when downloading an asset but is unauthorized */
-"PRO_CONTENT_MEDIA_BIN_NOT_SIGNED_IN_DOWNLOAD_text" = "已經擁有使用者賬號？[登入](%@)";
+"PRO_CONTENT_MEDIA_BIN_NOT_SIGNED_IN_DOWNLOAD_text" = "已經擁有使用者帳戶？[登入](%@)";
 
 /* Text shown in a dialog for when downloading an asset but is unauthorized */
 "PRO_CONTENT_MEDIA_BIN_SIGN_IN_BUTTON_text" = "登入";
@@ -6549,11 +6549,11 @@
 "RESI_STREAM_ERROR_CODE_FOLDER_STOP_title" = "資料夾停止錯誤";
 "RESI_STREAM_ERROR_CODE_UNKNOWN_STOP_title" = "未知停止錯誤";
 "RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_IN_USE_title" = "終端群組正在使用";
-"RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_IN_USE_message" = "選中的終端群組已經在其他直播中使用。選中或建立一個新的目標群組來開始直播。";
+"RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_IN_USE_message" = "選取的終端群組已經在其他直播中使用。選取或建立一個新的目標群組來開始直播。";
 "RESI_STREAM_ERROR_CODE_UNKNOWN_title" = "未知錯誤";
 
 "RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_DELETED_title" = "終端群組已移除";
-"RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_DELETED_message" = "選中的終端群組已從控制檯移除。選中一個可用的終端群組可以開始直播。";
+"RESI_STREAM_ERROR_CODE_DESTINATION_GROUP_DELETED_message" = "選取的終端群組已從控制檯移除。選取一個可用的終端群組可以開始直播。";
 
 /* Fall back Network name to use in Network settings Network Name field. */
 "NETWORK_PREFERENCES_NETWORK_FALLBACK_name" = "ProPresenter";
@@ -6712,11 +6712,11 @@
 /* The label for the text field which holds the MIDI note to go to the previous slide */
 "DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_PREVIOUS_SLIDE_label" = "上一個投影片：";
 /* The label for the text field which holds the MIDI note to start the presentation's timeline */
-"DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_START_TIMELINE_label" = "開始時間線：";
+"DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_START_TIMELINE_label" = "開始時間軸：";
 /* The label for the text field which holds the MIDI note to stop the presentation's timeline */
-"DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_STOP_TIMELINE_label" = "停止時間線：";
+"DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_STOP_TIMELINE_label" = "停止時間軸：";
 /* The label for the text field which holds the MIDI note to rewind the presentation's timeline */
-"DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_REWIND_TIMELINE_label" = "迴轉時間線：";
+"DEVICES_PREFERENCES_MIDI_MAP_PRESENTATION_ACTIONS_REWIND_TIMELINE_label" = "倒轉時間軸：";
 
 /* The header label for a section of commands which control the currently selected item in the UI */
 "DEVICES_PREFERENCES_MIDI_MAP_SELECT_BY_INDEX_HEADER_label" = "透過指標選擇";
@@ -6855,7 +6855,7 @@
 
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_AUTOMATICALLY_CHECK_PLAN_UPDATES_tooltip" = "定期檢查Planning Center是否有計劃變更，如果我需要更新請通知我。";
 
-"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_MATCH_SONGS_IN_LIBRARY_tooltip" = "在我的庫中搜尋簡報以匹配Planning Center項目，如果可能的話進行關聯。";
+"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_MATCH_SONGS_IN_LIBRARY_tooltip" = "在我的資源庫中搜尋簡報以匹配Planning Center項目，如果可能的話進行關聯。";
 
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_SHOW_HISTORICAL_PLANS_tooltip" = "當我選擇Planning Center播放清單時顯示舊的計劃。";
 
@@ -6871,7 +6871,7 @@
 /* Planning center error message for a configuration error. %@ is the detailed error message. */
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_CONFIGURATION_message" = "配置錯誤！訊息：%@";
 /* Planning center error message for when the user's authorization token has expired. %@ is a detailed error message. */
-"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_TOKEN_EXPIRED_message" = "使用者令牌已過期。%@";
+"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_TOKEN_EXPIRED_message" = "使用者權杖已過期。%@";
 /* Planning center error message for when the web request was missing a parameter */
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_MISSING_STATE_message" = "缺少狀態引數";
 /* Planning center error message for when the web response state was not what we expected. %@ and %@ and the states. */
@@ -6885,7 +6885,7 @@
 /* Planning center error message for when we cannot create a web request. */
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_REQUEST_CREATION_message" = "建立%@請求失敗";
 /* Planning center error message for when the user doesn't have an authorization token. */
-"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_MISSING_TOKEN_message" = "缺少一個有效的令牌";
+"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_MISSING_TOKEN_message" = "缺少一個有效的權杖";
 /* Planning center error message for an internal error when retaining data for the OAuth system */
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_RETAIN_message" = "保持";
 /* Planning center error message for a generic request error */
@@ -6899,7 +6899,7 @@
 /* Planning center error message for when we're requesting too much information too quickly. %@ is the detailed message. */
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_SLOW_DOWN_message" = "減速錯誤：%@";
 /* Planning center error title for when there is an error when fetching account info. */
-"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ACCOUNT_ERROR_title" = "檢索Planning Center賬號資訊失敗";
+"SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ACCOUNT_ERROR_title" = "檢索Planning Center帳戶資訊失敗";
 /* Planning center error message for when the server denies the request. %@ is the detailed message. */
 "SERVICE_PREFERENCES_PLANNING_CENTER_ONLINE_ERROR_ACCESS_DENIED_message" = "訪問被拒：%@";
 /* Planning center error title for when there is an error when refreshing all data. */
@@ -6955,7 +6955,7 @@
 /* Alert shown when the sync process will delete or overwrite a file from the local files used by ProPresenter. Shown in order to verify the change by the user. */
 "SYNC_PREFERENCES_ALERT_REPLACE_SYNC_DOWN_message" = "此操作可能會導致ProPresenter工作區中的檔案被刪除或覆蓋。";
 /* Alert shown when the selected repository folder has non-ProPresenter files */
-"SYNC_PREFERENCES_ALERT_REPOSITORY_INCOMPATIBLE_message" = "此功能會把ProPresenter檔案同步到一個可以由多臺電腦訪問的公用資源庫。\n\n在選中的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。";
+"SYNC_PREFERENCES_ALERT_REPOSITORY_INCOMPATIBLE_message" = "此功能會把ProPresenter檔案同步到一個可以由多臺電腦訪問的公用資源庫。\n\n在選取的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。";
 
 /* Alert info shown to indicate that the user will not be able to undo the deletion of the file. */
 "SYNC_PREFERENCES_ALERT_DELETE_info" = "此操作不可撤消。";
@@ -7091,9 +7091,9 @@
 /* The title of the segmented button to filter key mappings to those defined for show items */
 "KEYMAPPING_PREFERENCES_FILTER_UNUSED_title" = "未使用";
 /* The title of the segmented button to filter key mappings to those that have been customized when none have been customized */
-"KEYMAPPING_PREFERENCES_FILTER_CUSTOMIZED_title" = "自定義";
+"KEYMAPPING_PREFERENCES_FILTER_CUSTOMIZED_title" = "自訂";
 /* The title of the segmented button to filter key mappings to those that have been customized and shows the number customized */
-"KEYMAPPING_PREFERENCES_FILTER_CUSTOMIZED_NUMBER_title" = "自定義（%@）";
+"KEYMAPPING_PREFERENCES_FILTER_CUSTOMIZED_NUMBER_title" = "自訂（%@）";
 /* The title of the segmented button to filter key mappings to those that conflict when none conflict */
 "KEYMAPPING_PREFERENCES_FILTER_CONFLICTS_title" = "衝突";
 /* The title of the segmented button to filter key mappings to those that conflict and shows the number that conflict */
@@ -7146,7 +7146,7 @@
 /* Warning message displayed when one selects the Reset Key Mappings menu item */
 "KEYMAPPING_PREFERENCES_RESET_WARNING_message" = "您確定要將鍵位對應重置為預設值嗎？";
 /* Warning informative text displayed when one selects the Reset Key Mappings menu item */
-"KEYMAPPING_PREFERENCES_RESET_WARNING_informative" = "任何自定義的鍵位對應都將被棄用。";
+"KEYMAPPING_PREFERENCES_RESET_WARNING_informative" = "任何自訂的鍵位對應都將被棄用。";
 
 /* The title for undo/redo of a key mapping change */
 "KEYMAPPING_UNDO_KEY_MAPPING" = "鍵位對應";
@@ -7154,7 +7154,7 @@
 "KEYMAPPING_UNDO_RESET_KEY_MAPPING" = "重置鍵位對應";
 
 /* The label explaining dragging actions onto slides */
-"ACTION_PALETTE_DRAG_EXPLANATION_label" = "在簡報中把動作拖拽到提示上";
+"ACTION_PALETTE_DRAG_EXPLANATION_label" = "在簡報中把動作拖曳到提示上";
 
 /* The header title for Clear Actions */
 "ACTION_PALETTE_CLEAR_HEADER_title" = "清除動作";
@@ -7208,7 +7208,7 @@
 "ACTION_PALETTE_STAGE_NO_STAGE_LAYOUTS_CONFIGURED_title" = "無舞臺佈局";
 
 /* Placeholder item for the popup button where the user can select a stage layout */
-"ACTION_PALETTE_STAGE_SELECT_LAYOUT_title" = "選中舞臺佈局";
+"ACTION_PALETTE_STAGE_SELECT_LAYOUT_title" = "選取舞臺佈局";
 
 /* The title for a placeholder popup button menu item to prompt the user to choose a timer */
 "ACTION_PALETTE_TIMER_SELECT_title" = "選擇計時器";
@@ -7280,7 +7280,7 @@
 "ACTION_PALETTE_GO_TO_NEXT_TIMER_WINDOW_title" = "投影片計時器";
 
 /* The title for the loop to the beginning checkbox */
-"ACTION_PALETTE_GO_TO_NEXT_TIMER_LOOP_TO_BEGINNING_CHECKBOX_title" = "迴圈至開始";
+"ACTION_PALETTE_GO_TO_NEXT_TIMER_LOOP_TO_BEGINNING_CHECKBOX_title" = "循環至開始";
 
 /* The title for the button that opens the messages view in the message action dialog or from slide menu */
 "ACTION_PALETTE_OPEN_MESSAGES_title" = "開啟訊息......";
@@ -7361,7 +7361,7 @@
 
 
 /* The title of the menu item when no selection is made when configuring the selected playlist for the action */
-"PLAYLIST_ACTION_NO_SELECTION_MENU_ITEM_title" = "未選中";
+"PLAYLIST_ACTION_NO_SELECTION_MENU_ITEM_title" = "未選取";
 
 /* The display name of the media bin playlist action */
 "PLAYLIST_ACTION_MEDIA_PLAYLIST_title" = "媒體播放清單";
@@ -7382,7 +7382,7 @@
 "CAPTURE_ACTION_CAPTURE_STOP_SHOW_ALERT_title" = "停止前確認";
 
 /* Title for the menu item when capture start and no preset selected */
-"CAPTURE_ACTION_CAPTURE_START_ACTIVE_SETTINGS_title" = "活躍設定";
+"CAPTURE_ACTION_CAPTURE_START_ACTIVE_SETTINGS_title" = "作用中設定";
 
 /* Title for the menu item when there are no capture presets */
 "CAPTURE_ACTION_NO_PRESETS_title" = "無預設";
@@ -7418,7 +7418,7 @@
 "TEST_PATTERN_WINDOW_WHITE_COLOR_title" = "白色";
 
 /* The title for the custom color test pattern */
-"TEST_PATTERN_WINDOW_CUSTOM_COLOR_title" = "自定義顏色";
+"TEST_PATTERN_WINDOW_CUSTOM_COLOR_title" = "自訂顏色";
 
 /* The abbreviation for the color Red in "RGB", followed by a `:`. Used in a control that looks like this: "R:255 G:255 B:255" */
 "TEST_PATTERN_WINDOW_CUSTOM_COLOR_RED_ABBREVIATION_title" = "R:";
@@ -7912,13 +7912,13 @@
 "MESSAGES_WINDOW_SHOW_BUTTON_title" = "顯示";
 
 /* Label shown when no message is selected */
-"MESSAGES_WINDOW_NO_SELECTION_label" = "未選中";
+"MESSAGES_WINDOW_NO_SELECTION_label" = "未選取";
 
 /* Label for button shown if no messages have been added */
 "MESSAGES_WINDOW_ADD_MESSAGE_label" = "新增訊息";
 
 /* Tooltip for button that adds a user-customized token to the list of available tokens */
-"MESSAGES_WINDOW_ADD_CUSTOM_TOKEN_BUTTON_tooltip" = "新增自定義令牌";
+"MESSAGES_WINDOW_ADD_CUSTOM_TOKEN_BUTTON_tooltip" = "新增自訂權杖";
 
 /* Title for checkbox that allows a timer to overrun when started from triggering a message */
 "MESSAGES_WINDOW_TIMER_OVERRUN_CHECKBOX_title" = "允許超時";
@@ -7980,7 +7980,7 @@
 "MESSAGES_WINDOW_TEXT_PROMPT_TEXT_LABEL_title" = "值：";
 
 /* Place holder text for adding token */
-"MESSAGES_ADD_TOKEN_title" = "新增令牌…";
+"MESSAGES_ADD_TOKEN_title" = "新增權杖…";
 
 /* The tooltip for the messages transition button */
 "MESSAGES_TRANSITION_BUTTON_tooltip" = "訊息轉場";
@@ -8057,10 +8057,10 @@
 "REGISTRATION_WATERMARK_TEXT_UNREGISTERED_label" = "未啟用";
 
 /* Watermark text when registered but seat inactive */
-"REGISTRATION_WATERMARK_TEXT_SEAT_INACTIVE_label" = "席位不活躍";
+"REGISTRATION_WATERMARK_TEXT_SEAT_INACTIVE_label" = "席位未啟用";
 
 /* Label to display the location of the current license (i.e. which disk this license is stored on) /* no longer used Windows; left to keep macOS happy */ */
-"REGISTRATION_WINDOW_LICENSE_LOCATION_label" = "許可證位置";
+"REGISTRATION_WINDOW_LICENSE_LOCATION_label" = "授權位置";
 
 /* Label to show the number seats used / available */
 "REGISTRATION_WINDOW_SEATS_label" = "席位";
@@ -8081,39 +8081,39 @@
 "REGISTRATION_ERROR_INVALID_LICENSE" = "所提供的解鎖程式碼有問題。\n\n如果您認為此程式碼應當可用，請聯絡支援人員。";
 
 /* Title for checkbox in error alert asking to remove the license data from the device */
-"REGISTRATION_ERROR_DELETE_LICENSE_title" = "從裝置上移除許可證資料";
+"REGISTRATION_ERROR_DELETE_LICENSE_title" = "從裝置上移除授權資料";
 
 /* Title for the registration button when the user is in demo mode */
-"REGISTRATION_DEMO_MODE_BUTTON_title" = "演示模式 - 註冊";
+"REGISTRATION_DEMO_MODE_BUTTON_title" = "試用模式 - 註冊";
 
 /* Message shown when an error is encountered when trying to register ProPresenter. The informative text is one of the "info" strings after this line */
 "REGISTRATION_ERROR_ALERT_message" = "註冊錯誤";
 
 /* Alert info text for a registration error caused by an expired license key */
-"REGISTRATION_ERROR_EXPIRED_CODE_ALERT_info" = "與此程式碼關聯的許可證已過期。";
+"REGISTRATION_ERROR_EXPIRED_CODE_ALERT_info" = "授權已過期。";
 /* Alert info text for a registration error caused by a deactivated license key */
-"REGISTRATION_ERROR_DEACTIVATED_ALERT_info" = "此程式碼已經被失效。";
+"REGISTRATION_ERROR_DEACTIVATED_ALERT_info" = "授權未啟用。";
 /* Alert info text for a registration error caused by a disabled license key */
-"REGISTRATION_ERROR_DISABLED_ALERT_info" = "此程式碼已經被禁用";
+"REGISTRATION_ERROR_DISABLED_ALERT_info" = "授權已被停用。";
 /* Alert info text for a registration error caused when there are no seats left on this license (i.e. all seats are registered on other computers) */
-"REGISTRATION_ERROR_NO_REMAINING_SEATS_ALERT_info" = "此許可證已經沒有可用的席位。";
+"REGISTRATION_ERROR_NO_REMAINING_SEATS_ALERT_info" = "此授權已經沒有可用的席位。";
 /* Alert info text for a registration error caused when there are no more copies of ProPresenter available on this license key */
-"REGISTRATION_ERROR_NO_REMAINING_COPIES_ALERT_info" = "此許可證已經沒有剩餘的副本。";
+"REGISTRATION_ERROR_NO_REMAINING_COPIES_ALERT_info" = "此授權已經沒有剩餘的副本。";
 /* Alert info text for a registration error caused by the given key not being found on the server */
-"REGISTRATION_ERROR_NOT_FOUND_ALERT_info" = "無法找到與此程式碼關聯的許可證。";
+"REGISTRATION_ERROR_NOT_FOUND_ALERT_info" = "無法找到與此程式碼關聯的授權。";
 /* Alert info text for a registration error caused by the user trying to download a bible that was deactivated on their license */
-"REGISTRATION_ERROR_BIBLE_DEACTIVATED_ALERT_info" = "這本聖經無法下載，因為被當前的許可證凍結了。";
+"REGISTRATION_ERROR_BIBLE_DEACTIVATED_ALERT_info" = "這本聖經無法下載，因為被當前的授權凍結了。";
 /* Alert info text for an unknown registration error */
 "REGISTRATION_ERROR_UNKNOWN_ALERT_info" = "出現未知的錯誤。 [%@]";
 /* Alert info text for when the user has modified their system's hosts file */
 "REGISTRATION_ERROR_HOST_FILE_MODIFIED_ALERT_info" = "主機檔案已被修改，不再有效。";
 
 /* Alert informative text for a registration error cause when the license doesn't have access to the bible */
-"REGISTRATION_ERROR_BIBLE_ACCESS_info" = "必須擁有有效的ProPresenter許可證，方可使用已購買的聖經。";
+"REGISTRATION_ERROR_BIBLE_ACCESS_info" = "必須擁有有效的ProPresenter授權，方可使用已購買的聖經。";
 /* Alert message text for a registration error cause when the license doesn't have access to the bible */
 "REGISTRATION_ERROR_BIBLE_ACCESS_message" = "無法訪問已購買的聖經";
 /* Alert informative text for a registration error caused by the user trying to download a bible that is not activated on their license */
-"REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_info" = "在當前許可證中，此聖經尚未啟用。";
+"REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_info" = "在當前授權中，此聖經尚未啟用。";
 /* Alert message text for a registration error caused by the user trying to download a bible that is not activated on their license */
 "REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_message" = "聖經啟用不成功";
 /* alert informative text for a registration error caused when a bible cannot be found */
@@ -8121,7 +8121,7 @@
 /* alert message text for a registration error caused when a bible cannot be found */
 "REGISTRATION_ERROR_BIBLE_NOT_FOUND_message" = "未找到聖經";
 /* Alert informative text for a registration error caused by the user trying to download a Bible they haven't purchased */
-"REGISTRATION_ERROR_BIBLE_NOT_PURCHASED_ALERT_info" = "在當前許可證中，此聖經尚未購買。";
+"REGISTRATION_ERROR_BIBLE_NOT_PURCHASED_ALERT_info" = "在當前授權中，此聖經尚未購買。";
 /* Alert message text for a registration error caused by the user trying to download a Bible they haven't purchased */
 "REGISTRATION_ERROR_BIBLE_NOT_PURCHASED_ALERT_message" = "尚未購買聖經";
 /* Alert informative text for a registration error when additional copies of a bible are not available */
@@ -8134,7 +8134,7 @@
 "REGISTRATION_ERROR_PURCHASE_BIBLES_title" = "購買聖經";
 
 /* Alert message text for when the user has changed their system clock */
-"REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_message" = "當前系統時間與當前許可證不相符";
+"REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_message" = "當前系統時間與當前授權不相符";
 /* Alert info text for when the user has changed their system clock */
 "REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_info" = "重置為當前日期和時間。ProPresenter將立即關閉。";
 /* Alert quit button title for when the user has changed their system clock */
@@ -8159,19 +8159,19 @@
 "REGISTRATION_WARNING_ALERT_message" = "ProPresenter+即將過期！";
 
 /* Alert shown when changing a set to inactive to notify that watermarks will be seen */
-"REGISTRATION_WARNING_SEAT_INACTIVE_ALERT_message" = "正在更改席位為不活躍";
+"REGISTRATION_WARNING_SEAT_INACTIVE_ALERT_message" = "正在更改席位為未啟用";
 "REGISTRATION_WARNING_SEAT_INACTIVE_ALERT_info" = "因為席位未啟用，所以在輸出檔案中會顯示水印。";
 
 /* Alert shown when the installed version of the application is newer than the license supports */
-"REGISTRATION_LICENSE_VERSION_message" = "許可證不支援%@";
-"REGISTRATION_LICENSE_VERSION_info" = "購買ProPresenter訂閱即可使用此無水印版本，或降級到當前許可證支援的最新版本。";
+"REGISTRATION_LICENSE_VERSION_message" = "授權不支援%@";
+"REGISTRATION_LICENSE_VERSION_info" = "購買ProPresenter訂閱即可使用此無水印版本，或降級到當前授權支援的最新版本。";
 
 "REGISTRATION_LICENSE_VERSION_CONTINUE_BUTTON_title" = "使用水印繼續";
 "REGISTRATION_LICENSE_VERSION_SUBSCRIPTION_BUTTIN_title" = "訂閱ProPresenter";
 "REGISTRATION_LICENSE_VERSION_DOWNLOAD_PREVIOUS_VERSION_BUTTON_title" = "下載上一個版本";
 
 /* Alert shown when legacy trial/rental license expired */
-"REGISTRATION_TRIAL_RENTAL_LICENSE_EXPIRED_message" = "許可證已過期";
+"REGISTRATION_TRIAL_RENTAL_LICENSE_EXPIRED_message" = "授權已過期";
 "REGISTRATION_TRIAL_RENTAL_LICENSE_EXPIRED_info" = "購買ProPresenter訂閱，即可使用無水印的ProPresenter。";
 
 "REGISTRATION_TRIAL_RENTAL_LICENSE_EXPIRED_PURCHASE_BUTTON_title" = "訂閱ProPresenter";
@@ -8187,11 +8187,11 @@
 /* The title for the button when the alert shows that indicate to continue launching propresenter unregistered */
 "REGISTRATION_ERROR_LOAD_DATA_CONTINUE_UNREGISTERED_BUTTON_title" = "繼續未註冊";
 /* The title for the check box if users want to delete license data */
-"REGISTRATION_ERROR_LOAD_DATA_REMOVE_DATA_title" = "從裝置中移除許可證資料";
+"REGISTRATION_ERROR_LOAD_DATA_REMOVE_DATA_title" = "從裝置中移除授權資料";
 /* The message that says that the error loading the license data was caused by the system time was manually altered */
 "REGISTRATION_ERROR_LOAD_DATA_SYSTEM_TIME_message" = "錯誤：系統時間已變更";
 /* The message that says that the error loading the license data was caused by either corrupt license data or that the computer hardware changed */
-"REGISTRATION_ERROR_LOAD_DATA_READ_DATA_message" = "錯誤：許可證資料已損壞或上一次啟動之後電腦硬體有變化";
+"REGISTRATION_ERROR_LOAD_DATA_READ_DATA_message" = "錯誤：授權資料已損壞或上一次啟動之後電腦硬體有變化";
 
 
 
@@ -8300,7 +8300,7 @@
 
 /* Alert message shown when the event's end date is changed before the selected event occurrence is scheduled */
 "CALENDAR_VIEW_ALERT_CHANGE_REPEAT_DATE_END_CHANGE_message" = "在此次發生之前事件結束日期已更改。";
-"CALENDAR_VIEW_ALERT_CHANGE_REPEAT_DATE_END_CHANGE_info" = "這將刪除您當前選中的發生。確定要繼續嗎？";
+"CALENDAR_VIEW_ALERT_CHANGE_REPEAT_DATE_END_CHANGE_info" = "這將刪除您當前選取的發生。確定要繼續嗎？";
 
 /* A placeholder menu item showed when the user doesn't have any library playlists */
 "CALENDAR_VIEW_NO_PLAYLISTS_title" = "無播放清單";
@@ -8316,7 +8316,7 @@
 /* Title for the calendar event to stop a screen capture */
 "CALENDAR_VIEW_CAPTURE_EVENT_STOP_title" = "停止擷取";
 /* Title for the calendar event to use the active capture settings for a screen capture */
-"CALENDAR_VIEW_CAPTURE_EVENT_ACTIVE_SETTINGS_title" = "活躍設定";
+"CALENDAR_VIEW_CAPTURE_EVENT_ACTIVE_SETTINGS_title" = "作用中設定";
 /* Title for the checkbox which allows the user to require a prompt before stopping a screen capture */
 "CALENDAR_VIEW_CAPTURE_EVENT_CONFIRM_BEFORE_STOPPING_title" = "停止前確認";
 /* Title for the calendar event to open the capture settings window */
@@ -8450,7 +8450,7 @@
 "BIBLE_SETTINGS_SLIDE_OPTIONS_TEMPLATE_label" = "主題";
 
 /* Label for the library into which bible presentations are saved */
-"BIBLE_SETTINGS_SLIDE_OPTIONS_IMPORT_LIBRARY_label" = "匯入庫";
+"BIBLE_SETTINGS_SLIDE_OPTIONS_IMPORT_LIBRARY_label" = "匯入資源庫";
 
 /* Title for the bibles tab */
 "BIBLE_SETTINGS_BIBLES_TAB_title" = "聖經";
@@ -8467,7 +8467,7 @@
 /* Label shown when signed out in the purchased bibles section of bible options */
 "BIBLE_SETTINGS_BIBLES_ACCOUNT_SETTINGS_label" = "啟用ProPresenter以購買聖經。";
 /* Title of button shown when signed out in the purchased bibles section of the bible options */
-"BIBLE_SETTINGS_BIBLES_ACCOUNT_SETTINGS_BUTTON_title" = "賬號設定...";
+"BIBLE_SETTINGS_BIBLES_ACCOUNT_SETTINGS_BUTTON_title" = "帳戶設定...";
 
 /* Label for bibles that are not installed */
 "BIBLE_SETTINGS_BIBLES_NOT_INSTALLED_label" = "未安裝";
@@ -8514,7 +8514,7 @@
 "ABOUT_PROPRESENTER_ACKNOWLEDGEMENTS_BUTTON_title" = "鳴謝";
 
 /* Title for the button to show the license agreement */
-"ABOUT_PROPRESENTER_LICENSE_AGREEMENT_BUTTON_title" = "許可證協議";
+"ABOUT_PROPRESENTER_LICENSE_AGREEMENT_BUTTON_title" = "授權協議";
 
 
 /* Title for the audience looks window */
@@ -8533,7 +8533,7 @@
 "AUDIENCE_LOOKS_ENABLE_IDENTIFY_BUTTON_title" = "啟用識別";
 
 /* Title for the button to disable screen identification for a look */
-"AUDIENCE_LOOKS_DISABLE_IDENTIFY_BUTTON_title" = "禁用識別";
+"AUDIENCE_LOOKS_DISABLE_IDENTIFY_BUTTON_title" = "停用識別";
 
 /* Title for the button to make a look go live */
 "AUDIENCE_LOOKS_MAKE_LIVE_BUTTON_title" = "設為上線";
@@ -8658,7 +8658,7 @@
 "CLEAR_GROUPS_DEFAULT_NAME_title" = "清除群組";
 
 /* Menu item title for stopping the timeline in the clear group window */
-"CLEAR_GROUPS_STOP_TIMELINE_MENU_ITEM_title" = "停止時間線";
+"CLEAR_GROUPS_STOP_TIMELINE_MENU_ITEM_title" = "停止時間軸";
 
 /* Menu item title for clearing next slide element in the clear group window */
 "CLEAR_GROUPS_CLEAR_NEXT_SLIDE_MENU_ITEM_title" = "清除下一個";
@@ -8673,11 +8673,11 @@
 "MIGRATION_WINDOW_LIBRARY_title" = "資源庫";
 
 /* Title for the option to migrate libraries */
-"MIGRATION_WINDOW_OPTIONS_LIBRARIES_title" = "遷移庫";
+"MIGRATION_WINDOW_OPTIONS_LIBRARIES_title" = "遷移資源庫";
 
 /* Title for the option to migrate playlists */
 "MIGRATION_WINDOW_OPTIONS_PLAYLISTS_title" = "遷移已選庫的播放清單";
-"MIGRATION_WINDOW_OPTIONS_PLAYLISTS_tooltip" = "包含庫播放清單";
+"MIGRATION_WINDOW_OPTIONS_PLAYLISTS_tooltip" = "包含資源庫播放清單";
 
 /* Title for the option to migrate media */
 "MIGRATION_WINDOW_OPTIONS_MEDIA_title" = "遷移媒體和音訊箱";
@@ -8691,7 +8691,7 @@
 "MIGRATION_WINDOW_START_BUTTON_title" = "開始遷移";
 
 /* Label for the progress window when we start migrating files from previous libraries */
-"MIGRATION_PROGRESS_LIBRARY_STARTING" = "正在開始庫遷移";
+"MIGRATION_PROGRESS_LIBRARY_STARTING" = "正在開始資源庫遷移";
 
 /* Label for the progress window when we start migrating templates from previous installations */
 "MIGRATION_PROGRESS_TEMPLATE_STARTING" = "正在開始模板遷移";
@@ -8737,7 +8737,7 @@
 "PCO_PLAN_BROWSER_SELECT_BUTTON_tooltip" = "將計劃新增為播放清單";
 
 /* Name given to the presentation arrangement that ProPresenter creates when importing a Planning Center plan item that overrides its song's arrangement with a custom arrangement sequence */
-"PCO_CUSTOM_ARRANGEMENT_name" = "自定義";
+"PCO_CUSTOM_ARRANGEMENT_name" = "自訂";
 
 /* Title for the print window */
 "PRINT_OPTIONS_title" = "列印";
@@ -8773,7 +8773,7 @@
 "PRINT_OPTIONS_SLIDE_NOTES_title" = "投影片備註";
 
 /* Title for the option to include disabled slides */
-"PRINT_OPTIONS_DISABLED_SLIDE_title" = "禁用投影片";
+"PRINT_OPTIONS_DISABLED_SLIDE_title" = "停用投影片";
 
 /* Title for the print button */
 "PRINT_OPTIONS_PRINT_BUTTON_title" = "列印";
@@ -8789,7 +8789,7 @@
 "PRINT_OPTIONS_PRINTING_MESSAGE_label" = "正在列印簡報";
 
 /* Warning that no printer is selected */
-"PRINT_OPTIONS_NO_PRINTER_WARNING_label" = "未選中印表機";
+"PRINT_OPTIONS_NO_PRINTER_WARNING_label" = "未選取印表機";
 
 /* Text shown in the progress window when ProPresenter is preparing to print the document */
 "PRINT_PROGRESS_PREPARING_label" = "正在準備…";
@@ -8810,7 +8810,7 @@
 "WELCOME_WINDOW_GO_BACK_BUTTON_MIGRATION_title" = "遷移";
 
 /* Title for the go back button to return to the customization page. There is a "Back" arrow with this button. */
-"WELCOME_WINDOW_GO_BACK_BUTTON_CUSTOMIZATION_title" = "自定義";
+"WELCOME_WINDOW_GO_BACK_BUTTON_CUSTOMIZATION_title" = "自訂";
 
 /* Title for the go back button to return to the start creating page. There is a "Back" arrow with this button. */
 "WELCOME_WINDOW_GO_BACK_BUTTON_START_CREATING_title" = "開始建立";
@@ -8825,13 +8825,13 @@
 "WELCOME_WINDOW_MIGRATE_label" = "遷移已有資訊";
 
 /* Label for the migration page */
-"WELCOME_WINDOW_MIGRATE_SELECTED_LIBRARY_label" = "對於每個選定的庫還可遷移：";
+"WELCOME_WINDOW_MIGRATE_SELECTED_LIBRARY_label" = "對於每個選取的資源庫還可遷移：";
 
 /* Label for the option to migrate libraries */
-"WELCOME_WINDOW_MIGRATE_LIBRARIES_label" = "庫";
+"WELCOME_WINDOW_MIGRATE_LIBRARIES_label" = "資源庫";
 
 /* Label for the option to migrate playlists */
-"WELCOME_WINDOW_MIGRATE_PLAYLISTS_label" = "庫播放清單";
+"WELCOME_WINDOW_MIGRATE_PLAYLISTS_label" = "資源庫播放清單";
 
 /* Label for the option to migrate media */
 "WELCOME_WINDOW_MIGRATE_MEDIA_label" = "媒體箱";
@@ -8906,7 +8906,7 @@
 "WELCOME_WINDOW_SCREEN_PROCONTENT_LINK_title" = "進一步瞭解ProContent >";
 
 /* Tooltip for a warning icon displayed when the selected audience and stage outputs are the same output */
-"WELCOME_WINDOW_SCREEN_CONFIG_CONFLICTING_SCREENS_tooltip" = "兩個選中的輸出是相同的";
+"WELCOME_WINDOW_SCREEN_CONFIG_CONFLICTING_SCREENS_tooltip" = "兩個選取的輸出是相同的";
 
 /* Title for the settings page */
 "WELCOME_WINDOW_SETTINGS_title" = "幫我們為您提供幫助。";
@@ -8936,7 +8936,7 @@
 "WELCOME_WINDOW_START_CREATING_title" = "開始建立";
 
 /* Explore label for start creating page */
-"WELCOME_WINDOW_START_CREATING_EXPLORE_label" = "探索極具視覺衝擊力的媒體，透過以下方式增強演示效果";
+"WELCOME_WINDOW_START_CREATING_EXPLORE_label" = "探索極具視覺衝擊力的媒體，透過以下方式增強簡報效果";
 
 /* Title for the button to download sample content */
 "WELCOME_WINDOW_APPENDIX_SAMPLE_CONTENT_title" = "獲得示例內容";
@@ -9029,7 +9029,7 @@
 "ONBOARDING_DOWNLOAD_CONTENT_title" = "下載內容";
 
 /* Subtitle for the download content screen during onboarding */
-"ONBOARDING_DOWNLOAD_CONTENT_subtitle" = "探索視覺震撼的媒體資源，提升您的演示效果。";
+"ONBOARDING_DOWNLOAD_CONTENT_subtitle" = "探索視覺震撼的媒體資源，提升您的簡報效果。";
 
 /* Title for the web link on download content screen */
 "ONBOARDING_DOWNLOAD_CONTENT_LEARN_MORE_title" = "瞭解更多關於ProContent的資訊 >";
@@ -9086,7 +9086,7 @@
 "ONBOARDING_CONTINUE_title" = "繼續";
 
 /* Label prompting the user to accept the license agreement. This is shown on Mac only because Windows does this in the installer. */
-"LICENSE_WINDOW_EULA_INSTRUCTIONS_label" = "您必須同意軟體許可證協議的條款才可以繼續使用軟體。";
+"LICENSE_WINDOW_EULA_INSTRUCTIONS_label" = "您必須同意軟體授權協議的條款才可以繼續使用軟體。";
 
 /* Title for the button which downloads a new theme from our web server. This new theme is a sample which uses text with gradient colors (instead of a single solid color). */
 "WHATS_NEW_WINDOW_DOWNLOAD_GRADIENT_TEXT_THEME_BUTTON_title" = "下載漸變主題";
@@ -9267,7 +9267,7 @@
 "NEW_PRESENTATION_SIZE_label" = "尺寸：";
 
 /* Label for the library option */
-"NEW_PRESENTATION_LIBRARY_label" = "庫：";
+"NEW_PRESENTATION_LIBRARY_label" = "資源庫：";
 
 /* Title of the cue inspector window that is shown in the alt/tab window switcher */
 "CUE_INSPECTOR_WINDOW_WINDOWS_title" = "媒體檢查器";
@@ -9412,27 +9412,27 @@
 "CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_STOP_label" = "停止";
 
 /* Label for the option to loop */
-"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_label" = "迴圈";
+"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_label" = "循環";
 
 /* Label for the option to loop for a specified number of times */
-"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_FOR_PLAY_COUNT_label" = "迴圈次數…";
+"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_FOR_PLAY_COUNT_label" = "循環次數…";
 
 /* Label for the option to loop for a specified amount of time */
-"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_FOR_TIME_label" = "迴圈時間…";
+"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_FOR_TIME_label" = "循環時間…";
 
 /* Label for the field for the number of times to loop */
-"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_TIMES_TO_LOOP_label" = "迴圈的次數";
+"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_TIMES_TO_LOOP_label" = "循環的次數";
 
 /* Label for the dropdown to change retrigger behavior */
 "CUE_INSPECTOR_PROPERTIES_TAB_RETRIGGER_BEHAVIOR_label" = "再次觸發";
 
 /* Label for the field for the amount of time to loop */
-"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_TIME_label" = "迴圈時間";
+"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_LOOP_TIME_label" = "循環時間";
 
 /* Label for the option to automatically retrigger */
 "CUE_INSPECTOR_PROPERTIES_TAB_RETRIGGER_BEHAVIOR_AUTOMATIC_label" = "自動";
 /* Label for the option to soft loop */
-"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_SOFT_LOOP_label" = "軟迴圈";
+"CUE_INSPECTOR_PROPERTIES_TAB_PLAYBACK_BEHAVIOR_SOFT_LOOP_label" = "軟循環";
 
 /* Label for the option to always retrigger */
 "CUE_INSPECTOR_PROPERTIES_TAB_RETRIGGER_BEHAVIOR_ALWAYS_label" = "總是";
@@ -9481,7 +9481,7 @@
 "CUE_INSPECTOR_EFFECTS_TAB_PRESET_label" = "特效預設";
 
 /* Label shown when there is no preset selected */
-"CUE_INSPECTOR_EFFECTS_TAB_PRESET_NO_SELECTION_label" = "未選中";
+"CUE_INSPECTOR_EFFECTS_TAB_PRESET_NO_SELECTION_label" = "未選取";
 
 /* Title for the option to clear all effects from a preset */
 "CUE_INSPECTOR_EFFECTS_TAB_PRESET_MENU_CLEAR_EFFECTS_title" = "清除特效";
@@ -9577,7 +9577,7 @@
 "EXPORT_BUTTON_title" = "匯出";
 
 /* Alert shown when the user tries to export files without having any files selected */
-"EXPORT_ALERT_NO_DOCUMENTS_SELECTED_message" = "未選中文件";
+"EXPORT_ALERT_NO_DOCUMENTS_SELECTED_message" = "未選取文件";
 
 /* Title of the export dialog where the user can choose where to save the exported files */
 "EXPORT_DIALOG_title" = "選擇匯出位置";
@@ -9787,7 +9787,7 @@
 /* Mac PowerPoint error for any functionality that isn't yet implemented */
 "IMPORT_POWERPOINT_ERROR_NOT_IMPLEMENTED_message" = "未執行";
 /* Mac PowerPoint error for when the user selects a file that isn't a valid PowerPoint document (incorrect file extension). */
-"IMPORT_POWERPOINT_ERROR_INVALID_FILE_EXTENSION_message" = "選中的檔案不是一個有效的PowerPoint文件。選中的檔案：%@";
+"IMPORT_POWERPOINT_ERROR_INVALID_FILE_EXTENSION_message" = "選取的檔案不是一個有效的PowerPoint文件。選取的檔案：%@";
 /* Mac PowerPoint error for when the import helper isn't available for the given file. */
 "IMPORT_POWERPOINT_ERROR_HELPER_UNAVAILABLE_message" = "PowerPoint匯入助手不可用於%@的檔案";
 /* Mac PowerPoint error for when we can't open the presentation */
@@ -9807,7 +9807,7 @@
 /* Mac PowerPoint error for when we can't write image data */
 "IMPORT_POWERPOINT_ERROR_FAILED_PDF_IMAGE_message" = "將圖片資料寫入以下位置時失敗：%@";
 /* Mac PowerPoint error for when we can't get slides from the PowerPoint file */
-"IMPORT_POWERPOINT_ERROR_UNABLE_TO_GET_SLIDES_message" = "無法從PowerPoint演示中獲得投影片";
+"IMPORT_POWERPOINT_ERROR_UNABLE_TO_GET_SLIDES_message" = "無法從PowerPoint 簡報中獲取投影片";
 /* Mac PowerPoint error for when we can't parse the PowerPoint slide elements */
 "IMPORT_POWERPOINT_ERROR_PRESENTATION_PARSING_message" = "無法在簡報中解析投影片元素。程式碼：%ld";
 /* Mac PowerPoint error for when we can't get text properties from the PowerPoint document */
@@ -10257,32 +10257,32 @@
 /* An alert message telling the user they cannot enable text scrolling because text builds are already enabled. The two are mutually exclusive features. */
 "TEXT_INSPECTOR_SCROLLING_WITH_BUILD_ENABLED_ALERT_message" = "已經啟用建立文字時無法再啟用文字滾動";
 /* More information about enabling text scrolling. The user is allowed to click "Yes" to enable text scrolling, but this will disable text builds. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_SCROLLING_WITH_BUILD_ENABLED_ALERT_info" = "您希望禁用文字建立以啟用文字滾動嗎？";
+"TEXT_INSPECTOR_SCROLLING_WITH_BUILD_ENABLED_ALERT_info" = "您希望停用文字建立以啟用文字滾動嗎？";
 
 /* An alert message telling the user they cannot enable text builds because text scrolling is already enabled. The two are mutually exclusive features. */
 "TEXT_INSPECTOR_TEXT_BUILDS_WITH_SCROLLING_ENABLED_ALERT_message" = "已經啟用文字滾動時無法再啟用文字建立";
 /* More information bout enabling text builds. The user is allowed to click "Yes" to enable text builds, but this will disable text scrolling. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_TEXT_BUILDS_WITH_SCROLLING_ENABLED_ALERT_info" = "您希望禁用文字滾動以啟用文字建立嗎？";
+"TEXT_INSPECTOR_TEXT_BUILDS_WITH_SCROLLING_ENABLED_ALERT_info" = "您希望停用文字滾動以啟用文字建立嗎？";
 
 /* An alert message telling the user they cannot enable text cut out because text builds are already enabled. The two are mutually exclusive features. */
 "TEXT_INSPECTOR_TEXT_CUT_OUT_WITH_BUILD_ENABLED_ALERT_message" = "已經啟用文字建立時無法再啟用文字剪下";
 /* More information about enabling text cut out. The user is allowed to click "Yes" to enable text cut out, but this will disable text builds. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_TEXT_CUT_OUT_WITH_BUILD_ENABLED_ALERT_info" = "您希望禁用文字建立以啟用文字剪下嗎？";
+"TEXT_INSPECTOR_TEXT_CUT_OUT_WITH_BUILD_ENABLED_ALERT_info" = "您希望停用文字建立以啟用文字剪下嗎？";
 
 /* An alert message telling the user they cannot enable text builds because text cut out is already enabled. The two are mutually exclusive features. */
 "TEXT_INSPECTOR_TEXT_BUILDS_WITH_TEXT_CUT_OUT_ENABLED_ALERT_message" = "已經啟用文字剪下時無法再啟用文字建立";
 /* More information bout enabling text builds. The user is allowed to click "Yes" to enable text builds, but this will disable text cut out. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_TEXT_BUILDS_WITH_TEXT_CUT_OUT_ENABLED_ALERT_info" = "您希望禁用文字剪下以啟用文字建立嗎？";
+"TEXT_INSPECTOR_TEXT_BUILDS_WITH_TEXT_CUT_OUT_ENABLED_ALERT_info" = "您希望停用文字剪下以啟用文字建立嗎？";
 
 /* An alert message telling the user they cannot enable text scrolling because background effect, text cut out or media fill is already enabled. The two are mutually exclusive features. */
 "TEXT_INSPECTOR_SCROLLING_WITH_ADVANCED_TEXT_FILL_ENABLED_ALERT_message" = "已經啟用背景特效，文字剪下或媒體填充時無法再啟用文字滾動";
 /* More information about enabling text scrolling. The user is allowed to click "Yes" to enable text scrolling, but this will disable text builds. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_SCROLLING_WITH_ADVANCED_TEXT_FILL_ENABLED_ALERT_info" = "您希望禁用背景特效，文字剪下或媒體填充以啟用文字滾動嗎？";
+"TEXT_INSPECTOR_SCROLLING_WITH_ADVANCED_TEXT_FILL_ENABLED_ALERT_info" = "您希望停用背景特效，文字剪下或媒體填充以啟用文字滾動嗎？";
 
 /* An alert message telling the user they cannot enable background effect, text cut out or media fill because text scrolling is already enabled. The two are mutually exclusive features. */
 "TEXT_INSPECTOR_ADVANCED_TEXT_FILL_WITH_SCROLLING_ENABLED_ALERT_message" = "已經啟用文字滾動時無法再啟用背景特效，文字剪下或媒體填充";
 /* More information bout enabling text builds. The user is allowed to click "Yes" to enable text builds, but this will disable text scrolling. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_ADVANCED_TEXT_FILL_WITH_SCROLLING_ENABLED_ALERT_info" = "您希望禁用文字滾動以啟用背景特效，文字剪下或媒體填充嗎？";
+"TEXT_INSPECTOR_ADVANCED_TEXT_FILL_WITH_SCROLLING_ENABLED_ALERT_info" = "您希望停用文字滾動以啟用背景特效，文字剪下或媒體填充嗎？";
 
 
 /* Tooltip for the search button in an unlinked placeholder or planning center item header */
@@ -10295,7 +10295,7 @@
 "PLACEHOLDER_ITEMS_HEADER_UNLINK_title" = "取消關聯";
 
 /* Message to display on alert when user imports a proBundle on placeholder */
-"PLACEHOLDER_PROBUNDLE_IMPORT_LINK_ALERT_message" = "所有的簡報已匯入“%@”庫";
+"PLACEHOLDER_PROBUNDLE_IMPORT_LINK_ALERT_message" = "所有的簡報已匯入「%@」資源庫";
 
 /* Informative text to display on alert when user imports a proBundle on placeholder */
 "PLACEHOLDER_PROBUNDLE_IMPORT_LINK_ALERT_informative" = "選擇關聯到目標播放清單項目的簡報：";
@@ -10373,9 +10373,9 @@
 /* Window title for the download dialog that shows when a ProContent resource is requested to be downloaded */
 "PROCONTENT_DOWNLOAD_DIALOG_WINDOW_title" = "ProContent下載";
 /* Background Loops Text used to display the number of Background loops contained in a Media Pack (singular) */
-"PROCONTENT_DOWNLOAD_DIALOG_BACKGROUND_LOOPS_SINGULAR_title" = "%i背景迴圈";
+"PROCONTENT_DOWNLOAD_DIALOG_BACKGROUND_LOOPS_SINGULAR_title" = "%i背景循環";
 /* Background Loops Text used to display the number of Background loops contained in a Media Pack (plural) */
-"PROCONTENT_DOWNLOAD_DIALOG_BACKGROUND_LOOPS_PLURAL_title" = "%i背景迴圈";
+"PROCONTENT_DOWNLOAD_DIALOG_BACKGROUND_LOOPS_PLURAL_title" = "%i背景循環";
 /* Background Loops Text used to display the number of Countdowns contained in a Media Pack (singular) */
 "PROCONTENT_DOWNLOAD_DIALOG_COUNTDOWNS_SINGULAR_title" = "%i倒計時";
 /* Background Loops Text used to display the number of Countdowns contained in a Media Pack (plural) */
@@ -10457,7 +10457,7 @@
 /* MultiTracks -- Generic error for unexpected server responses. */
 "MULTITRACKS_ERROR_CONTACT_MULTITRACKS_SUPPORT" = "請聯絡MultiTracks技術支援，獲取更多幫助。";
 /* MultiTracks -- Error when general acount status cannot successfully be retrieved. */
-"MULTITRACKS_ERROR_CONTACT_MULTITRACKS_ACCOUNT" = "請聯絡MultiTracks技術支援，驗證賬號狀態。";
+"MULTITRACKS_ERROR_CONTACT_MULTITRACKS_ACCOUNT" = "請聯絡MultiTracks技術支援，驗證帳戶狀態。";
 /* MultiTracks -- Error for general internal errors with ProPresenter. */
 "MULTITRACKS_ERROR_INTERNAL_GENERAL" = "請聯絡ProPresenter技術支援並上報這個問題。";
 /* MultiTracks -- Error message for general errors that do not have more specific guidance. */
@@ -10643,7 +10643,7 @@
 /* Title for the popup button option where the user can send us a question about their recent purchase */
 "USER_FEEDBACK_FORM_REQUEST_TYPE_QUESTION_ABOUT_ORDER_title" = "我對最近的一個訂單有疑問";
 /* Title for the popup button option where the user can send us a question about their license */
-"USER_FEEDBACK_FORM_REQUEST_TYPE_QUESTION_ABOUT_LICENSE_title" = "我對現有的許可證有疑問";
+"USER_FEEDBACK_FORM_REQUEST_TYPE_QUESTION_ABOUT_LICENSE_title" = "我對現有的授權有疑問";
 /* Title for the popup button option where the user can send us a question about any other topic */
 "USER_FEEDBACK_FORM_REQUEST_TYPE_OTHER_QUESTION_title" = "我有一個不同的問題或其他反饋";
 /* Label for the subject text field where the user can summarize their issue */
@@ -10806,7 +10806,7 @@
 "COLLECTIONS_CREATE_NEW_COLLECTION_ERROR_EMPTY_NAME_description" = "合集名稱不能為空";
 
 /* The title for the account activated pop-up window for the account settings button */
-"REGISTRATION_ACCOUNT_ACTIVATED_ACCOUNT_SETTINGS_title" = "賬號設定";
+"REGISTRATION_ACCOUNT_ACTIVATED_ACCOUNT_SETTINGS_title" = "帳戶設定";
 /* The title for the account activated pop-up window for the get started button */
 "REGISTRATION_ACCOUNT_ACTIVATED_GET_STARTED_title" = "開始使用";
 /* The Label shown in the account activated pop-up window welcoming the organization */
@@ -10814,21 +10814,21 @@
 /* The Label shown in the account activated pop-up window welcoming the organization */
 "REGISTRATION_ACCOUNT_ACTIVATED_ORGANIZATION_label" = "%@";
 /* The label shown in the account activated pop-up window indicating the account has been updated. */
-"REGISTRATION_ACCOUNT_ACTIVATED_label" = "您的Renewed Vision賬號已經更新。";
+"REGISTRATION_ACCOUNT_ACTIVATED_label" = "您的Renewed Vision帳戶已經更新。";
 /* The label shown in the activating ProPresenter overlay window */
 "REGISTRATION_ACTIVATING_PROPRESENTER_label" = "正在啟用ProPresenter…";
 /* The title of the continue without activating button in the unsuccessful activation alert */
 "REGISTRATION_ACTIVATION_CONTINUE_WITHOUT_ACTIVATING_title" = "不啟用繼續";
 /* The title of the open account settings button in the unsuccessful activation alert */
-"REGISTRATION_ACTIVATION_OPEN_ACCOUNT_SETTINGS_title" = "開啟賬號設定";
+"REGISTRATION_ACTIVATION_OPEN_ACCOUNT_SETTINGS_title" = "開啟帳戶設定";
 /* The information text shown in the unsuccessful activation alert */
-"REGISTRATION_ACTIVATION_UNSUCCESSFUL_info" = "請從賬號設定中嘗試登入您的Renewed Vision賬號。";
+"REGISTRATION_ACTIVATION_UNSUCCESSFUL_info" = "請從帳戶設定中嘗試登入您的Renewed Vision帳戶。";
 /* The error text shown in the unsuccessful activation alert */
 "REGISTRATION_ACTIVATION_UNSUCCESSFUL_message" = "啟用不成功";
 /* The label shown in the first launch pop-up window */
 "REGISTRATION_FIRST_ACTIVATE_label" = "啟用ProPresenter";
 /* The label shown in the first launch pop-up window */
-"REGISTRATION_FIRST_SIGN_IN_label" = "登入您的Renewed Vision賬號，即可開始使用ProPresenter和ProContent。";
+"REGISTRATION_FIRST_SIGN_IN_label" = "登入您的Renewed Vision帳戶，即可開始使用ProPresenter和ProContent。";
 /* The title for the first launch pop-up window for the sign in button */
 "REGISTRATION_FIRST_SIGN_IN_title" = "登入";
 /* The title for the first launch pop-up window for the sign up button */
@@ -10840,7 +10840,7 @@
 /* The label shown in the legacy license window prompting to migrate to a subscription */
 "REGISTRATION_LEGACY_GET_STARTED_label" = "開始使用";
 /* The label shown in the legacy license window prompting to migrate to a subscription */
-"REGISTRATION_LEGACY_MIGRATE_label" = "將您現有的許可證遷移到訂閱，即可享用靈活定價、裝置管理、使用者賬戶等更多功能。";
+"REGISTRATION_LEGACY_MIGRATE_label" = "將您現有的授權遷移到訂閱，即可享用靈活定價、裝置管理、使用者賬戶等更多功能。";
 /* The title for the legacy license pop-up window for migrate button */
 "REGISTRATION_LEGACY_MIGRATE_title" = "遷移";
 /* The title of the button to cancel registration */
@@ -10856,13 +10856,13 @@
 /* Message shown in an alert when there are no seats available */
 "REGISTRATION_NO_SEATS_AVAILABLE_message" = "無可用的席位";
 /* Information shown in an alert when there are no seats available */
-"REGISTRATION_NO_SEATS_AVAILABLE_info" = "在您的Renewed Vision賬號中管理和購買您組織的席位。";
+"REGISTRATION_NO_SEATS_AVAILABLE_info" = "在您的Renewed Vision帳戶中管理和購買您組織的席位。";
 /* The title of the manage seats button in the alert seen when there are no seats available */
 "REGISTRATION_NO_SEATS_AVAILABLE_MANAGE_SEATS_title" = "管理席位";
 /* The title of the continue in inactive mode button in the alert seen when there are no seats available */
 "REGISTRATION_NO_SEATS_AVAILABLE_CONTINUE_WITH_WATERMARKS_title" = "使用水印繼續";
 /* The label with a link to sign up for a user account; note text uses markdown */
-"REGISTRATION_NO_SEATS_AVAILABLE_SIGN_UP_label" = "沒有使用者賬號，[Sign Up](%@)。";
+"REGISTRATION_NO_SEATS_AVAILABLE_SIGN_UP_label" = "沒有使用者帳戶，[Sign Up](%@)。";
 /* The label shown in the no subscription pop-up window */
 "REGISTRATION_NO_SUBSCRIPTION_ACTIVE_LEGACY_HEADER_label" = "未訂閱ProPresenter？";
 /* The informative text shown in the no subscription pop-up window */
@@ -10882,7 +10882,7 @@
 /* The title of the continue with watermarks button in the alert seen when one's seat is remotely deactivated */
 "REGISTRATION_REMOTE_SEAT_DEACTIVATED_CONTINUE_WITH_WATERMARKS_title" = "使用水印繼續";
 /* The title of the open account settings button in the alert seen when one's seat is remotely deactivated */
-"REGISTRATION_REMOTE_SEAT_DEACTIVATED_OPEN_ACCOUNT_SETTINGS_title" = "開啟賬號設定";
+"REGISTRATION_REMOTE_SEAT_DEACTIVATED_OPEN_ACCOUNT_SETTINGS_title" = "開啟帳戶設定";
 /* The informative text shown in an alert when one's seat is remotely deactivated */
 "REGISTRATION_REMOTE_SEAT_DEACTIVATED_info" = "此ProPresenter席位已遠端停用。席位停用期間，輸出時將顯示水印。";
 /* The message text shown in an alert when one's seat is remotely deactivated */
@@ -10890,7 +10890,7 @@
 /* The title of the continue with watermarks button in the alert seen when one's device is signed out remotely */
 "REGISTRATION_REMOTE_SIGNED_OUT_CONTINUE_WITH_WATERMARKS_title" = "使用水印繼續";
 /* The title of the open account settings button in the alert seen when one's device is signed out remotely */
-"REGISTRATION_REMOTE_SIGNED_OUT_OPEN_ACCOUNT_SETTINGS_title" = "開啟賬號設定";
+"REGISTRATION_REMOTE_SIGNED_OUT_OPEN_ACCOUNT_SETTINGS_title" = "開啟帳戶設定";
 /* The informative text shown in an alert when one's device is signed out remotely */
 "REGISTRATION_REMOTE_SIGNED_OUT_info" = "此ProPresenter裝置已遠端登出。在登出期間，輸出時將顯示水印。";
 /* The message text shown in an alert when one's device is signed out remotely */
@@ -10904,7 +10904,7 @@
 /* The label shown in the seat activated pop-up window indicate the account has been updated */
 "REGISTRATION_SEAT_ACTIVATED_label" = "您ProPresenter席位已啟用。";
 /* The title of the account settings button shown in the successful sign in pop-up window */
-"REGISTRATION_SIGNED_IN_SUCCESSFULLY_ACCOUNT_SETTINGS_title" = "賬號設定";
+"REGISTRATION_SIGNED_IN_SUCCESSFULLY_ACCOUNT_SETTINGS_title" = "帳戶設定";
 /* The title of the get started button shown in the successful sign in pop-up window */
 "REGISTRATION_SIGNED_IN_SUCCESSFULLY_GET_STARTED_title" = "開始使用";
 /* The label shown in the successful sign in pop-up window welcoming the organization */
@@ -10912,9 +10912,9 @@
 /* The label shown in the successful sign in pop-up window welcoming the organization */
 "REGISTRATION_SIGNED_IN_SUCCESSFULLY_ORGANIZATION_label" = "%@";
 /* The label shown in the successful sign in pop-up window indicate the account has been updated */
-"REGISTRATION_SIGNED_IN_SUCCESSFULLY_label" = "您現已登入您的賬號。";
+"REGISTRATION_SIGNED_IN_SUCCESSFULLY_label" = "您現已登入您的帳戶。";
 /* The information text for the alert shown when a subscription has expired */
-"REGISTRATION_SUBSCRIPTION_EXPIRED_info" = "與此ProPresenter許可證關聯的訂閱已過期。\n\n在續訂之前，輸出時將顯示水印。";
+"REGISTRATION_SUBSCRIPTION_EXPIRED_info" = "與此ProPresenter授權關聯的訂閱已過期。\n\n在續訂之前，輸出時將顯示水印。";
 /* The message text for the alert shown when a subscription has expired */
 "REGISTRATION_SUBSCRIPTION_EXPIRED_message" = "訂閱已過期";
 /* The continue with watermarks button title for the alert shown when a subscription has expired */
@@ -10924,9 +10924,9 @@
 /* The sign out button title for the alert shown when a subscription has expired */
 "REGISTRATION_SUBSCRIPTION_EXPIRED_SIGN_OUT_title" = "退出";
 /* The label showing successful sign in in the unlicensed pop-up window */
-"REGISTRATION_UNLICENSED_SUCCESS_label" = "您現在已登入，但您的組織沒有有效的ProPresenter訂閱。在非活動狀態期間，輸出時將顯示水印。";
+"REGISTRATION_UNLICENSED_SUCCESS_label" = "您現在已登入，但您的組織沒有有效的ProPresenter訂閱。在非啟用狀態期間，輸出時將顯示水印。";
 /* The label showing and upgrade is needed in the unlicensed pop-up window */
-"REGISTRATION_UNLICENSED_UPGRADE_label" = "在賬號設定中啟用ProPresenter，即可刪除水印，並享受完整的ProPresenter體驗。";
+"REGISTRATION_UNLICENSED_UPGRADE_label" = "在帳戶設定中啟用ProPresenter，即可刪除水印，並享受完整的ProPresenter體驗。";
 /* the title of the "Continue with Watermarks" button in the unlicensed pop-up window */
 "REGISTRATION_UNLICENSED_CONTINUE_WITH_WATERMARKS_title" = "使用水印繼續";
 /* the label shown in the unlicensed pop-up window welcoming the organization */
@@ -10940,11 +10940,11 @@
 /* The label shown in the welcome pop-up window welcoming the organization */
 "REGISTRATION_WELCOME_ORGANIZATION_label" = "%@";
 /* The label shown in the welcome pop-up window indicate the account has been updated */
-"REGISTRATION_WELCOME_label" = "您現已登入您的ProContent賬號。";
+"REGISTRATION_WELCOME_label" = "您現已登入您的ProContent帳戶。";
 /* The label showing successful sign in in the inactive seat pop-up window */
-"REGISTRATION_INACTIVE_SEAT_SUCCESS_label" = "您現在已登入賬號，但您的ProPresenter席位處於非活動狀態。在非活動狀態期間，所有輸出的內容都會顯示水印。";
+"REGISTRATION_INACTIVE_SEAT_SUCCESS_label" = "您現在已登入帳戶，但您的ProPresenter席位處於非啟用狀態。在非啟用狀態期間，所有輸出的內容都會顯示水印。";
 /* The label showing and upgrade is needed in the inactive seat pop-up window */
-"REGISTRATION_INACTIVE_SEAT_UPGRADE_label" = "在賬號設定中啟用ProPresenter席位，即可刪除水印，並享受完整的ProPresenter體驗。";
+"REGISTRATION_INACTIVE_SEAT_UPGRADE_label" = "在帳戶設定中啟用ProPresenter席位，即可刪除水印，並享受完整的ProPresenter體驗。";
 /* the title of the "Continue in Editor Only" button in the inactive seat pop-up window */
 "REGISTRATION_INACTIVE_SEAT_CONTINUE_IN_EDITOR_ONLY_title" = "僅在編輯器中繼續";
 /* the label shown in the inactive seat pop-up window welcoming the organization */
@@ -10962,19 +10962,19 @@
 /* A title for the Accounts Page */
 "SETTINGS_ACCOUNT_PAGE_title" = "帳戶";
 /* Alternate titles for the Accounts settings page name. This is mainly used as synonyms for searching. */
-"SETTINGS_ACCOUNT_PAGE_title_alternate" = "賬號、使用者、登入、退出、登入、退出、註冊、註冊、解鎖程式碼、ProPresenter、ProContent、啟用、Renewed Vision、訪問、啟用程式碼、組織";
+"SETTINGS_ACCOUNT_PAGE_title_alternate" = "帳戶、使用者、登入、退出、登入、退出、註冊、註冊、解鎖程式碼、ProPresenter、ProContent、啟用、Renewed Vision、訪問、啟用程式碼、組織";
 /* Label shown in Account tab of the Settings window for the account type */
-"SETTINGS_ACCOUNT_ACCOUNT_TYPE_label" = "賬號型別";
+"SETTINGS_ACCOUNT_ACCOUNT_TYPE_label" = "帳戶型別";
 /* Title shown in Account tab of the Settings window for the add seats button */
 "SETTINGS_ACCOUNT_ADD_SEATS_BUTTON_title" = "新增席位...";
 /* Label shown in Account tab of the Settings window for the available seats */
 "SETTINGS_ACCOUNT_AVAILABLE_SEATS_label" = "可用的席位";
 /* The help balloon text shown for the help image in the activation window */
-"SETTINGS_ACCOUNT_CONFIRMATION_CODE_HELP_label" = "啟用碼可在啟用過程的最後一頁找到。想要啟用ProPresenter的話，請登入您的賬號。";
+"SETTINGS_ACCOUNT_CONFIRMATION_CODE_HELP_label" = "啟用碼可在啟用過程的最後一頁找到。想要啟用ProPresenter的話，請登入您的帳戶。";
 /* Message shown in an alert when activation code is not valid */
 "SETTINGS_ACCOUNT_CONFIRMATION_CODE_EXPIRED_ERROR_message" = "啟用碼已過期";
 /* Information shown in an alert when activation code is not valid */
-"SETTINGS_ACCOUNT_CONFIRMATION_CODE_EXPIRED_ERROR_info" = "請從賬號設定中嘗試登入您的Renewed Vision賬號。";
+"SETTINGS_ACCOUNT_CONFIRMATION_CODE_EXPIRED_ERROR_info" = "請從帳戶設定中嘗試登入您的Renewed Vision帳戶。";
 /* Message shown in an alert when activation code is not valid */
 "SETTINGS_ACCOUNT_CONFIRMATION_CODE_INVALID_ERROR_message" = "啟用碼無效";
 /* Information shown in an alert when activation code is not valid */
@@ -10992,15 +10992,15 @@
 /* Title shown in Account tab of the Settings window for the ProContent license information group */
 "SETTINGS_ACCOUNT_GROUP_PROCONTENT_title" = "ProContent";
 /* Alternate titles for the Account tab of the Settings window for the ProContent license information group */
-"SETTINGS_ACCOUNT_GROUP_PROCONTENT_title_alternate" = "內容、免費、高階版、媒體、迴圈、背景、賬號";
+"SETTINGS_ACCOUNT_GROUP_PROCONTENT_title_alternate" = "內容、免費、高階版、媒體、循環、背景、帳戶";
 /* Title shown in Account tab of the Settings window for the ProPresenter license information group */
 "SETTINGS_ACCOUNT_GROUP_PROPRESENTER_title" = "ProPresenter";
 /* Alternate titles for the Account tab of the Settings window for the ProPresenter license information group */
-"SETTINGS_ACCOUNT_GROUP_PROPRESENTER_title_alternate" = "許可證、席位、席位狀態、狀態、活躍、非活躍、註冊、啟用、註冊、註冊、解鎖程式碼";
+"SETTINGS_ACCOUNT_GROUP_PROPRESENTER_title_alternate" = "授權、席位、席位狀態、狀態、啟用中、非啟用中、註冊、啟用、註冊、註冊、解鎖程式碼";
 /* The title of the help link button */
 "SETTINGS_ACCOUNT_HAVING_TROUBLE_HELP_LINK_title" = "啟用ProPresenter時遇到問題？[Enter activation code](%@)。";
 /* Title shown in Account tab of the Settings window for the manage account button */
-"SETTINGS_ACCOUNT_MANAGE_ACCOUNT_BUTTON_title" = "管理賬號...";
+"SETTINGS_ACCOUNT_MANAGE_ACCOUNT_BUTTON_title" = "管理帳戶...";
 /* Title shown in Account tab of the Settings window a free ProContent subscription */
 "SETTINGS_ACCOUNT_PROCONTENT_SUBSCRIPTION_FREE_title" = "免費";
 /* Title shown in Account tab of the Settings window a premium ProContent subscription */
@@ -11036,17 +11036,17 @@
 /* Label shown in Account tab of the Settings window indicating that ProContent sign in is required */
 "SETTINGS_ACCOUNT_SIGN_IN_TO_ACCESS_PROCONTENT_label" = "登入訪問ProContent";
 /* Label shown in Account tab of the Settings window indicating that ProPresenter sign in is required */
-"SETTINGS_ACCOUNT_SIGN_IN_label" = "登入您的Renewed Vision賬號\n以啟用ProPresenter並訪問ProContent。";
+"SETTINGS_ACCOUNT_SIGN_IN_label" = "登入您的Renewed Vision帳戶\n以啟用ProPresenter並訪問ProContent。";
 /* Label shown in Account tab of the Settings window indicating that ProPresenter wants to be migrated to subscription */
-"SETTINGS_ACCOUNT_MIGRATE_label" = "將您現有的許可證遷移到訂閱，即可享用靈活定價、裝置管理、使用者賬戶等更多功能！立即開始體驗吧！";
+"SETTINGS_ACCOUNT_MIGRATE_label" = "將您現有的授權遷移到訂閱，即可享用靈活定價、裝置管理、使用者賬戶等更多功能！立即開始體驗吧！";
 /* Title shown in Account tab of the Settings window for the sign out button */
 "SETTINGS_ACCOUNT_SIGN_OUT_BUTTON_title" = "退出";
 /* Message shown in an alert when signing out */
 "SETTINGS_ACCOUNT_SIGN_OUT_WARNING_message" = "您確定要退出嗎？";
 /* Information shown in an alert when signing out */
-"SETTINGS_ACCOUNT_SIGN_OUT_WARNING_info" = "退出%@的賬號將使ProPresenter席位失效。";
+"SETTINGS_ACCOUNT_SIGN_OUT_WARNING_info" = "退出%@的帳戶將使ProPresenter席位失效。";
 /* Information shown in an alert when signing out with cloud */
-"SETTINGS_ACCOUNT_SIGN_OUT_WARNING_WITH_CLOUD_info" = "退出 %@的賬戶將停用 ProPresenter 許可證，所有已下載的雲工作區將停止同步。";
+"SETTINGS_ACCOUNT_SIGN_OUT_WARNING_WITH_CLOUD_info" = "退出 %@的賬戶將停用 ProPresenter 授權，所有已下載的雲工作區將停止同步。";
 /* Title shown in Account tab of the Settings window for the sign up button */
 "SETTINGS_ACCOUNT_SIGN_UP_BUTTON_title" = "註冊";
 /* Title shown in Account tab of the Settings window for the migrate button */
@@ -11075,7 +11075,7 @@
 /* A title for the Copyright Reporting Page */
 "SETTINGS_GENERAL_COPYRIGHT_REPORTING_PAGE_title" = "版權報告";
 /* Alternate titles for the copyright settings page name. This is mainly used as synonyms for searching. */
-"SETTINGS_GENERAL_COPYRIGHT_REPORTING_PAGE_title_alternate" = "CCLI、許可證、SongSelect、使用情況";
+"SETTINGS_GENERAL_COPYRIGHT_REPORTING_PAGE_title_alternate" = "CCLI、授權、SongSelect、使用情況";
 /* The title for the button that enables church-specific features in ProPresenter */
 "SETTINGS_GENERAL_HOUSE_OF_WORSHIP_INTEGRATIONS_BUTTON_title" = "顯示禮拜堂整合";
 /* Alternate titles for the general settings house of worship. This is mainly used as synonyms for searching. */
@@ -11115,7 +11115,7 @@
 /* The label for selecting copy right data display location */
 "SETTINGS_GENERAL_COPYRIGHT_DISPLAY_LOCATION_label" = "版權顯示位置";
 /* A label for a text box that contains the user's CCLI license number */
-"SETTINGS_GENERAL_CCLI_LICENSE_NUMBER_LABEL_title" = "CCLI許可證#";
+"SETTINGS_GENERAL_CCLI_LICENSE_NUMBER_LABEL_title" = "CCLI授權#";
 /* A label for the button to edit the copyright layout */
 "SETTINGS_GENERAL_COPYRIGHT_LAYOUT_label" = "版權佈局";
 /* A title for the button to edit the copyright layout */
@@ -11123,7 +11123,7 @@
 /* A title for the button that will open the copyright reporting window */
 "SETTINGS_GENERAL_COPYRIGHT_REPORTING_BUTTON_title" = "版權報告";
 /* Alternate titles for the general settings Copyright. This is mainly used as synonyms for searching. */
-"SETTINGS_GENERAL_COPYRIGHT_REPORTING_BUTTON_title_alternate" = "CCLI、許可證、SongSelect、使用情況";
+"SETTINGS_GENERAL_COPYRIGHT_REPORTING_BUTTON_title_alternate" = "CCLI、授權、SongSelect、使用情況";
 /* A description for the button that will open the copyright reporting window */
 "SETTINGS_GENERAL_COPYRIGHT_REPORTING_BUTTON_desc" = "自動報告歌曲使用量到CCLI";
 /* Within a table view describing CCLI reporting data, this is the title for a column displaying if the usage was reported */
@@ -11171,7 +11171,7 @@
 /* The title for a text field with customizable tokens, allowing the user to change how their data is ordered and displayed */
 "SETTINGS_GENERAL_CCLI_LAYOUT_COPYRIGHT_FORMAT_LABEL_title" = "版權格式";
 /* The title for a text field with unused tokens the user could choose to use when displaying data */
-"SETTINGS_GENERAL_CCLI_LAYOUT_AVAILABLE_TOKENS_LABEL_title" = "可用令牌";
+"SETTINGS_GENERAL_CCLI_LAYOUT_AVAILABLE_TOKENS_LABEL_title" = "可用權杖";
 /* The title for a button that opens the Slide Editor, so the user can change the audience-facing appearance */
 "SETTINGS_GENERAL_CCLI_LAYOUT_EDIT_TEMPLATE_BUTTON_title" = "編輯模板";
 /* The title for the CCLI reporting window */
@@ -11259,7 +11259,7 @@
 /* A title for the setting to show keynote and powerpoint */
 "SETTINGS_SCREENS_SHOW_KEYNOTE_title" = "顯示主旨螢幕";
 /* A decription for the setting to show keynote and powepoint */
-"SETTINGS_SCREENS_SHOW_KEYNOTE_desc" = "顯示主題演示螢幕，即使在ProPresenter 顯示處於活動狀態時也是如此。";
+"SETTINGS_SCREENS_SHOW_KEYNOTE_desc" = "顯示主題簡報螢幕，即使在ProPresenter 顯示處於啟用狀態時也是如此。";
 /* A HEADER for the rendering section */
 "SETTINGS_SCREENS_RENDERING_HEADER_title" = "正在渲染";
 /* Message for the ? button in the rendering header. This is only applicable for windows */
@@ -11279,7 +11279,7 @@
 /* Title for menu section header shown above available input sources */
 "SETTINGS_SCREENS_TIMING_SOURCE_INPUTS_title" = "輸入";
 /* Label appended to a timing source menu item when it is connected to the user's computer, but is not active */
-"SETTINGS_SCREENS_TIMING_SOURCE_INACTIVE_label" = "(不活躍)";
+"SETTINGS_SCREENS_TIMING_SOURCE_INACTIVE_label" = "(未啟用)";
 /* Label prepended to a timing source menu item when it is an input */
 "SETTINGS_SCREENS_TIMING_SOURCE_INPUT_PREFIX_label" = "輸入：";
 /* Label prepended to a timing source menu item when it is an output */
@@ -11326,7 +11326,7 @@
 /* A title for the enabled state of Network Link */
 "SETTINGS_NETWORK_NETWORK_LINK_ENABLED_title" = "已啟用";
 /* A title for the disabled state of Network Link */
-"SETTINGS_NETWORK_NETWORK_LINK_DISABLED_title" = "已禁用";
+"SETTINGS_NETWORK_NETWORK_LINK_DISABLED_title" = "已停用";
 /* A section title for the ProPresenter V2 Remote settings */
 "SETTINGS_NETWORK_PROREMOTE_V2_HEADER_title" = "遠端ProPresenter";
 /* Alternate titles for the network settings propresenter remote. This is mainly used as synonyms for searching. */
@@ -11681,12 +11681,12 @@
 "SETTINGS_DEVICES_DMX_MAP_BASE_ADDRESS_label" = "基址：";
 
 /* DMX action name and description to select a playlist in the library */
-"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_title" = "選擇庫播放清單";
-"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_description" = "在指標1-255之間選擇一個庫播放清單";
+"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_title" = "選擇資源庫播放清單";
+"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_description" = "在指標1-255之間選擇一個資源庫播放清單";
 
 /* DMX action name and description to select an item within the current playlist */
-"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_ITEM_title" = "選擇庫播放清單項目";
-"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_ITEM_description" = "在指標1-255之間選擇庫播放清單項目";
+"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_ITEM_title" = "選擇資源庫播放清單項目";
+"SETTINGS_DEVICES_DMX_MAP_SELECT_LIBRARY_PLAYLIST_ITEM_description" = "在指標1-255之間選擇資源庫播放清單項目";
 
 /* DMX action name and description to select a playlist in the media bin */
 "SETTINGS_DEVICES_DMX_MAP_SELECT_VIDEO_PLAYLIST_title" = "選擇媒體播放清單";
@@ -11796,23 +11796,23 @@
 
 /* DMX action name and description to trigger the previous cue in the presentation */
 "SETTINGS_DEVICES_DMX_MAP_TRIGGER_PREVIOUS_CUE_title" = "觸發上一個提示";
-"SETTINGS_DEVICES_DMX_MAP_TRIGGER_PREVIOUS_CUE_description" = "在活躍的演示中觸發上一個提示";
+"SETTINGS_DEVICES_DMX_MAP_TRIGGER_PREVIOUS_CUE_description" = "在啟用中的簡報中觸發上一個提示";
 
 /* DMX action name and description to trigger the next cue in the presentation */
 "SETTINGS_DEVICES_DMX_MAP_TRIGGER_NEXT_CUE_title" = "觸發下一個提示";
-"SETTINGS_DEVICES_DMX_MAP_TRIGGER_NEXT_CUE_description" = "在啟用的演示上觸發下一個提示";
+"SETTINGS_DEVICES_DMX_MAP_TRIGGER_NEXT_CUE_description" = "在啟用的簡報上觸發下一個提示";
 
 /* DMX action name and description to start the timeline in the current presentation */
-"SETTINGS_DEVICES_DMX_MAP_START_TIMELINE_title" = "開始簡報時間線";
-"SETTINGS_DEVICES_DMX_MAP_START_TIMELINE_description" = "在活躍的演示中開始簡報時間線";
+"SETTINGS_DEVICES_DMX_MAP_START_TIMELINE_title" = "開始簡報時間軸";
+"SETTINGS_DEVICES_DMX_MAP_START_TIMELINE_description" = "在啟用中的簡報中開始簡報時間軸";
 
 /* DMX action name and description to stop the timeline in the current presentation */
-"SETTINGS_DEVICES_DMX_MAP_STOP_TIMELINE_title" = "停止簡報時間線";
-"SETTINGS_DEVICES_DMX_MAP_STOP_TIMELINE_description" = "在活躍的演示中停止簡報時間線";
+"SETTINGS_DEVICES_DMX_MAP_STOP_TIMELINE_title" = "停止簡報時間軸";
+"SETTINGS_DEVICES_DMX_MAP_STOP_TIMELINE_description" = "在啟用中的簡報中停止簡報時間軸";
 
 /* DMX action name and description to go to the beginning of the timeline in the current presentation */
-"SETTINGS_DEVICES_DMX_MAP_GO_TO_BEGINNING_TIMELINE_title" = "簡報時間線回到開始";
-"SETTINGS_DEVICES_DMX_MAP_GO_TO_BEGINNING_TIMELINE_description" = "在活躍的演示中簡報時間線回到開始";
+"SETTINGS_DEVICES_DMX_MAP_GO_TO_BEGINNING_TIMELINE_title" = "簡報時間軸回到開始";
+"SETTINGS_DEVICES_DMX_MAP_GO_TO_BEGINNING_TIMELINE_description" = "在啟用中的簡報中簡報時間軸回到開始";
 
 /* The title for the button that automatically sets MIDI values for each action ProPresenter can handle */
 "SETTINGS_DEVICES_MIDI_MAP_AUTO_FILL_title" = "自動填充";
@@ -11864,11 +11864,11 @@
 /* The label for the text field which holds the MIDI note to go to the previous slide */
 "SETTINGS_DEVICES_MIDI_MAP_PRESENTATION_ACTIONS_PREVIOUS_SLIDE_label" = "上一個投影片：";
 /* The label for the text field which holds the MIDI note to start the presentation's timeline */
-"SETTINGS_DEVICES_MIDI_MAP_PRESENTATION_ACTIONS_START_TIMELINE_label" = "開始時間線：";
+"SETTINGS_DEVICES_MIDI_MAP_PRESENTATION_ACTIONS_START_TIMELINE_label" = "開始時間軸：";
 /* The label for the text field which holds the MIDI note to stop the presentation's timeline */
-"SETTINGS_DEVICES_MIDI_MAP_PRESENTATION_ACTIONS_STOP_TIMELINE_label" = "停止時間線:";
+"SETTINGS_DEVICES_MIDI_MAP_PRESENTATION_ACTIONS_STOP_TIMELINE_label" = "停止時間軸:";
 /* The label for the text field which holds the MIDI note to rewind the presentation's timeline */
-"SETTINGS_DEVICES_MIDI_MAP_PRESENTATION_ACTIONS_REWIND_TIMELINE_label" = "迴轉時間線：";
+"SETTINGS_DEVICES_MIDI_MAP_PRESENTATION_ACTIONS_REWIND_TIMELINE_label" = "迴轉時間軸：";
 
 /* The header label for a section of commands which control the currently selected item in the UI */
 "SETTINGS_DEVICES_MIDI_MAP_SELECT_BY_INDEX_HEADER_label" = "透過指標選擇";
@@ -12031,7 +12031,7 @@
 /* The title for toggling suppressing auto start video with alt click for mac */
 "SETTINGS_MEDIA_SUPPRESS_AUTO_START_VIDEO_mac_title" = "使用Option-點選可以阻止自動開始播放影片";
 /* The description for toggling suppressing auto start video */
-"SETTINGS_MEDIA_SUPPRESS_AUTO_START_VIDEO_description" = "這會將空格鍵的功能改為播放/暫停，而且在演示者檢視中不會再隱藏媒體提示。";
+"SETTINGS_MEDIA_SUPPRESS_AUTO_START_VIDEO_description" = "這會將空格鍵的功能改為播放/暫停，而且在簡報者檢視中不會再隱藏媒體提示。";
 /* The title for the section for foreground media behavior */
 "SETTINGS_MEDIA_FOREGROUND_MEDIA_BEHAVIOR_SECTION_title" = "前景媒體行為 - 音訊播放";
 /* Alternate titles for the media settings Foreground Media Behavior - Audio Playback. This is mainly used as synonyms for searching. */
@@ -12223,7 +12223,7 @@
 /* Alternate titles for the planning center settings page name. This is mainly used as synonyms for searching. */
 "SETTINGS_PLANNING_CENTER_PAGE_title_alternate" = "服務、PCO、Planning Center直播、計劃、播放清單、服務、規劃、直播";
 /* A description for planning center marketing */
-"SETTINGS_PLANNING_CENTER_MARKETING_description" = "ProPresenter與Planning Center服務無縫整合，可輕鬆將簡報和內容關聯到演示中的每個提示，方便下載或上傳媒體以簡化工作流程，並將直播服務整合到舞臺顯示輸出中。";
+"SETTINGS_PLANNING_CENTER_MARKETING_description" = "ProPresenter與Planning Center服務無縫整合，可輕鬆將簡報和內容關聯到簡報中的每個提示，方便下載或上傳媒體以簡化工作流程，並將直播服務整合到舞臺顯示輸出中。";
 /* A title for the planning center user account name */
 "SETTINGS_PLANNING_CENTER_USER_title" = "使用者";
 /* A title for the planning center organization name */
@@ -12231,17 +12231,17 @@
 /* A title for the planning center auto check for plan updates */
 "SETTINGS_PLANNING_CENTER_AUTO_CHECK_PLAN_UPDATES_title" = "自動檢查計劃更新";
 /* A title for the planning center to match presentation in library */
-"SETTINGS_PLANNING_CENTER_MATCH_PRESENTATIONS_IN_LIBRARY_title" = "匹配庫中的簡報";
+"SETTINGS_PLANNING_CENTER_MATCH_PRESENTATIONS_IN_LIBRARY_title" = "符合資源庫中的簡報";
 /* A title for the planning center to show historical service plans */
 "SETTINGS_PLANNING_CENTER_SHOW_HISTORICAL_SERVICE_PLANS_title" = "顯示歷史服務計劃";
 /* A title for the planning center to make arrangements from the sequences */
-"SETTINGS_PLANNING_CENTER_MAKE_ARRANGEMENTS_title" = "從序列中建立部署";
+"SETTINGS_PLANNING_CENTER_MAKE_ARRANGEMENTS_title" = "從序列中建立改編";
 /* A title for the planning center to auto upload linked document/media */
 "SETTINGS_PLANNING_CENTER_AUTO_UPLOAD_title" = "自動上傳簡報和媒體";
 /* A title for the planning center to auto download linked document/media */
 "SETTINGS_PLANNING_CENTER_AUTO_DOWNLOAD_title" = "自動下載簡報和媒體";
 /* A title for the planning center to so select the target download library */
-"SETTINGS_PLANNING_CENTER_DOWNLOAD_LIBRARY_title" = "下載庫";
+"SETTINGS_PLANNING_CENTER_DOWNLOAD_LIBRARY_title" = "下載資源庫";
 /* A title for the planning center account Login button */
 "SETTINGS_PLANNING_CENTER_LOGIN_BUTTON_title" = "登入";
 /* A title for the planning center account Logout button */
@@ -12267,7 +12267,7 @@
 /* Alternate titles for the songselect settings page name. This is mainly used as synonyms for searching. */
 "SETTINGS_SONGSELECT_PAGE_title_alternate" = "SongSelect、CCLI、歌詞、歌曲、匯入、版權";
 /* A description for songselect marketing */
-"SETTINGS_SONGSELECT_MARKETING_description" = "使用CCLI的SongSelect可直接訪問您的SongSelect賬號，匯入歌詞和許可證資訊，並透過ProPresenter自動報告歌曲的使用量。";
+"SETTINGS_SONGSELECT_MARKETING_description" = "使用CCLI的SongSelect可直接訪問您的SongSelect帳戶，匯入歌詞和授權資訊，並透過ProPresenter自動報告歌曲的使用量。";
 /* A title for the songselect user account name */
 "SETTINGS_SONGSELECT_USER_title" = "使用者";
 /* A title for the songselect auto report song usage */
@@ -12343,7 +12343,7 @@
 /* A title for the groups settings Page */
 "SETTINGS_GROUPS_PAGE_title" = "群組";
 /* Alternate titles for the groups settings page name. This is mainly used as synonyms for searching. */
-"SETTINGS_GROUPS_PAGE_title_alternate" = "部署、主歌、副歌、橋段、鍵位對應、名稱、顏色";
+"SETTINGS_GROUPS_PAGE_title_alternate" = "改編、主歌、副歌、橋段、鍵位對應、名稱、顏色";
 /* A title for the column header for the group name */
 "SETTINGS_GROUPS_NAME_COLUMN_HEADER_title" = "群組名稱";
 /* A title for the column header for the group color */
@@ -12378,7 +12378,7 @@
 /* A title for the column header for the slide label color */
 "SETTINGS_LABELS_COLOR_COLUMN_HEADER_title" = "標籤顏色";
 /* Menu item title to select a custom color for the given group or label */
-"SETTINGS_LABELS_COLOR_MENU_CUSTOM_title" = "自定義";
+"SETTINGS_LABELS_COLOR_MENU_CUSTOM_title" = "自訂";
 /* A title for the button to add new group if there are no group */
 "SETTINGS_LABELS_ADD_LABEL_title" = "新增標籤";
 /* The undo/redo title for adding a label */
@@ -12419,7 +12419,7 @@
 /* A title for the sync options section */
 "SETTINGS_SYNC_INCLUDE_OPTIONS_SECTION_title" = "包含在同步服務中";
 /* A title for the option to include syncing libraries */
-"SETTINGS_SYNC_INCLUDE_LIBRARIES_title" = "庫";
+"SETTINGS_SYNC_INCLUDE_LIBRARIES_title" = "資源庫";
 /* A title for the option to include syncing media */
 "SETTINGS_SYNC_INCLUDE_MEDIA_title" = "媒體";
 /* A title for the option to include syncing playlists */
@@ -12442,7 +12442,7 @@
 /* Alert shown when the sync process will delete or overwrite a file from the local files used by ProPresenter. Shown in order to verify the change by the user. */
 "SETTINGS_SYNC_ALERT_REPLACE_SYNC_DOWN_message" = "此操作可能會導致ProPresenter工作區中的檔案被刪除或覆蓋。";
 /* Alert shown when the selected repository folder has non-ProPresenter files */
-"SETTINGS_SYNC_ALERT_REPOSITORY_INCOMPATIBLE_message" = "此功能會把ProPresenter檔案同步到一個可以由多臺電腦訪問的公用資源庫。 \n\n在選中的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。";
+"SETTINGS_SYNC_ALERT_REPOSITORY_INCOMPATIBLE_message" = "此功能會把ProPresenter檔案同步到一個可以由多臺電腦訪問的公用資源庫。 \n\n在選取的伺服器位置中有未知的檔案或目錄。您必須選擇一個空的資料夾或已存在的ProPresenter遠端資源庫。";
 /* Alert info shown to indicate that the user will not be able to undo the deletion of the file. */
 "SETTINGS_SYNC_ALERT_DELETE_info" = "此操作不可撤消。";
 /* A title when read to sync files down from respository */
@@ -12572,9 +12572,9 @@
 /* Title for the menu item which represents the auto-clear duration, where %@ is a number of seconds. This menu item is used multiple times with varying values in %@. */
 "PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_SECONDS_title" = "%@秒後";
 /* Title for the menu item which allows the user to enter their own custom duration for the auto-clear feature */
-"PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_CUSTOM_title" = "自定義…";
+"PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_CUSTOM_title" = "自訂…";
 /* Title for the menu item which allows the user to enter their own custom duration for the auto-clear feature. %@ represents the currently selected custom duration… see PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_SECONDS_title */
-"PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_CUSTOM_WITH_DURATION_title" = "自定義（%@）";
+"PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_CUSTOM_WITH_DURATION_title" = "自訂（%@）";
 /* Title for the menu item which allows the user to specify the default Prop slide duration. %@ represents a duration… see PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_SECONDS_title and PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_NEVER_title */
 "PROP_CONTROL_DECK_CONTEXTUAL_MENU_AUTO_CLEAR_DEFAULT_title" = "預設（%@ 秒）";
 /* Title for the menu item which allows the user to specify the default Prop slide duration. 'Never' represents a duration… */
@@ -12618,7 +12618,7 @@
 "TOOLBAR_EDITOR_INSERT_SHAPE_OBJECT_tooltip" = "插入形狀物件";
 
 /* The tooltip used for the editor toolbar for inserting a custom shape object */
-"TOOLBAR_EDITOR_INSERT_CUSTOM_SHAPE_OBJECT_tooltip" = "插入自定義形狀物件";
+"TOOLBAR_EDITOR_INSERT_CUSTOM_SHAPE_OBJECT_tooltip" = "插入自訂形狀物件";
 
 /* The tooltip used for the editor toolbar for inserting a media object */
 "TOOLBAR_EDITOR_INSERT_MEDIA_OBJECT_tooltip" = "插入媒體物件";
@@ -12654,7 +12654,7 @@
 "TOOLBAR_EDITOR_SHAPE_label" = "形狀";
 
 /* The label shown beneath the pen button for the editor toolbar for inserting a custom shape object */
-"TOOLBAR_EDITOR_PEN_label" = "自定義形狀";
+"TOOLBAR_EDITOR_PEN_label" = "自訂形狀";
 
 /* The label shown beneath the media button for the editor toolbar for inserting a media object */
 "TOOLBAR_EDITOR_MEDIA_label" = "媒體";
@@ -12807,7 +12807,7 @@
 "IN_APP_NOTIFICATIONS_NO_NOTIFICATIONS_label" = "收到更多通知後，它們將顯示在此處。";
 
 /* The label for the account center button to open account settings */
-"IN_APP_NOTIFICATIONS_NO_NOTIFICATIONS_ACCOUNT_SETTINGS_label" = "賬號設定";
+"IN_APP_NOTIFICATIONS_NO_NOTIFICATIONS_ACCOUNT_SETTINGS_label" = "帳戶設定";
 
 /* Alert title text notifying the user that caches will be removed on the next launch of ProPresenter */
 "CLEAR_CACHES_ALERT_message" = "快取將在下一次啟動ProPresenter時清空。";
@@ -12834,7 +12834,7 @@
 "APP_BOOTSTRAP_ALERT_message" = "ProPresenter服務在啟動過程中出現錯誤。應用程式將立即關閉。 \n若問題持續存在，請聯絡Renewed Vision技術支援。";
 
 /* Alert title text notifying the user that they have disabled helpers for ProPresenter */
-"LAUNCH_AGENTS_DISABLED_ALERT_message" = "後臺程序已禁用";
+"LAUNCH_AGENTS_DISABLED_ALERT_message" = "後臺程序已停用";
 
 /* Alert informative text notifying the user that they have disabled helpers for ProPresenter, which must be enabled from System Settings > General > Login Items to function properly */
 "LAUNCH_AGENTS_DISABLED_ALERT_info" = "ProPresenter需要後臺程序才能正常執行。在系統設定 > 通用 > 登入項中，請確保ProPresenter旁的開關已開啟。啟用後，請點選“重試”按鈕。";
@@ -12843,7 +12843,7 @@
 "LAUNCH_AGENTS_DISABLED_OPEN_SYSTEM_SETTINGS_button" = "開啟系統設定";
 
 /* Title of the Account Settings button in account info popup in main toolbar */
-"ACCOUNT_INFO_POPUP_ACCOUNT_SETTINGS_BUTTON_title" = "賬號設定...";
+"ACCOUNT_INFO_POPUP_ACCOUNT_SETTINGS_BUTTON_title" = "帳戶設定...";
 
 /* Title of the Sign In button in account info popup in main toolbar */
 "ACCOUNT_INFO_POPUP_SIGN_IN_BUTTON_title" = "登入";
@@ -12854,7 +12854,7 @@
 /* The title for the Workspaces heading */
 "LOCALWORKSPACE_WORKSPACE_HEADER_title" = "工作區";
 /* The title for the active workspace */
-"LOCALWORKSPACE_ACTIVE_WORKSPACE_title" = "活躍工作區";
+"LOCALWORKSPACE_ACTIVE_WORKSPACE_title" = "啟用中的工作區";
 /* Label for the description of the workspace selection feature */
 "LOCALWORKSPACE_WORKSPACE_DESCRIPTION_title" = "更改在此ProPresenter例項中引用的工作區或支援檔案。";
 /* The title for the add workspace menu item */
