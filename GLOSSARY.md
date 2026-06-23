@@ -102,14 +102,13 @@
 | Inspector         | 檢查器       |
 | Intensity         | 強度         |
 | Item              | 項目         |
-| Layout            | 版面配置     |
+| Layout            | 佈局         |
 | Level             | 等級         |
 | Library           | 資源庫       |
 | License           | 授權         |
 | Line              | 線條         |
 | Link              | 關聯         |
 | Live              | 直播         |
-| Lobby             | 大廳         |
 | Log out           | 登出         |
 | Look              | 視圖         |
 | Looping Video     | 循環影片     |
@@ -125,8 +124,7 @@
 | Note              | 註記         |
 | Object            | 物件         |
 | Offset            | 偏移         |
-| Outline View      | 大綱檢視     |
-| Overrun           | 超時         |
+| Overrun           | 逾時         |
 | Palette           | 調整器       |
 | Pattern           | 圖案         |
 | Placeholder       | 佔位符       |

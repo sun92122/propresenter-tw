@@ -377,7 +377,7 @@ MEDIA_TRIGGER_LAYER_FILL_title	填充
 		
 MEDIA_HARDWARE_DECODING_AUTOMATIC_title	自動	Title for enabling automatic hardware/software decoding selection for videos
 		
-MEDIA_HARDWARE_DECODING_DISABLED_title	殘障人士	Title for disabling hardware decoding for videos
+MEDIA_HARDWARE_DECODING_DISABLED_title	禁用	Title for disabling hardware decoding for videos
 		
 GLOBAL_SHAPE_RECTANGLE	矩形	Shape name for a rectangle
 GLOBAL_SHAPE_ROUNDED_RECTANGLE	圓角矩形	Shape name for a rectangle with rounded corners
@@ -594,9 +594,9 @@ MAIN_MENU_VIEW_REFLOW_EDITOR_title	重排編輯器	Title for menu item that show
 MAIN_MENU_VIEW_BIBLES_title	聖經	Title for menu item that shows the Bibles interface in the main window
 MAIN_MENU_VIEW_CONTINUOUS_PLAYLIST	連續播放清單	Title for menu item that toggles the Continuous Playlist feature, which shows the entire contents of the selected playlist in one, scrollable view
 MAIN_MENU_VIEW_SLIDE_VIEW_title	投影片檢視	Title for the menu item that shows the Slide View choices
-MAIN_MENU_VIEW_SLIDE_VIEW_GRID_VIEW_title	網格檢視	Title for the menu item that has the Slide View show slides in Grid mode
-MAIN_MENU_VIEW_SLIDE_VIEW_EASY_VIEW_title	輕鬆瀏覽	Title for the menu item that has the Slide View show slides in Easy mode
-MAIN_MENU_VIEW_SLIDE_VIEW_TABLE_VIEW_title	表格檢視	Title for the menu item that has the Slide View show slides in Table mode
+MAIN_MENU_VIEW_SLIDE_VIEW_GRID_VIEW_title	網格模式	Title for the menu item that has the Slide View show slides in Grid mode
+MAIN_MENU_VIEW_SLIDE_VIEW_EASY_VIEW_title	簡單模式	Title for the menu item that has the Slide View show slides in Easy mode
+MAIN_MENU_VIEW_SLIDE_VIEW_TABLE_VIEW_title	表格模式	Title for the menu item that has the Slide View show slides in Table mode
 MAIN_MENU_VIEW_TIMERS_title	計時器	Title for menu item that opens the Timers window
 MAIN_MENU_VIEW_MESSAGES_title	訊息	Title for menu item that opens the Messages window
 MAIN_MENU_VIEW_PROPS_title	道具	Title for menu item that opens the Props window
@@ -619,10 +619,10 @@ MAIN_MENU_SCREEN_ENABLE_AUDIENCE_title	啟用觀眾	Title for menu item that ena
 MAIN_MENU_SCREEN_ENABLE_STAGE_title	啟用舞臺	Title for menu item that enables stage screens (key is used for key mapping only)
 MAIN_MENU_SCREEN_DISABLE_title	停用	Title for menu item that disables audience/stage screens (key is used twice for both types of screen)
 MAIN_MENU_SCREEN_CURRENT_AUDIENCE_LOOK_title	直播：	Title for menu item showing the current audience look, which is appended programmatically so the end result will be "Live: {Audience Look Name}"
-MAIN_MENU_SCREEN_EDIT_AUDIENCE_LOOKS_title	編輯檢視…	Title for menu item that opens the Audience Looks window
-MAIN_MENU_SCREEN_LOOKS_title	檢視	Title for looks menu item
-MAIN_MENU_SCREEN_EDIT_STAGE_LAYOUTS_title	編輯佈局…	Title for menu item that opens the Stage Layout editor
-MAIN_MENU_SCREEN_EDIT_STAGE_SELECTED_LAYOUT_title	編輯選定的佈局…	Title for menu item that opens the Stage Layout editor for the selected layout
+MAIN_MENU_SCREEN_EDIT_AUDIENCE_LOOKS_title	編輯視圖…	Title for menu item that opens the Audience Looks window
+MAIN_MENU_SCREEN_LOOKS_title	視圖	Title for looks menu item
+MAIN_MENU_SCREEN_EDIT_STAGE_LAYOUTS_title	編輯舞台佈局…	Title for menu item that opens the Stage Layout editor
+MAIN_MENU_SCREEN_EDIT_STAGE_SELECTED_LAYOUT_title	編輯選定的舞台佈局…	Title for menu item that opens the Stage Layout editor for the selected layout
 MAIN_MENU_SCREEN_CONFIGURE_SCREENS_title	配置螢幕…	Title for menu item that opens the Screen Configuration window
 		
 MAIN_MENU_WINDOW_MENU_title	視窗	Title for the top level menu that contains items related to ProPresenter's open windows
@@ -651,8 +651,8 @@ MAIN_MENU_HELP_EMPTY_CACHE_title	清空快取	Title for menu item that empties t
 MAIN_MENU_HELP_RESET_ALL_PREFERENCES_title	重置全部偏好設定	Title for menu item that resets all user preferences. Hidden until the user holds down the Option (ALT) key and used primarily for support troubleshooting.
 MAIN_MENU_HELP_REVERT_ALL_PREFERENCES_title	從備份中恢復	Title for menu item that restores user preferences from a backup. Hidden until the user holds down the Option (ALT) key and used primarily for support troubleshooting.
 MAIN_MENU_HELP_REVERT_ALL_PREFERENCES_FROM_DATE_title	從%@的備份中恢復偏好設定	Title for menu item that restores user preferences from a specific backup. %@ is a string containing the date the backup was created.
-MAIN_MENU_HELP_ADVANCED_ON_SCREEN_STATS_title	螢幕資料高階選項	Title for menu item to show options for screen stats
-MAIN_MENU_HELP_LOG_CLOUD_STATE_title	日誌雲狀態	Title for menu item to log cloud state to console
+MAIN_MENU_HELP_ADVANCED_ON_SCREEN_STATS_title	螢幕統計資料	Title for menu item to show options for screen stats
+MAIN_MENU_HELP_LOG_CLOUD_STATE_title	雲端狀態	Title for menu item to log cloud state to console
 		
 		
 UNDO_title	撤銷%@	Windows title for Undo events. This is the prefix for any of the following `UNDO_` keys.
@@ -763,8 +763,8 @@ UNDO_DATA_LINK_TEXT_TICKER_RSS_SET_URL	設定文字播報RSS URL	Undo title for 
 UNDO_DATA_LINK_TEXT_TICKER_RSS_SET_CONTENT_TYPE	設定文字播報RSS內容類型	Undo title for when the user changes the way we format data from an RSS feed
 UNDO_DATA_LINK_TEXT_TICKER_FILE_SET_URL	設定文字播報檔案	Undo title for when the user changes the local file they selected to get text ticker data from
 		
-UNDO_DATA_LINK_TEXT_STAGE_MESSAGE_SHOULD_FLASH	設定舞臺訊息是否閃光	Undo title for when the user enables or disables the stage message flashing on the stage display
-UNDO_DATA_LINK_TEXT_STAGE_MESSAGE_FLASH_COLOR	設定舞臺訊息閃光顏色	Undo title for when the user changes the color for the stage message flash on the stage display. Only applicable if stage message flashing is enabled.
+UNDO_DATA_LINK_TEXT_STAGE_MESSAGE_SHOULD_FLASH	設定舞臺訊息是否閃爍	Undo title for when the user enables or disables the stage message flashing on the stage display
+UNDO_DATA_LINK_TEXT_STAGE_MESSAGE_FLASH_COLOR	設定舞臺訊息閃爍顏色	Undo title for when the user changes the color for the stage message flash on the stage display. Only applicable if stage message flashing is enabled.
 		
 UNDO_DATA_LINK_TEXT_SLIDE_OBJECT_TRANSFORM_OPTIONS	設定關聯文字選項	Undo title for when the user changes options for linked text
 		
@@ -1996,8 +1996,8 @@ TEXT_LINK_SLIDE_COUNT_REMAINING_title	剩餘	Title for the option to display the
 TEXT_LINK_SLIDE_COUNT_TOTAL_title	總計	Title for the option to display the total number of slides
 		
 TEXT_LINK_STAGE_MESSAGE_title	舞臺訊息	Title for a text link to the stage message. Shown for stage layouts.
-TEXT_LINK_STAGE_MESSAGE_FLASH_CONDITION_title	訊息顯示時閃光	Title for the option to flash the stage message on the output when shown. Shown for stage layouts.
-TEXT_LINK_STAGE_MESSAGE_FLASH_COLOR_title	閃光顏色	Title for the flash color option
+TEXT_LINK_STAGE_MESSAGE_FLASH_CONDITION_title	訊息顯示時閃爍	Title for the option to flash the stage message on the output when shown. Shown for stage layouts.
+TEXT_LINK_STAGE_MESSAGE_FLASH_COLOR_title	閃爍顏色	Title for the flash color option
 		
 TEXT_LINK_VIDEO_COUNTDOWN_title	影片倒計時	Name for a text link to the remaining time on the currently playing video. Shown for stage layouts.
 TEXT_LINK_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEO_OPTION_title	忽略循環影片	Option for the video countdown text link that doesn't show the current time remaining when the video is set to loop
@@ -5569,7 +5569,7 @@ ONBOARDING_DOWNLOAD_CONTENT_LEARN_MORE_title	瞭解更多關於ProContent的資�
 		
 ONBOARDING_DOWNLOAD_CONTENT_DOWNLOAD_title	下載示例內容	Title for the download button on the download content screen
 		
-ONBOARDING_ADDITIONAL_RESOURCES_title	成為幕後專業人士	Title for the additional resources screen during onboarding
+ONBOARDING_ADDITIONAL_RESOURCES_title	成為 Pro	Title for the additional resources screen during onboarding
 		
 ONBOARDING_ADDITIONAL_RESOURCES_subtitle	探索這些額外資源，充分利用ProPresenter提供的所有功能。	Subtitle for the additional resources screen during onboarding
 		
@@ -5581,9 +5581,9 @@ ONBOARDING_ADDITIONAL_RESOURCES_TUTORIALS_title	教程	Title for the additional 
 		
 ONBOARDING_ADDITIONAL_RESOURCES_TUTORIALS_subtitle	分步指南助您掌握各項功能與工作流程。	Subtitle for the additional resources screen tutorials card
 		
-ONBOARDING_ADDITIONAL_RESOURCES_USER_GROUP_title	使用者組	Title for the additional resources screen user group card
+ONBOARDING_ADDITIONAL_RESOURCES_USER_GROUP_title	社團	Title for the additional resources screen user group card
 		
-ONBOARDING_ADDITIONAL_RESOURCES_USER_GROUP_subtitle	在我們的Facebook使用者群組中，與他人建立聯絡、分享經驗並共同學習。	Subtitle for the additional resources screen user group card
+ONBOARDING_ADDITIONAL_RESOURCES_USER_GROUP_subtitle	在我們的Facebook社團中，與他人建立聯絡、分享經驗並共同學習。	Subtitle for the additional resources screen user group card
 		
 ONBOARDING_ADDITIONAL_RESOURCES_BLOG_title	部落格	Title for the additional resources screen blog card
 		
