@@ -516,10 +516,10 @@
 "MEDIA_SCALE_BEHAVIOR_SCALE_TO_FIT_title" = "縮放至適應";
 
 /* Title for the scale to fill behavior */
-"MEDIA_SCALE_BEHAVIOR_SCALE_TO_FILL_title" = "縮放填充";
+"MEDIA_SCALE_BEHAVIOR_SCALE_TO_FILL_title" = "縮放填滿";
 
 /* Title for the stretch to fill behavior */
-"MEDIA_SCALE_BEHAVIOR_STRETCH_TO_FILL_title" = "拉伸填充";
+"MEDIA_SCALE_BEHAVIOR_STRETCH_TO_FILL_title" = "拉伸填滿";
 
 /* Title for the custom fit behavior */
 "MEDIA_SCALE_BEHAVIOR_CUSTOM_FIT_title" = "自訂適配";
@@ -566,13 +566,13 @@
 /* Title for the video input trigger layer */
 "MEDIA_TRIGGER_LAYER_VIDEO_INPUT_title" = "視訊輸入";
 
-"MEDIA_TRIGGER_LAYER_FILL_title" = "填充";
+"MEDIA_TRIGGER_LAYER_FILL_title" = "填滿";
 
 /* Title for enabling automatic hardware/software decoding selection for videos */
 "MEDIA_HARDWARE_DECODING_AUTOMATIC_title" = "自動";
 
 /* Title for disabling hardware decoding for videos */
-"MEDIA_HARDWARE_DECODING_DISABLED_title" = "禁用";
+"MEDIA_HARDWARE_DECODING_DISABLED_title" = "殘障人士";
 
 /* Shape name for a rectangle */
 "GLOBAL_SHAPE_RECTANGLE" = "矩形";
@@ -621,9 +621,9 @@
 /* Title for menu item which opens the video input preferences tab */
 "GLOBAL_VIDEO_INPUT_SETUP_BUTTON_title" = "視訊輸入設定…";
 /* Placeholder menu item title for when the user has not selected a audio input device */
-"GLOBAL_VIDEO_INPUT_NO_AUDIO_SOURCE_title" = "- 無音訊源 -";
+"GLOBAL_VIDEO_INPUT_NO_AUDIO_SOURCE_title" = "- 無音訊來源 -";
 /* Placeholder menu item title for when the user has not selected a video input device */
-"GLOBAL_VIDEO_INPUT_NO_VIDEO_SOURCE_title" = "- 無影片源 -";
+"GLOBAL_VIDEO_INPUT_NO_VIDEO_SOURCE_title" = "- 無視訊來源 -";
 
 
 /* Alert that the user tried to enter an invalid slide size */
@@ -720,17 +720,17 @@
 /* Title for menu item that imports a ProPresenter document from disk */
 "MAIN_MENU_FILE_IMPORT_FILE_title" = "檔案…";
 /* Title for menu item that imports text from the clipboard and converts it into a new presentation */
-"MAIN_MENU_FILE_IMPORT_TEXT_FROM_CLIPBOARD_title" = "剪下板上的文字…";
+"MAIN_MENU_FILE_IMPORT_TEXT_FROM_CLIPBOARD_title" = "來自剪貼簿的文字…";
 /* Title for menu item that imports slides from a PowerPoint document and converts them into a new presentation */
 "MAIN_MENU_FILE_IMPORT_POWERPOINT_title" = "PowerPoint…";
 /* Title for menu item for importing PowerPoint as images */
 "MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_IMAGES_title" = "PowerPoint 轉換為圖片…";
 /* Title for menu item for importing PowerPoint as objects and Text */
-"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_OBJECTS_AND_TEXT_title" = "作為物件的電源點和文字…";
+"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_OBJECTS_AND_TEXT_title" = "PowerPoint 作為物件與文字…";
 /* Title for menu item for the new native PowerPoint importer */
-"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_PRESENTATION_title" = "PowerPoint作為簡報…";
+"MAIN_MENU_FILE_IMPORT_POWERPOINT_AS_PRESENTATION_title" = "PowerPoint 作為簡報…";
 /* Title for menu item that imports a song from SongSelect's API and converts the lyrics into a new presentation */
-"MAIN_MENU_FILE_IMPORT_SONGSELECT_title" = "CCLI的SongSelect…";
+"MAIN_MENU_FILE_IMPORT_SONGSELECT_title" = "CCLI 的 SongSelect…";
 /* Title for menu item that imports a song from MultiTracks's API and converts the lyrics into a new presentation */
 "MAIN_MENU_FILE_IMPORT_MULTITRACKS_title" = "MultiTracks…";
 /* Title for menu item that imports a media file into the media bin */
@@ -1118,7 +1118,7 @@
 /* Undo title for when a user enters text */
 "UNDO_GLOBAL_TEXT" = "文字";
 /* Undo title for when the user changes what file a media fill points to */
-"UNDO_GLOBAL_CHANGE_MEDIA_SOURCE" = "更改媒體源";
+"UNDO_GLOBAL_CHANGE_MEDIA_SOURCE" = "更改媒體來源";
 
 /* Undo title for when the user resizes a slide */
 "UNDO_SLIDE_SIZE" = "設定投影片尺寸";
@@ -1226,7 +1226,7 @@
 /* Undo title for when the user enables or disables the text link */
 "UNDO_DATA_LINK_TEXT_ENABLE" = "啟用文字連結";
 /* Undo title for when the user changes which slide (current/next) the linked text should be from */
-"UNDO_DATA_LINK_TEXT_SOURCE" = "設定文字連結源";
+"UNDO_DATA_LINK_TEXT_SOURCE" = "設定文字連結來源";
 /* Undo title for when the user changes options about where the linked text is coming from - from the current/next slide or the slide notes. */
 "UNDO_DATA_LINK_TEXT_OPTIONS" = "設定文字連結選項";
 /* Undo title for when the user changes the option to preserve notes formatting */
@@ -1243,29 +1243,29 @@
 /* Undo title for when the user changes the color for a color trigger - a color trigger changes the text color when a timer reaches a certain value */
 "UNDO_DATA_LINK_TEXT_COLOR_TRIGGER_SET_COLOR" = "設定顏色觸發器顏色";
 /* Undo title for when the user customizes the display format for a countdown timer */
-"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_FORMAT" = "設定倒計時器格式";
+"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_FORMAT" = "設定倒數計時器格式";
 /* Undo title for when the user customizes text around a countdown timer's value */
-"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_TEXT" = "設定倒計時器文字";
+"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_TEXT" = "設定倒數計時器文字";
 /* Undo title for when the user sets the color triggers on their linked text */
-"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_COLOR_TRIGGERS" = "設定倒計時器顏色觸發器";
+"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_COLOR_TRIGGERS" = "設定倒數計時器顏色觸發器";
 /* Undo title for when the user changes the timer the text link is getting its value from */
-"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_TIMER" = "設定倒計時器";
+"UNDO_DATA_LINK_TEXT_COUNTDOWN_TIMER_SET_TIMER" = "設定倒數計時器";
 /* Undo title for when the user changes group source type */
-"UNDO_DATA_LINK_TEXT_GROUP_SOURCE" = "設定群組源";
+"UNDO_DATA_LINK_TEXT_GROUP_SOURCE" = "設定群組來源";
 /* Undo title for when the user changes the presentation source */
-"UNDO_DATA_LINK_TEXT_PRESENTATION" = "設定簡報源";
+"UNDO_DATA_LINK_TEXT_PRESENTATION" = "設定簡報來源";
 /* Undo title for when the user changes the slide label source */
-"UNDO_DATA_LINK_TEXT_SLIDE_LABEL_SOURCE" = "設定投影片標籤源";
+"UNDO_DATA_LINK_TEXT_SLIDE_LABEL_SOURCE" = "設定投影片標籤來源";
 /* Undo title for when the user changes the playlist item source */
-"UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM" = "設定播放清單項目源";
+"UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM" = "設定播放清單項目來源";
 /* Undo title for when the user changes the show arrangement option */
 "UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM_SHOW_ARRANGEMENT" = "設定顯示改編";
 /* Undo title for when the user changes auto advance source type */
-"UNDO_DATA_LINK_TEXT_AUTO_ADVANCE_SOURCE" = "設定自動換片源";
+"UNDO_DATA_LINK_TEXT_AUTO_ADVANCE_SOURCE" = "設定自動換片來源";
 /* Undo title for when the user customizes the display format of the auto advance time remaining */
 "UNDO_DATA_LINK_TEXT_AUTO_ADVANCE_TIMER_FORMAT" = "設定自動換片時間格式";
 /* Undo title for when the user changes the slide count source */
-"UNDO_DATA_LINK_TEXT_SLIDE_COUNT" = "設定投影片計數源";
+"UNDO_DATA_LINK_TEXT_SLIDE_COUNT" = "設定投影片計數來源";
 /* Undo title for when the user changes Ignore Looping Videos */
 "UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEOS" = "設定忽略循環影片";
 /* Undo title for when the user changes the capture text type */
@@ -1273,17 +1273,17 @@
 /* Undo title for when the user customizes the display format of the capture elapsed time */
 "UNDO_DATA_LINK_TEXT_CAPTURE_TIMER_FORMAT" = "設定擷取時間格式";
 /* Undo title for when the user changes the display format for the time remaining on the currently playing video */
-"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_FORMAT" = "設定影片倒計時格式";
+"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_FORMAT" = "設定影片倒數計時格式";
 /* Undo title for when the user changes the color triggers for the time value on the video countdown timer */
-"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_COLOR_TRIGGERS" = "設定影片倒計時顏色觸發器";
+"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_COLOR_TRIGGERS" = "設定影片倒數計時顏色觸發器";
 /* Undo title for when the user changes the Video Countdown Source */
-"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_SOURCE" = "設定影片倒計時源";
+"UNDO_DATA_LINK_TEXT_VIDEO_COUNTDOWN_SET_SOURCE" = "設定影片倒數計時源";
 /* Undo title for when the user changes Ignore Looping Audio */
 "UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_IGNORE_LOOPING_AUDIO" = "設定忽略循環音訊";
 /* Undo title for when the user changes the display format for the time remaining on the currently playing audio */
-"UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_SET_FORMAT" = "設定音訊倒計時格式";
+"UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_SET_FORMAT" = "設定音訊倒數計時格式";
 /* Undo title for when the user changes the color triggers for the time value on the audio countdown timer */
-"UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_SET_COLOR_TRIGGERS" = "設定音訊倒計時顏色觸發器";
+"UNDO_DATA_LINK_TEXT_AUDIO_COUNTDOWN_SET_COLOR_TRIGGERS" = "設定音訊倒數計時顏色觸發器";
 /* Undo title for when the user customizes text around the system clock's value */
 "UNDO_DATA_LINK_TEXT_SYSTEM_CLOCK_SET_TEXT" = "設定系統時鐘文字";
 /* Undo title for when the user customizes the date format for the system clock */
@@ -1294,7 +1294,7 @@
 "UNDO_DATA_LINK_TEXT_SYSTEM_CLOCK_SET_24_HOUR_FORMAT" = "設定24小時制";
 
 /* Undo title for when the user changes the text source for a text ticker (file, manually input text, or an RSS feed) */
-"UNDO_DATA_LINK_TEXT_TICKER_SET_SOURCE" = "設定文字播報源";
+"UNDO_DATA_LINK_TEXT_TICKER_SET_SOURCE" = "設定文字播報來源";
 /* Undo title for when the user changes how fast the text ticker scrolls across the output */
 "UNDO_DATA_LINK_TEXT_TICKER_SET_PLAYRATE" = "設定文字播報的播放速度";
 /* Undo title for when the user enables or disables text looping on the output */
@@ -1343,29 +1343,29 @@
 "UNDO_DATA_LINK_TEXT_PLAYBACK_MARKER_TIME_FORMAT" = "設定播放標記時間格式";
 
 /* Undo title for when the user changes what type of element fill will be used */
-"UNDO_DATA_LINK_FILL_TYPE" = "設定填充連結類型";
+"UNDO_DATA_LINK_FILL_TYPE" = "設定填滿連結類型";
 /* Undo title for when the user enables or disables a fill link */
-"UNDO_DATA_LINK_FILL_ENABLE" = "啟用填充連結";
+"UNDO_DATA_LINK_FILL_ENABLE" = "啟用填滿連結";
 
 /* Undo title for when the user changes between light/dark themes for a PCO linked fill */
-"UNDO_DATA_LINK_FILL_PCO_SET_THEME" = "設定Planning Center直播填充主題";
+"UNDO_DATA_LINK_FILL_PCO_SET_THEME" = "設定Planning Center直播填滿主題";
 /* Undo title for when the user changes the countdown timer type in a PCO linked fill */
-"UNDO_DATA_LINK_FILL_PCO_SET_COUNTDOWN_TYPE" = "設定Planning Center直播填充倒計時類型";
+"UNDO_DATA_LINK_FILL_PCO_SET_COUNTDOWN_TYPE" = "設定Planning Center直播填滿倒數計時類型";
 
 /* Undo title for when the user changes which slide image to show in this linked fill (current or next) */
-"UNDO_DATA_LINK_FILL_SLIDE_IMAGE_SET_SOURCE" = "設定關聯的投影片圖片源";
+"UNDO_DATA_LINK_FILL_SLIDE_IMAGE_SET_SOURCE" = "設定關聯的投影片圖片來源";
 
 /* Undo title for when the user selects a new screen to show in the element */
 "UNDO_DATA_LINK_FILL_SCREEN_PREVIEW_SET_SCREEN" = "設定預覽螢幕";
 
 /* Undo title for when the user changes options for a linked fill */
-"UNDO_DATA_LINK_FILL_SLIDE_OBJECT_SET_SOURCE" = "設定關聯填充選項";
+"UNDO_DATA_LINK_FILL_SLIDE_OBJECT_SET_SOURCE" = "設定關聯填滿選項";
 
 /* Undo title for when the user changes which group's color to link */
-"UNDO_DATA_LINK_FILL_GROUP_COLOR_SET_SOURCE" = "設定關聯群組顏色填充源";
+"UNDO_DATA_LINK_FILL_GROUP_COLOR_SET_SOURCE" = "設定關聯群組顏色填滿來源";
 
 /* Undo title for when the user changes source of label color data link */
-"UNDO_DATA_LINK_FILL_LABEL_COLOR_SET_SOURCE" = "設定關聯標籤顏色填充源";
+"UNDO_DATA_LINK_FILL_LABEL_COLOR_SET_SOURCE" = "設定關聯標籤顏色填滿來源";
 
 /* Undo title for when the user adds a cue to a document */
 "UNDO_DOCUMENT_CUE_ADD" = "新增提示";
@@ -1988,7 +1988,7 @@
 /* Undo title for when the user changes the number of sides an object has */
 "UNDO_CANVAS_ELEMENT_SET_NUMBER_OF_SIDES" = "設定投影片編號";
 /* Undo title for when the user resizes the source for a media fill - i.e. the area of an image/video we're taking content from to be displayed in the canvas element (shape) */
-"UNDO_CANVAS_ELEMENT_SET_SOURCE_BOUNDS" = "調整源邊界尺寸";
+"UNDO_CANVAS_ELEMENT_SET_SOURCE_BOUNDS" = "調整來源邊界尺寸";
 /* Undo title for when the user moves a point of an editable shape */
 "UNDO_CANVAS_ELEMENT_CHANGE_SHAPE" = "更改形狀";
 /* Undo title for when the user moves a point of a custom shape */
@@ -2002,11 +2002,11 @@
 /* Undo title for when the user changes one of the colors in a color gradient */
 "UNDO_CANVAS_ELEMENT_GRADIENT_SET_COLOR" = "設定漸變色";
 /* Undo title for when the user changes the type of fill of a canvas element. This can be a color fill, a gradient fill, a media fill, etc... */
-"UNDO_CANVAS_ELEMENT_CHANGE_FILL_TYPE" = "更改填充";
+"UNDO_CANVAS_ELEMENT_CHANGE_FILL_TYPE" = "更改填滿";
 /* Undo title for when the user changes a media fill - this would be done by selecting a media file */
-"UNDO_CANVAS_ELEMENT_SET_MEDIA_FILL" = "設定媒體填充";
+"UNDO_CANVAS_ELEMENT_SET_MEDIA_FILL" = "設定媒體填滿";
 /* Undo title for when the user changes the color of a color fill */
-"UNDO_CANVAS_ELEMENT_SET_FILL_COLOR" = "設定填充色";
+"UNDO_CANVAS_ELEMENT_SET_FILL_COLOR" = "設定填滿色";
 /* Undo title for when the user changes the background effect */
 "UNDO_CANVAS_ELEMENT_SET_BACKGROUND_EFFECT" = "背景效果";
 /* Undo title for when the user changes the layer of the background effect */
@@ -2025,9 +2025,9 @@
 "UNDO_CANVAS_ELEMENT_CROP_INSET_SET_BOTTOM" = "設定底部裁剪嵌入";
 
 /* Undo title for when the user enables fill on an element */
-"UNDO_CANVAS_ELEMENT_FILL_ENABLED" = "啟用填充";
+"UNDO_CANVAS_ELEMENT_FILL_ENABLED" = "啟用填滿";
 /* Undo title for when the user disables fill on an element */
-"UNDO_CANVAS_ELEMENT_FILL_DISABLED" = "停用填充";
+"UNDO_CANVAS_ELEMENT_FILL_DISABLED" = "停用填滿";
 
 /* Undo title for when the user enables a stroke around a shape */
 "UNDO_CANVAS_ELEMENT_STROKE_ENABLED" = "啟用描邊";
@@ -2059,17 +2059,17 @@
 "UNDO_CANVAS_ELEMENT_FEATHER_RADIUS" = "羽化半徑";
 
 /* Undo title for when the user enables a line fill mask, which means the fill will only show up behind lines of text */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_ENABLED" = "啟用線條填充蒙版";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_ENABLED" = "啟用線條填滿蒙版";
 /* Undo title for when the user changes the style for the line fill mask, adjusting how it's drawn on the output */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_STYLE" = "設定線條填充蒙版樣式";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_STYLE" = "設定線條填滿蒙版樣式";
 /* Undo title for when the user adjusts the height of the line fills relative to the height of the lines of text */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_VERTICAL_PADDING" = "設定線條填充蒙版垂直內邊距";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_VERTICAL_PADDING" = "設定線條填滿蒙版垂直內邊距";
 /* Undo title for when the user adjusts the vertical position of the line fills relative to the vertical position of the lines of text */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_VERTICAL_ADJUSTMENT" = "設定線條填充蒙版垂直調節";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_VERTICAL_ADJUSTMENT" = "設定線條填滿蒙版垂直調節";
 /* Undo title for when the user adjusts the width of the line fills, increasing or decreasing the automatically calculated width */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_HORIZONTAL_PADDING" = "設定線條填充蒙版水平內邊距";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_HORIZONTAL_PADDING" = "設定線條填滿蒙版水平內邊距";
 /* Undo title for when the user adjusts the horizontal position of the line fills relative to the center of the text */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_HORIZONTAL_ADJUSTMENT" = "設定線條填充蒙版水平調節";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_HORIZONTAL_ADJUSTMENT" = "設定線條填滿蒙版水平調節";
 
 /* Undo title for when the user enables a chord notation */
 "UNDO_CANVAS_ELEMENT_CHORD_PRO_ENABLED" = "啟用和絃";
@@ -2095,10 +2095,10 @@
 
 
 /* Undo title for when the user adjusts the height of the line fills relative to the height of the lines of text */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_HEIGHT_OFFSET" = "設定線條填充蒙版高度";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_HEIGHT_OFFSET" = "設定線條填滿蒙版高度";
 
 /* Undo title for when the user adjusts the vertical position of the line fills relative to the vertical position of the lines of text */
-"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_BASELINE_OFFSET" = "設定線條填充蒙版基線位移量";
+"UNDO_CANVAS_ELEMENT_LINE_FILL_MASK_SET_BASELINE_OFFSET" = "設定線條填滿蒙版基線位移量";
 /* Undo title for when the user adds a path for a custom shape */
 "UNDO_CANVAS_PATH_ADD" = "新增路徑";
 /* Undo title for when the user closes the path of a custom shape (i.e. the shape is no longer open) */
@@ -2136,7 +2136,7 @@
 /* Undo title for when the user changes the cut out fill for the selected text */
 "UNDO_EDITOR_TEXT_SET_CUT_OUT" = "設定文字剪下";
 /* Undo title for when the user changes the media fill for the selected text */
-"UNDO_EDITOR_TEXT_SET_MEDIA_FILL" = "設定文字媒體填充";
+"UNDO_EDITOR_TEXT_SET_MEDIA_FILL" = "設定文字媒體填滿";
 /* Undo title for when the user changes the background invert for the selected text */
 "UNDO_EDITOR_TEXT_SET_BACKGROUND_INVERT" = "設定文字背景反轉";
 /* Undo title for when the user changes the background blur for the selected text */
@@ -2154,11 +2154,11 @@
 /* Undo title for when the user changes the blur amount of the background blur effect */
 "UNDO_EDITOR_TEXT_SET_BACKGROUND_EFFECT_SATURATION" = "設定模糊量";
 /* Undo title for when the user changes the url of the media fill */
-"UNDO_EDITOR_TEXT_SET_MEDIA_FILL_URL" = "設定文字媒體填充";
+"UNDO_EDITOR_TEXT_SET_MEDIA_FILL_URL" = "設定文字媒體填滿";
 /* Undo title for when the user changes the scale behavior of the media fill */
-"UNDO_EDITOR_TEXT_SET_MEDIA_FILL_SCALE_BEHAVIOR" = "設定文字媒體填充縮放行為";
+"UNDO_EDITOR_TEXT_SET_MEDIA_FILL_SCALE_BEHAVIOR" = "設定文字媒體填滿縮放行為";
 /* Undo title for when the user enables or disables stretching the media fill to the bounds of the element or to the bounds of the selected characters */
-"UNDO_EDITOR_TEXT_SET_MEDIA_FILL_STRETCH_TO_ELEMENT_BOUNDS" = "設定文字媒體填充延伸到元素邊界";
+"UNDO_EDITOR_TEXT_SET_MEDIA_FILL_STRETCH_TO_ELEMENT_BOUNDS" = "設定文字媒體填滿延伸到元素邊界";
 /* Undo title for when the user changes how the text scales to fit the text field */
 "UNDO_EDITOR_TEXT_SET_SCALING" = "設定文字縮放";
 /* Undo title for when the user adds or removes strikethrough */
@@ -2321,7 +2321,7 @@
 /* Undo title for when the user changes the rotation of the media */
 "UNDO_MEDIA_SET_NATIVE_ROTATION" = "設定原生旋轉";
 /* Undo title for when the user changes the rotation for custom scaling */
-"UNDO_MEDIA_SET_SOURCE_ROTATION" = "設定源旋轉";
+"UNDO_MEDIA_SET_SOURCE_ROTATION" = "設定來源旋轉";
 /* Undo title for when the user changes the area of the media we use to render. By default this matches the media's size but it can be adjusted to show only a portion of the media. */
 "UNDO_MEDIA_SET_CUSTOM_IMAGE_BOUNDS" = "設定自訂圖片邊界";
 /* Undo title for when the user inverts the alpha component of an image */
@@ -2599,7 +2599,7 @@
 "EDITOR_MENU_INSERT_WEB_title" = "網路";
 
 /* Title for submenu that adds a slide element linked to the current slide, either text, preview image, or notes. Available for stage layouts only. */
-"EDITOR_MENU_INSERT_CURRENT_SLIDE_ITEM_title" = "當前投影片";
+"EDITOR_MENU_INSERT_CURRENT_SLIDE_ITEM_title" = "目前投影片";
 /* Title for submenu that adds a slide element linked to the next slide, either text, preview image, or notes. Available for stage layouts only. */
 "EDITOR_MENU_INSERT_NEXT_SLIDE_ITEM_title" = "下一個投影片";
 /* Title for menu item that adds a slide element linked to current/next slide text */
@@ -2626,9 +2626,9 @@
 /* Title for menu item that adds a slide element which shows the current time. Available for stage layouts only. */
 "EDITOR_MENU_INSERT_SYSTEM_CLOCK_title" = "系統時鐘";
 /* Title for menu item that adds a slide element which shows the remaining time on the currently triggered video. Available for stage layouts only. */
-"EDITOR_MENU_INSERT_VIDEO_COUNTDOWN_title" = "影片倒計時";
+"EDITOR_MENU_INSERT_VIDEO_COUNTDOWN_title" = "影片倒數計時";
 /* Title for menu item that adds a slide element which shows the remaining time on the currently triggered audio. Available for stage layouts only. */
-"EDITOR_MENU_INSERT_AUDIO_COUNTDOWN_title" = "音訊倒計時";
+"EDITOR_MENU_INSERT_AUDIO_COUNTDOWN_title" = "音訊倒數計時";
 /* Title for menu menu that allows the user to insert objects linked to a playback marker */
 "EDITOR_MENU_INSERT_PLAYBACK_MARKER_title" = "播放標記";
 /* Title for menu item that adds a slide element which shows the time until the first playback marker for the playing media. Available for stage layouts only. */
@@ -2832,7 +2832,7 @@
 
 /* Title for the button which shows the contents of the editor on the output */
 "EDITOR_SHOW_BUTTON_title" = "顯示";
-"EDITOR_SHOW_BUTTON_tooltip" = "顯示當前投影片";
+"EDITOR_SHOW_BUTTON_tooltip" = "顯示目前投影片";
 
 /* Title for placeholder menu item for a menu showing the list of stage screens when the user hasn't configured any stage screens yet */
 "EDITOR_SHOW_STAGE_LAYOUT_NO_STAGE_SCREENS_title" = "未配置舞臺螢幕";
@@ -2844,9 +2844,9 @@
 "EDITOR_SHAPE_DEFAULT_TEXT_placeholder" = "文字";
 
 /* Label shown above shapes that have a linked fill */
-"EDITOR_SHAPE_FILL_LINK_label" = "填充：%@";
+"EDITOR_SHAPE_FILL_LINK_label" = "填滿：%@";
 /* Label shown above shapes that have fill link that are in an invalid state */
-"EDITOR_SHAPE_FILL_LINK_UNCONFIGURED_label" = "填充：未配置";
+"EDITOR_SHAPE_FILL_LINK_UNCONFIGURED_label" = "填滿：未配置";
 /* Label shown above shapes that have a linked web fill. %@ is the URL the user entered. */
 "EDITOR_SHAPE_WEB_FILL_LINK_label" = "URL：%@";
 /* Label shown above shapes that have a linked web fill but where the user hasn't entered a URL */
@@ -3050,7 +3050,7 @@
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_FLIP_VERTICALLY_BUTTON_tooltip" = "垂直翻轉";
 
 /* Label for the checkbox that enables a shape's fill, which fills the bounds of the shape with a configurable color, image, video, etc… */
-"EDITOR_PRESENTATION_SHAPE_INSPECTOR_FILL_label" = "填充";
+"EDITOR_PRESENTATION_SHAPE_INSPECTOR_FILL_label" = "填滿";
 /* Title for the control which changes the angle between two colors in a color gradient */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_GRADIENT_ANGLE_CONTROL_title" = "角度";
 /* Title for button that enables the custom scale editor for media fills */
@@ -3065,7 +3065,7 @@
 /* Alert text shown when an audio file is added to the editor */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_FILL_AUDIO_NOT_SUPPORTED_alert" = "音訊檔案不支援";
 /* Informative text shown within an alert for when the user inputs an invalid URL */
-"EDITOR_PRESENTATION_SHAPE_INSPECTOR_FILL_INVALID_URL_info" = "請輸入有效的URL來設定網路填充";
+"EDITOR_PRESENTATION_SHAPE_INSPECTOR_FILL_INVALID_URL_info" = "請輸入有效的URL來設定網路填滿";
 /* Label for the current URL when no URL is selected */
 "EDITOR_PRESENTATION_SHAPE_INSPECTOR_NO_FILE_SELECTED_label" = "未選取檔案";
 /* Title for button which allows the user to select a media file */
@@ -3170,7 +3170,7 @@
 /* Menu item for text to be filled with a cut out */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_FILL_CUT_OUT_title" = "文字剪下";
 /* Menu item for text to be filled with a media */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_FILL_MEDIA_title" = "媒體填充";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_FILL_MEDIA_title" = "媒體填滿";
 /* Menu item for text to be filled with a background invert */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_FILL_BACKGROUND_INVERT_title" = "背景反轉";
 /* Menu item for text to be filled with a background blur */
@@ -3191,9 +3191,9 @@
 /* Menu item for line transform that replaces all line returns with user-entered text */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_LINE_TRANSFORM_REPLACE_LINE_RETURNS_title" = "替換行返回";
 /* Menu item for line transform which puts a line break after each word resulting in one word occupying each line */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINE_TRANSFORM_ONE_WORD_PER_LINE_title" = "每行1個單詞";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINE_TRANSFORM_ONE_WORD_PER_LINE_title" = "每行一個單字";
 /* Menu item for line transform which puts a line break after each character resulting in one character occupying each line */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINE_TRANSFORM_ONE_CHARACTER_PER_LINE_title" = "每行1個字元";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINE_TRANSFORM_ONE_CHARACTER_PER_LINE_title" = "每行一個字元";
 /* Label for the slider to control the zoom level of the line transform overlay */
 "EDITOR_PRESENTATION_LINE_TRANSFORM_SCALE_label" = "縮放";
 
@@ -3258,7 +3258,7 @@
 /* Label for the checkbox which enables a text link, setting the text of this element to that of a clock, timer, other slide element, etc… */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_label" = "關聯文字";
 /* Label for the data source for the text link */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_SOURCE_label" = "源";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_SOURCE_label" = "來源";
 
 /* Label for the checkbox which enables a ChordPro */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_CHORD_PRO_label" = "和絃";
@@ -3282,10 +3282,10 @@
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_TRANSFORM_REMOVE_LINE_RETURNS_title" = "移除行返回";
 
 /* Title for the text transform which puts a line break after each word from the source text */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_TRANSFORM_ONE_WORD_PER_LINE_title" = "每行1個單詞";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_TRANSFORM_ONE_WORD_PER_LINE_title" = "每行一個單字";
 
 /* Title for the text transform which puts a line break after each character from the source text */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_TRANSFORM_ONE_CHARACTER_PER_LINE_title" = "每行1個字元";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TEXT_TRANSFORM_ONE_CHARACTER_PER_LINE_title" = "每行一個字元";
 /* Label for the header of date/time format in timer and system clock links */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_LINKED_TIMER_FORMAT_label" = "格式";
 /* Label for the date format used in timer and system clock links */
@@ -3328,11 +3328,11 @@
 /* Label for the delimiter between different items in the source text */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_DELIMITER_label" = "分隔符";
 /* Label for the section where the user configures the text source - it could be manually typed text, an RSS feed, or a text file */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_SOURCE_label" = "源";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_SOURCE_label" = "來源";
 /* Title where the user can enter a URL to their RSS feed */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_SOURCE_RSS_URL_label" = "URL";
 /* Placeholder for the text field where the user can enter a URL to their RSS feed */
-"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_SOURCE_RSS_URL_placeholder" = "源URL";
+"EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_SOURCE_RSS_URL_placeholder" = "來源 URL";
 /* Label for the popup button where the user can decide what should be shown in the text ticker from the RSS feed */
 "EDITOR_PRESENTATION_TEXT_INSPECTOR_TEXT_TICKER_SOURCE_RSS_CONTENT_label" = "內容";
 /* Option for the RSS text ticker source that shows both the title and description of each item in the feed */
@@ -3368,7 +3368,7 @@
 /* Title for the default stage layout name, used when creating a new stage layout */
 "EDITOR_STAGE_DEFAULT_LAYOUT_NAME_title" = "舞臺佈局";
 /* Title for the stage layout inspector tab */
-"EDITOR_STAGE_LAYOUT_INSPECTOR_TAB_title" = "版面配置";
+"EDITOR_STAGE_LAYOUT_INSPECTOR_TAB_title" = "佈局";
 /* Title for the stage layout background color */
 "EDITOR_STAGE_LAYOUT_INSPECTOR_BACKGROUND_title" = "背景";
 /* Title for the stage layout size */
@@ -3480,13 +3480,13 @@
 /* Name for a text link to a text ticker (text which scrolls across the screen) */
 "TEXT_LINK_TEXT_TICKER_title" = "文字跑馬燈";
 /* Name for a text link to a RSS feed */
-"TEXT_LINK_RSS_FEED_title" = "RSS源";
+"TEXT_LINK_RSS_FEED_title" = "RSS 來源";
 /* Name for a text link to a file feed */
 "TEXT_LINK_FILE_FEED_title" = "檔案";
 /* Inline label for text ticker file source */
 "TEXT_LINK_TEXT_TICKER_FILE_SOURCE_title" = "來自檔案";
 /* Inline label for text ticker RSS source */
-"TEXT_LINK_TEXT_TICKER_RSS_SOURCE_title" = "來自RSS源";
+"TEXT_LINK_TEXT_TICKER_RSS_SOURCE_title" = "來自RSS 來源";
 /* Name for a text link to a slide group's text */
 "TEXT_LINK_GROUP_NAME_title" = "群組";
 /* Name for a slide label text link for a slide */
@@ -3494,13 +3494,13 @@
 /* Name for a text link to auto advance time remaining */
 "TEXT_LINK_AUTO_ADVANCE_TIME_REMAINING_title" = "自動前進時間";
 /* Title for a menu item with specific links to the current slide */
-"TEXT_LINK_CURRENT_SLIDE_title" = "當前投影片";
+"TEXT_LINK_CURRENT_SLIDE_title" = "目前投影片";
 /* Name for a text link to the current slide's text. Shown for stage layouts. */
-"TEXT_LINK_CURRENT_SLIDE_TEXT_title" = "當前投影片文字";
+"TEXT_LINK_CURRENT_SLIDE_TEXT_title" = "目前投影片文字";
 /* Name for a text link to the current slide's notes. Shown for stage layouts. */
-"TEXT_LINK_CURRENT_SLIDE_NOTES_title" = "當前投影片備註";
+"TEXT_LINK_CURRENT_SLIDE_NOTES_title" = "目前投影片備註";
 /* Name for a text link to an element on the current slide matching a given name. Shown for stage layouts. */
-"TEXT_LINK_CURRENT_SLIDE_ELEMENT_MATCHING_NAME_title" = "當前投影片元素";
+"TEXT_LINK_CURRENT_SLIDE_ELEMENT_MATCHING_NAME_title" = "目前投影片元素";
 /* Placeholder for entering a name to match elements against. Shown for stage layouts. */
 "TEXT_LINK_ELEMENT_MATCHING_NAME_PLACEHOLDER_title" = "匹配元素名稱";
 /* Title for the option to preserve note formatting. Shown for stage layouts. */
@@ -3514,13 +3514,13 @@
 /* Name for a text link to an element on the next slide matching a given name. Shown for stage layouts. */
 "TEXT_LINK_NEXT_SLIDE_ELEMENT_MATCHING_NAME_title" = "下一個投影片元素";
 /* Title for a menu item with specific links to the current slide's group text */
-"TEXT_LINK_GROUP_NAME_CURRENT_SLIDE_title" = "當前投影片";
+"TEXT_LINK_GROUP_NAME_CURRENT_SLIDE_title" = "目前投影片";
 /* Title for a menu item with specific links to the next slide's group text */
 "TEXT_LINK_GROUP_NAME_NEXT_SLIDE_title" = "下一個投影片";
 /* Title for a menu item with specific links to the next group text */
 "TEXT_LINK_GROUP_NAME_NEXT_GROUP_title" = "改編中的下一個";
 /* Title for a menu item for current slide label data link in stage editor */
-"TEXT_LINK_SLIDE_LABEL_CURRENT_SLIDE_title" = "當前投影片";
+"TEXT_LINK_SLIDE_LABEL_CURRENT_SLIDE_title" = "目前投影片";
 /* Title for a menu item for next slide label data link in stage editor */
 "TEXT_LINK_SLIDE_LABEL_NEXT_SLIDE_title" = "下一個投影片";
 /* Name for a text link to current presentation */
@@ -3536,11 +3536,11 @@
 /* Name for a text link to the current playlist source */
 "TEXT_LINK_PLAYLIST_ITEM_PARENT_PLAYLIST_title" = "播放清單名稱";
 /* Name for a text link to the playlist item source */
-"TEXT_LINK_PLAYLIST_ITEM_CURRENT_title" = "當前項目";
+"TEXT_LINK_PLAYLIST_ITEM_CURRENT_title" = "目前項目";
 /* Name for a text link to the next playlist item source */
 "TEXT_LINK_PLAYLIST_ITEM_NEXT_title" = "下一個項目";
 /* Name for a text link to the current header source */
-"TEXT_LINK_PLAYLIST_ITEM_CURRENT_HEADER_title" = "當前標題";
+"TEXT_LINK_PLAYLIST_ITEM_CURRENT_HEADER_title" = "目前標題";
 /* Name for a text link to the next header source */
 "TEXT_LINK_PLAYLIST_ITEM_NEXT_HEADER_title" = "下一個標題";
 /* Placeholder for a text link to the current playlist */
@@ -3560,7 +3560,7 @@
 /* Name for a text link to the capture session. Shown for stage layouts. */
 "TEXT_LINK_CAPTURE_title" = "擷取";
 /* Title for a menu item with specific links to the capture session's status text */
-"TEXT_LINK_CAPTURE_STATUS_TEXT_title" = "當前狀態";
+"TEXT_LINK_CAPTURE_STATUS_TEXT_title" = "目前狀態";
 /* Title for a menu item with specific links to the capture session's elapsed time */
 "TEXT_LINK_CAPTURE_ELAPSED_TIME_title" = "經過時間";
 /* Placeholder for a text link to the capture session using the current status */
@@ -3577,7 +3577,7 @@
 /* Name for a text link to display a slide count */
 "TEXT_LINK_SLIDE_COUNT_title" = "投影片計數";
 /* Title for the option to display the current slide number */
-"TEXT_LINK_SLIDE_COUNT_CURRENT_title" = "當前";
+"TEXT_LINK_SLIDE_COUNT_CURRENT_title" = "目前";
 /* Title for the option to display the number of slide remaining */
 "TEXT_LINK_SLIDE_COUNT_REMAINING_title" = "剩餘";
 /* Title for the option to display the total number of slides */
@@ -3591,11 +3591,11 @@
 "TEXT_LINK_STAGE_MESSAGE_FLASH_COLOR_title" = "閃爍顏色";
 
 /* Name for a text link to the remaining time on the currently playing video. Shown for stage layouts. */
-"TEXT_LINK_VIDEO_COUNTDOWN_title" = "影片倒計時";
+"TEXT_LINK_VIDEO_COUNTDOWN_title" = "影片倒數計時";
 /* Option for the video countdown text link that doesn't show the current time remaining when the video is set to loop */
 "TEXT_LINK_VIDEO_COUNTDOWN_IGNORE_LOOPING_VIDEO_OPTION_title" = "忽略循環影片";
 /* Name for the audio countdown text link, used in stage layouts to show the countdown till the audio is finished playing */
-"TEXT_LINK_AUDIO_COUNTDOWN_title" = "音訊倒計時";
+"TEXT_LINK_AUDIO_COUNTDOWN_title" = "音訊倒數計時";
 /* Option for the audio countdown text link that doesn't show the current time remaining when the audio is set to loop */
 "TEXT_LINK_AUDIO_COUNTDOWN_IGNORE_LOOPING_AUDIO_OPTION_title" = "忽略循環音訊";
 /* Name for a text link to CCLI information. Shown for the CCLI editor. */
@@ -3617,7 +3617,7 @@
 /* Name for a fill link which shows the user's specified chord chart in the element */
 "FILL_LINK_CHORD_CHART_title" = "和絃圖";
 /* Name for a fill link which shows the currently displayed slide inside the element */
-"FILL_LINK_CURRENT_SLIDE_IMAGE_title" = "當前投影片圖片";
+"FILL_LINK_CURRENT_SLIDE_IMAGE_title" = "目前投影片圖片";
 /* Name for a fill link which shows the next slide inside the element */
 "FILL_LINK_NEXT_SLIDE_IMAGE_title" = "下一個投影片圖片";
 /* Name for a fill link which shows the contents of a screen inside the element */
@@ -3657,12 +3657,12 @@
 /* Placeholder for text ticker data source when the user hasn't configured it yet */
 "TEXT_TICKER_SOURCE_NONE_PLACEHOLDER_title" = "選擇源…";
 /* Title for data link source from an RSS feed */
-"TEXT_TICKER_SOURCE_RSS_FEED_title" = "RSS源";
+"TEXT_TICKER_SOURCE_RSS_FEED_title" = "RSS 來源";
 
 /* Title for text ticker data source from user-entered text */
 "TEXT_TICKER_SOURCE_TEXT_title" = "文字";
 /* Title for data link source from a text file */
-"TEXT_TICKER_SOURCE_FILE_title" = "檔案源";
+"TEXT_TICKER_SOURCE_FILE_title" = "檔案來源";
 
 /* Preview text for a text link to a particular key in a key/value store */
 "TEXT_LINK_KEY_VALUE_PLACEHOLDER_title" = "來自鍵";
@@ -3674,9 +3674,9 @@
 /* Title for a visibility link to a timer */
 "VISIBILITY_LINK_TIMER_title" = "計時器";
 /* Title for a visibility link to the currently playing video's time */
-"VISIBILITY_LINK_VIDEO_COUNTDOWN_title" = "影片倒計時";
+"VISIBILITY_LINK_VIDEO_COUNTDOWN_title" = "影片倒數計時";
 /* Title for a visibility link to the currently playing video's time */
-"VISIBILITY_LINK_AUDIO_COUNTDOWN_title" = "音訊倒計時";
+"VISIBILITY_LINK_AUDIO_COUNTDOWN_title" = "音訊倒數計時";
 /* Title for a visibility link to the capture session */
 "VISIBILITY_LINK_CAPTURE_SESSION_title" = "擷取會話";
 /* Title for a visibility link to video input if its live or not in the audience screen */
@@ -3849,9 +3849,9 @@
 /* Error message for when the user tries to save a preset with an existing name */
 "TRANSITIONS_ERROR_PRESET_NAME_COLLISION_title" = "已經有相同名稱的預設";
 /* Error message for when the user tries to save a transition favorite with an invalid name */
-"TRANSITIONS_ERROR_TRANSITION_INVALID_NAME_title" = "轉場名稱無效。轉場名稱必須包含至少1個字元。";
+"TRANSITIONS_ERROR_TRANSITION_INVALID_NAME_title" = "轉場名稱無效。轉場名稱必須包含至少一個字元。";
 /* Error message for when the user tries to save a preset with an invalid name */
-"TRANSITIONS_ERROR_PRESET_INVALID_NAME_title" = "預設名稱無效。預設名稱必須包含至少1個字元。";
+"TRANSITIONS_ERROR_PRESET_INVALID_NAME_title" = "預設名稱無效。預設名稱必須包含至少一個字元。";
 
 /* Title for menu item when in theme editor for an underline build starting from text that is not underlined */
 "TRANSITIONS_BUILD_FROM_NON_UNDERLINED_MENU_ITEM_title" = "非下劃線文字";
@@ -4369,7 +4369,7 @@
 "PRESENTATION_HEADER_MISSING_FONTS_tooltip" = "簡報包含缺失字型";
 
 /* Tooltip for the warning shown when the presentation has multiple issues simultaneously */
-"PRESENTATION_HEADER_MULTIPLE_ISSUES_tooltip" = "這種表述有需要解決的衝突";
+"PRESENTATION_HEADER_MULTIPLE_ISSUES_tooltip" = "此簡報有需要解決的衝突";
 
 /* Title for the menu item for resolving fonts */
 "PRESENTATION_HEADER_RESOLVE_FONTS_title" = "解析缺失的字型…";
@@ -4800,10 +4800,10 @@
 "PRESENTATION_MEDIA_ACTION_DOWNLOAD_IN_PROGRESS_tooltip" = "下載進行中";
 
 /* A tooltip shown when a slide element has a media fill, but the media file can't be found. %@ is the element's display name. */
-"PRESENTATION_SLIDE_ACTION_VALIDATION_ELEMENT_MISSING_MEDIA_ERROR_tooltip" = "投影片元素\"%@\" - 未找到媒體填充";
+"PRESENTATION_SLIDE_ACTION_VALIDATION_ELEMENT_MISSING_MEDIA_ERROR_tooltip" = "投影片元素\"%@\" - 未找到媒體";
 
 /* A tooltip shown when a slide element has a text media fill, but the media file can't be found. %@ is the element's display name. */
-"PRESENTATION_SLIDE_ACTION_VALIDATION_TEXT_MISSING_MEDIA_ERROR_tooltip" = "文字媒體填充\"%@\" - 未找到媒體填充";
+"PRESENTATION_SLIDE_ACTION_VALIDATION_TEXT_MISSING_MEDIA_ERROR_tooltip" = "文字媒體填滿\"%@\" - 未找到媒體";
 
 /* A tooltip shown when a stage layout action specifies a stage layout that can't be found */
 "PRESENTATION_STAGE_ACTION_VALIDATION_ERROR_tooltip" = "舞臺佈局動作無效";
@@ -4979,7 +4979,7 @@
 "SIDEBAR_CLEAR_ANNOUNCEMENTS_BUTTON_tooltip" = "清除公告";
 
 /* Tooltip for the button that clears the fill from the output */
-"SIDEBAR_CLEAR_FILL_BUTTON_tooltip" = "清除填充";
+"SIDEBAR_CLEAR_FILL_BUTTON_tooltip" = "清除填滿";
 
 /* Tooltip for the button that clears slides from the output */
 "SIDEBAR_CLEAR_PRESENTATION_FOREGROUND_BUTTON_tooltip" = "清除投影片";
@@ -5787,7 +5787,7 @@
 "SCREEN_CONFIGURATION_ALPHA_KEY_TAB_TYPE_STRAIGHT_KEY_label" = "平直";
 
 /* Label shown when seperate key and fill outputs are selected to identify the fill output */
-"SCREEN_CONFIGURATION_PREVIEW_THUMBNAIL_FILL_NAME_label" = "填充：\n%@";
+"SCREEN_CONFIGURATION_PREVIEW_THUMBNAIL_FILL_NAME_label" = "填滿：\n%@";
 
 /* Label shown when seperate key and fill outputs are selected to identify the key output */
 "SCREEN_CONFIGURATION_PREVIEW_THUMBNAIL_KEY_NAME_label" = "按鍵：\n%@";
@@ -5853,7 +5853,7 @@
 "SCREEN_CONFIGURATION_DELETE_RECORDING_SCREEN_ALERT_message" = "擷取進行中";
 
 /* extra information in a message box to alert the user that they're trying to delete a screen that's being recorded. %@ is the user-defined screen name. */
-"SCREEN_CONFIGURATION_DELETE_RECORDING_SCREEN_ALERT_info" = "當前的錄製會話包含%@，刪除此螢幕將會停止。確定要刪除此螢幕嗎？";
+"SCREEN_CONFIGURATION_DELETE_RECORDING_SCREEN_ALERT_info" = "目前的錄製會話包含%@，刪除此螢幕將會停止。確定要刪除此螢幕嗎？";
 
 /* Title for the alert shown when attempting to assign a device to more than one screen */
 "SCREEN_CONFIGURATION_CONFLICT_ALERT_title" = "輸出已經分配";
@@ -5920,7 +5920,7 @@
 
 /* The alert shown when the network preferences tries to enable network connections even though the computer isn't connected to the network */
 "PREFERENCES_ALERT_NETWORK_ERROR_message" = "網路錯誤";
-"PREFERENCES_ALERT_NETWORK_ERROR_info" = "當前網路已被關閉。請前往偏好設定中的網路，啟用您的網路。";
+"PREFERENCES_ALERT_NETWORK_ERROR_info" = "目前網路已被關閉。請前往偏好設定中的網路，啟用您的網路。";
 
 /* The title for the button that enables beta Metal rendering mode */
 "GENERAL_PREFERENCES_DIRECTX_BETA_BUTTON_title" = "測試 - 使用DirectX渲染";
@@ -6086,7 +6086,7 @@
 "UPDATE_CHANNEL_BETA_MENU_title" = "測試";
 
 /* title for confirmation dialog when switching from beta to release channel */
-"UPDATE_CHANNEL_DIALOG_SWITCH_CHANNEL_title" = "您當前執行的是測試版本。要恢復到正式版本嗎？";
+"UPDATE_CHANNEL_DIALOG_SWITCH_CHANNEL_title" = "您目前執行的是測試版本。要恢復到正式版本嗎？";
 
 /* title for confirmation dialog explanation when switching from beta to release channel */
 "UPDATE_CHANNEL_DIALOG_SWITCH_CHANNEL_EXPLANATION_title" = "您可以繼續使用測試版，但在正式生產環境中使用時請謹慎";
@@ -6426,10 +6426,10 @@
 "RESI_CAPTURE_SETTINGS_INSTALL_PLUGIN_BUTTON_title" = "安裝Resi編碼器";
 
 /* Info text shown when the Resi control website requests ProPresenter start a Resi capture while a capture is already in progress. %i is the number of seconds until the alert is automatically dismissed (plural) */
-"RESI_CONTROL_INTERRUPTS_CURRENT_STREAM_ALERT_PLURAL_info" = "Resi發起了一個新的Resi直播。ProPresenter當前有一個進行中的錄製會話。要中斷遠端直播或關閉當前會話來開始Resi直播嗎？\n\n如果不中斷，新的直播將在%i秒後自動開始。\n\n這條訊息顯示的同時，您可以繼續與ProPresenter互動。";
+"RESI_CONTROL_INTERRUPTS_CURRENT_STREAM_ALERT_PLURAL_info" = "Resi發起了一個新的Resi直播。ProPresenter目前有一個進行中的錄製會話。要中斷遠端直播或關閉目前會話來開始Resi直播嗎？\n\n如果不中斷，新的直播將在%i秒後自動開始。\n\n這條訊息顯示的同時，您可以繼續與ProPresenter互動。";
 
 /* Info text shown when the Resi control website requests ProPresenter start a Resi capture. %i is the number of seconds until the alert is automatically dismissed (singular) */
-"RESI_CONTROL_INTERRUPTS_CURRENT_STREAM_ALERT_SINGULAR_info" = "Resi發起了一個新的Resi直播。ProPresenter當前有一個進行中的錄製會話。要中斷遠端直播或關閉當前會話來開始Resi直播嗎？\n\n如果不中斷，新的直播將在%i秒後自動開始。\n\n這條訊息顯示的同時，您可以繼續與ProPresenter互動。";
+"RESI_CONTROL_INTERRUPTS_CURRENT_STREAM_ALERT_SINGULAR_info" = "Resi發起了一個新的Resi直播。ProPresenter目前有一個進行中的錄製會話。要中斷遠端直播或關閉目前會話來開始Resi直播嗎？\n\n如果不中斷，新的直播將在%i秒後自動開始。\n\n這條訊息顯示的同時，您可以繼續與ProPresenter互動。";
 
 /* The button to cancel the remote capture request */
 "RESI_CONTROL_INTERRUPTS_CURRENT_STREAM_ABORT_BUTTON_title" = "中斷遠端請求";
@@ -6478,7 +6478,7 @@
 /* Title for the alert that shows available Resi updates */
 "RESI_UPDATE_MANAGER_SHOULD_UPDATE_NOW_message" = "是否立即安裝已更新的Resi編碼器？";
 /* Information text about the new Resi update. %@ and %@ are the currently installed version and the new version, respectively. */
-"RESI_UPDATE_MANAGER_SHOULD_UPDATE_NOW_informative" = "當前已安裝的版本是%@，有可用的新版本%@。";
+"RESI_UPDATE_MANAGER_SHOULD_UPDATE_NOW_informative" = "目前已安裝的版本是%@，有可用的新版本%@。";
 
 /* Error message shown when the plugin could not be downloaded */
 "RESI_UPDATE_MANAGER_COULD_NOT_UPDATE_PLUGIN_message" = "Resi編碼器無法下載。";
@@ -6611,7 +6611,7 @@
 "DEVICES_PREFERENCES_DEVICE_SETTINGS_ARTNET_NET_VERSION_label" = "僅Art-Net 3";
 
 /* The label for a list of MIDI devices sending commands to ProPresenter */
-"DEVICES_PREFERENCES_DEVICE_SETTINGS_MIDI_SOURCES_label" = "源";
+"DEVICES_PREFERENCES_DEVICE_SETTINGS_MIDI_SOURCES_label" = "來源";
 
 /* The label for a list of MIDI devices receiving commands from ProPresenter */
 "DEVICES_PREFERENCES_DEVICE_SETTINGS_MIDI_DESTINATIONS_label" = "終端";
@@ -6663,13 +6663,13 @@
 "DEVICES_PREFERENCES_MIDI_MAP_WINDOW_title" = "MIDI對應";
 
 /* The title for the button that automatically sets MIDI values for each action ProPresenter can handle */
-"DEVICES_PREFERENCES_MIDI_MAP_AUTO_FILL_title" = "自動填充";
+"DEVICES_PREFERENCES_MIDI_MAP_AUTO_FILL_title" = "自動填滿";
 
 /* The description for the button that automatically sets MIDI values for each action. The user provides a starting value (number) and clicks the button to automatically set values for all actions. */
-"DEVICES_PREFERENCES_MIDI_MAP_AUTO_FILL_label" = "輸入自動填充欄位的起始備註編號。";
+"DEVICES_PREFERENCES_MIDI_MAP_AUTO_FILL_label" = "輸入自動填滿欄位的起始備註編號。";
 
 /* The title for the button that automatically sets MIDI values for each action based on the first value provided for each section. */
-"DEVICES_PREFERENCES_MIDI_MAP_AUTO_FILL_FIRST_VALUE_title" = "使用每個表格的第一個值進行自動填充";
+"DEVICES_PREFERENCES_MIDI_MAP_AUTO_FILL_FIRST_VALUE_title" = "使用每個表格的第一個值進行自動填滿";
 
 /* The header label for a section of commands which clear various things from the output */
 "DEVICES_PREFERENCES_MIDI_MAP_CLEAR_COMMANDS_HEADER_label" = "清除命令";
@@ -6988,13 +6988,13 @@
 "ADVANCED_PREFERENCES_ADD_SEARCH_PATHS_PANEL_BUTTON_mac_title" = "新增路徑";
 
 /* Title for the boot volume option */
-"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_BOOT_VOLUME_title" = "啟動音量";
+"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_BOOT_VOLUME_title" = "啟動磁碟";
 
 /* Title for the other volumes option */
-"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_OTHER_VOLUMES_title" = "其他音量";
+"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_OTHER_VOLUMES_title" = "其他磁碟";
 
 /* Title for the home option */
-"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_HOME_title" = "主頁";
+"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_HOME_title" = "使用者資料夾";
 
 /* Title for the documents option */
 "ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_DOCUMENTS_title" = "文件";
@@ -7016,10 +7016,10 @@
 "ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_DESKTOP_title" = "桌面";
 
 /* Title for the app data folder option */
-"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_APP_DATA_title" = "應用資料";
+"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_APP_DATA_title" = "應用程式資料";
 
 /* Title for the application support folder option */
-"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_APP_SUPPORT_title" = "應用支援";
+"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_APP_SUPPORT_title" = "應用程式支援";
 
 /* Title for the program data folder option */
 "ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_PROGRAM_DATA_title" = "程式資料";
@@ -7032,11 +7032,11 @@
 
 
 /* The current resource - not displayed in the UI currently */
-"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_CURRENT_RESOURCE_title" = "當前源";
+"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_CURRENT_RESOURCE_title" = "目前資源";
 
 
 /* Title for any external drives. Typically this would be a USB drive. */
-"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_EXTERNAL_VOLUME_title" = "外部音量";
+"ADVANCED_PREFERENCES_SEARCH_PATH_OPTION_EXTERNAL_VOLUME_title" = "外接磁碟";
 
 
 /* Title for an unknown search path */
@@ -7068,6 +7068,8 @@
 "LANGUAGE_PREFERENCES_LANGUAGE_FRENCH" = "Français";
 /* [Don't Translate] Pre-localized string for the Chinese (Simplified) language */
 "LANGUAGE_PREFERENCES_LANGUAGE_CHINESE_SIMPLIFIED" = "簡體中文";
+/* [Don't Translate] Pre-localized string for the Chinese (Traditional) language */
+"LANGUAGE_PREFERENCES_LANGUAGE_CHINESE_TRADITIONAL" = "繁體中文";
 /* [Don't Translate] Pre-localized string for the Czech language */
 "LANGUAGE_PREFERENCES_LANGUAGE_CZECH" = "Čeština";
 
@@ -7538,7 +7540,7 @@
 /* Title of the alert displayed when another macro is assigned to be triggered on startup */
 "MACROS_TRIGGER_ON_STARTUP_WARNING_message" = "起始時觸發的巨集僅能有一個。";
 /* Informative text displayed in the alert when another macro is assigned to be triggered on startup */
-"MACROS_TRIGGER_ON_STARTUP_WARNING_informative" = "巨集“%@”當前在起始時觸發。您希望讓巨集“%@”在起始時觸發嗎？";
+"MACROS_TRIGGER_ON_STARTUP_WARNING_informative" = "巨集“%@”目前在起始時觸發。您希望讓巨集“%@”在起始時觸發嗎？";
 
 "MACROS_TRIGGER_ON_STARTUP_tooltip" = "起始時觸發";
 
@@ -7696,10 +7698,10 @@
 
 
 /* Text shown when countdown to timer is not running */
-"TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_TO_TIME_text" = "倒計時到%@";
+"TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_TO_TIME_text" = "倒數計時到%@";
 
 /* Title for the countdown timer type */
-"TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_title" = "倒計時器";
+"TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_title" = "倒數計時器";
 
 /* Title for the type field for timers */
 "TIMERS_WINDOW_TIMER_TYPE_title" = "類型：";
@@ -7708,7 +7710,7 @@
 "TIMERS_WINDOW_TIMER_TYPE_ELAPSED_TIME_title" = "執行時間";
 
 /* Title for the countdown to time timer type */
-"TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_TO_TIME_title" = "倒計時時間";
+"TIMERS_WINDOW_TIMER_TYPE_COUNTDOWN_TO_TIME_title" = "倒數計時時間";
 
 /* Title for the duration field for countdown timers */
 "TIMERS_WINDOW_COUNTDOWN_DURATION_title" = "時長：";
@@ -7770,7 +7772,7 @@
 "TIMERS_ADD_BUTTON_tooltip" = "新增計時器";
 
 /* Name for the preset countdown timer */
-"TIMERS_WINDOW_DEFAULT_COUNTDOWN_TIMER_name" = "分段倒計時";
+"TIMERS_WINDOW_DEFAULT_COUNTDOWN_TIMER_name" = "分段倒數計時";
 
 /* Name for the preset elapsed timer */
 "TIMERS_WINDOW_DEFAULT_ELAPSED_TIMER_name" = "遊戲計時器";
@@ -7779,7 +7781,7 @@
 "STAGE_HEADER_title" = "舞臺";
 
 /* Name for the preset countdown to time timer */
-"TIMERS_WINDOW_DEFAULT_COUNTDOWN_TO_TIME_TIMER_name" = "預演倒計時";
+"TIMERS_WINDOW_DEFAULT_COUNTDOWN_TO_TIME_TIMER_name" = "預演倒數計時";
 
 /* Tooltip for the messages tab */
 "STAGE_TAB_tooltip" = "舞台";
@@ -7861,7 +7863,7 @@
 "MESSAGES_WINDOW_NETWORK_ALERT_title" = "網路錯誤";
 
 /* Label for the network error alert */
-"MESSAGES_WINDOW_NETWORK_ALERT_label" = "當前網路已被關閉。請前往設定中的網路，啟用您的網路。";
+"MESSAGES_WINDOW_NETWORK_ALERT_label" = "目前網路已被關閉。請前往設定中的網路，啟用您的網路。";
 
 /* Title for the name message token */
 "MESSAGES_WINDOW_TOKEN_NAME_title" = "名稱";
@@ -7891,10 +7893,10 @@
 "MESSAGES_WINDOW_DISMISS_OPTION_MANUAL_title" = "手動";
 
 /* Title for the dismiss message after timer expires option, when the message only has one timer */
-"MESSAGES_WINDOW_DISMISS_OPTION_AFTER_TIMER_EXPIRES_title" = "在計時器過期之後";
+"MESSAGES_WINDOW_DISMISS_OPTION_AFTER_TIMER_EXPIRES_title" = "在計時器結束之後";
 
 /* Title for the dismiss message after all timers expire option, when the message has multiple timers. Also shown for 0 timers. */
-"MESSAGES_WINDOW_DISMISS_OPTION_AFTER_TIMERS_EXPIRE_title" = "在全部計時器過期之後";
+"MESSAGES_WINDOW_DISMISS_OPTION_AFTER_TIMERS_EXPIRE_title" = "在全部計時器結束之後";
 
 /* Title for the dismiss message after time option */
 "MESSAGES_WINDOW_DISMISS_OPTION_AFTER_TIME_title" = "在指定時間之後";
@@ -8020,7 +8022,7 @@
 "APP_QUIT_CONFIRMATION_title" = "您確定要退出ProPresenter嗎？";
 
 /* Alert that screen capture upload is in progress */
-"APP_QUIT_STREAM_ACTIVE_ALERT_title" = "您當前有一個螢幕錄製在進行中。現在退出將會停止錄製。";
+"APP_QUIT_STREAM_ACTIVE_ALERT_title" = "您目前有一個螢幕錄製在進行中。現在退出將會停止錄製。";
 
 /* The placeholder string for the new theme window's text field */
 "APP_QUIT_ANYWAYS_BUTTON_title" = "隨時退出";
@@ -8036,7 +8038,7 @@
 "APP_QUIT_AFTER_RESI_FILES_UPLOAD_BUTTON_title" = "上傳完成後退出";
 
 /* Alert that a resi stream is in progress */
-"APP_QUIT_RESI_STREAM_ACTIVE_ALERT_title" = "您當前有進行中的直播，且Resi檔案正在上傳。現在退出會停止直播和上傳。";
+"APP_QUIT_RESI_STREAM_ACTIVE_ALERT_title" = "您目前有進行中的直播，且Resi檔案正在上傳。現在退出會停止直播和上傳。";
 
 /* Alert button that if pressed we will quit the stream and wait for the upload to complete */
 "APP_QUIT_RESI_STREAM_ACTIVE_STOP_AND_UPLOAD_BUTTON_title" = "停止直播並完成上傳";
@@ -8113,7 +8115,7 @@
 /* Alert message text for a registration error cause when the license doesn't have access to the bible */
 "REGISTRATION_ERROR_BIBLE_ACCESS_message" = "無法存取已購買的聖經";
 /* Alert informative text for a registration error caused by the user trying to download a bible that is not activated on their license */
-"REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_info" = "在當前授權中，此聖經尚未啟用。";
+"REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_info" = "在目前授權中，此聖經尚未啟用。";
 /* Alert message text for a registration error caused by the user trying to download a bible that is not activated on their license */
 "REGISTRATION_ERROR_BIBLE_ACTIVATION_MISSING_ALERT_message" = "聖經啟用不成功";
 /* alert informative text for a registration error caused when a bible cannot be found */
@@ -8121,7 +8123,7 @@
 /* alert message text for a registration error caused when a bible cannot be found */
 "REGISTRATION_ERROR_BIBLE_NOT_FOUND_message" = "未找到聖經";
 /* Alert informative text for a registration error caused by the user trying to download a Bible they haven't purchased */
-"REGISTRATION_ERROR_BIBLE_NOT_PURCHASED_ALERT_info" = "在當前授權中，此聖經尚未購買。";
+"REGISTRATION_ERROR_BIBLE_NOT_PURCHASED_ALERT_info" = "在目前授權中，此聖經尚未購買。";
 /* Alert message text for a registration error caused by the user trying to download a Bible they haven't purchased */
 "REGISTRATION_ERROR_BIBLE_NOT_PURCHASED_ALERT_message" = "尚未購買聖經";
 /* Alert informative text for a registration error when additional copies of a bible are not available */
@@ -8134,9 +8136,9 @@
 "REGISTRATION_ERROR_PURCHASE_BIBLES_title" = "購買聖經";
 
 /* Alert message text for when the user has changed their system clock */
-"REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_message" = "當前系統時間與當前授權不相符";
+"REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_message" = "目前系統時間與目前授權不相符";
 /* Alert info text for when the user has changed their system clock */
-"REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_info" = "重置為當前日期和時間。ProPresenter將立即關閉。";
+"REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_info" = "重置為目前日期和時間。ProPresenter將立即關閉。";
 /* Alert quit button title for when the user has changed their system clock */
 "REGISTRATION_ERROR_TIME_DISCREPANCY_ALERT_QUIT_title" = "退出ProPresenter";
 
@@ -8164,7 +8166,7 @@
 
 /* Alert shown when the installed version of the application is newer than the license supports */
 "REGISTRATION_LICENSE_VERSION_message" = "授權不支援%@";
-"REGISTRATION_LICENSE_VERSION_info" = "購買ProPresenter訂閱即可使用此無水印版本，或降級到當前授權支援的最新版本。";
+"REGISTRATION_LICENSE_VERSION_info" = "購買ProPresenter訂閱即可使用無水印版本，或降級到目前授權支援的最新版本。";
 
 "REGISTRATION_LICENSE_VERSION_CONTINUE_BUTTON_title" = "使用水印繼續";
 "REGISTRATION_LICENSE_VERSION_SUBSCRIPTION_BUTTIN_title" = "訂閱ProPresenter";
@@ -8211,7 +8213,7 @@
 "CALENDAR_VIEW_PAST_title" = "過去";
 
 /* Title for the current events section */
-"CALENDAR_VIEW_CURRENT_title" = "當前";
+"CALENDAR_VIEW_CURRENT_title" = "目前";
 
 /* Title for the upcoming events section */
 "CALENDAR_VIEW_UPCOMING_title" = "即將到來";
@@ -8223,7 +8225,7 @@
 "CALENDAR_VIEW_EVENT_SCHEDULE_title" = "計劃";
 
 /* Title for the button to jump to the currently triggered event */
-"CALENDAR_VIEW_GO_TO_CURRENT_BUTTON_title" = "前往當前";
+"CALENDAR_VIEW_GO_TO_CURRENT_BUTTON_title" = "前往目前";
 
 /* Tooltips for the button which toggles between showing and hiding recurring events in the event list */
 "CALENDAR_VIEW_SHOW_REOCCURRING_EVENTS_BUTTON_tooltip" = "顯示再次發生的事件";
@@ -8299,8 +8301,8 @@
 "CALENDAR_VIEW_ALERT_CHANGE_REPEAT_EVENT_TYPE_ONLY_THIS_OCCURRENCE_BUTTON_title" = "僅這次發生";
 
 /* Alert message shown when the event's end date is changed before the selected event occurrence is scheduled */
-"CALENDAR_VIEW_ALERT_CHANGE_REPEAT_DATE_END_CHANGE_message" = "在此次發生之前事件結束日期已更改。";
-"CALENDAR_VIEW_ALERT_CHANGE_REPEAT_DATE_END_CHANGE_info" = "這將刪除您當前選取的發生。確定要繼續嗎？";
+"CALENDAR_VIEW_ALERT_CHANGE_REPEAT_DATE_END_CHANGE_message" = "在此行程發生之前更改行程結束日期。";
+"CALENDAR_VIEW_ALERT_CHANGE_REPEAT_DATE_END_CHANGE_info" = "這將刪除您目前選擇的行程。您確定要繼續嗎？";
 
 /* A placeholder menu item showed when the user doesn't have any library playlists */
 "CALENDAR_VIEW_NO_PLAYLISTS_title" = "無播放清單";
@@ -8352,7 +8354,7 @@
 
 /* Alert shown when the user selects a Bible theme that doesn't have any text elements on it */
 "BIBLE_TEMPLATE_INVALID_ALERT_message" = "主題投影片沒有元素";
-"BIBLE_TEMPLATE_INVALID_ALERT_info" = "聖經使用的主題投影片必須含有至少1個元素。";
+"BIBLE_TEMPLATE_INVALID_ALERT_info" = "聖經使用的主題投影片必須含有至少一個元素。";
 
 /* Label shown when there are no search results */
 "BIBLE_HEADER_NO_SEARCH_RESULTS_label" = "無搜尋結果";
@@ -8758,7 +8760,7 @@
 "PRINT_OPTIONS_PRESENTATION_NOTES_title" = "簡報備註";
 
 /* Title for the option to include the current date */
-"PRINT_OPTIONS_PRESENTATION_CURRENT_DATE_title" = "當前日期";
+"PRINT_OPTIONS_PRESENTATION_CURRENT_DATE_title" = "目前日期";
 
 /* Label for the number of columns to print in thumbnail mode */
 "PRINT_OPTIONS_COLUMNS_label" = "列";
@@ -8999,13 +9001,13 @@
 "ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_title" = "雲工作空間";
 
 /* Subtitle for the create workspace "cloud workspace" section of onboarding */
-"ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_subtitle" = "隨時隨地與團隊協作，透過所有裝置實時同步簡報、媒體檔案和設定。[瞭解更多](https://www.renewedvision.com/account/discover-cloud)";
+"ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_subtitle" = "隨時隨地與團隊協作，透過所有裝置即時同步簡報、媒體檔案和設定。[瞭解更多](https://www.renewedvision.com/account/discover-cloud)";
 
 /* Subtitle for the create workspace "cloud workspace" section of onboarding with no hyperlink */
-"ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_NO_HYPERLINK_subtitle" = "透過在所有裝置上實時同步簡報、媒體和設定，隨時隨地與團隊協作。 ";
+"ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_NO_HYPERLINK_subtitle" = "透過在所有裝置上即時同步簡報、媒體和設定，隨時隨地與團隊協作。 ";
 
 /* Title for the button in create workspace "cloud workspace" section of onboarding */
-"ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_BUTTON_title" = "繼續使用雲服務";
+"ONBOARDING_CREATE_WORKSPACE_CLOUD_WORKSPACE_BUTTON_title" = "繼續使用雲端服務";
 
 /* Title for the create workspace "local workspace" section of onboarding */
 "ONBOARDING_CREATE_WORKSPACE_LOCAL_WORKSPACE_title" = "本地工作區";
@@ -9215,10 +9217,10 @@
 "FILE_CONFLICT_SKIP_title" = "跳過";
 
 /* Message shown when the user is trying to import a file with the same name. */
-"FILE_CONFLICT_ALERT_REPLACE_LIBRARY_FILE_message" = "“%@”已經存在於庫中。要使用當前移動的檔案去替換嗎？";
+"FILE_CONFLICT_ALERT_REPLACE_LIBRARY_FILE_message" = "“%@”已經存在於庫中。要使用目前移動的檔案去替換嗎？";
 
 /* Message shown when a media attachment is downloaded, but a media file with that name already exists. */
-"FILE_CONFLICT_ALERT_REPLACE_MEDIA_ATTACHMENT_message" = "“%@”已經存在於Renewed Vision媒體資料夾中。\n要使用當前移動的檔案去替換嗎？";
+"FILE_CONFLICT_ALERT_REPLACE_MEDIA_ATTACHMENT_message" = "“%@”已經存在於Renewed Vision媒體資料夾中。\n要使用目前移動的檔案去替換嗎？";
 
 /* Alert shown when we try to import a missing file */
 "FILE_CONFLICT_ALERT_MISSING_FILE_message" = "缺失檔案";
@@ -9291,13 +9293,13 @@
 "CUE_INSPECTOR_INFO_TAB_DETAILS_label" = "詳情";
 
 /* Label shown for the source of a live video input */
-"CUE_INSPECTOR_INFO_TAB_VIDEO_SOURCE_label" = "影片源";
+"CUE_INSPECTOR_INFO_TAB_VIDEO_SOURCE_label" = "影片來源";
 
 /* Label for the thumbnail */
 "CUE_INSPECTOR_INFO_TAB_THUMBNAIL_label" = "縮圖";
 
 /* Title for the button to set the thumbnail to the current frame */
-"CUE_INSPECTOR_INFO_TAB_SET_TO_CURRENT_FRAME_title" = "設定到當前幀";
+"CUE_INSPECTOR_INFO_TAB_SET_TO_CURRENT_FRAME_title" = "設定到目前幀";
 
 /* Label for the media type */
 "CUE_INSPECTOR_INFO_TAB_TYPE_label" = "類型";
@@ -9799,7 +9801,7 @@
 /* Mac PowerPoint error for when we couldn't create a PDF document from a PowerPoint document */
 "IMPORT_POWERPOINT_ERROR_FAILED_PDF_CREATION_message" = "用以下位置的內容建立PDF文件失敗：%@";
 /* Mac PowerPoint error for when the images resources directory isn't available for some reason */
-"IMPORT_POWERPOINT_ERROR_RESOURCE_DIRECTORY_UNAVAILABLE_message" = "無法獲取有效的圖片源目錄";
+"IMPORT_POWERPOINT_ERROR_RESOURCE_DIRECTORY_UNAVAILABLE_message" = "無法獲取有效的圖片來源目錄";
 /* Mac PowerPoint error for when we can't create a directory for image resources */
 "IMPORT_POWERPOINT_ERROR_FAILED_CREATE_RESOURCE_DIRECTORY_message" = "在此位置建立匯入圖片目錄時出錯：%@";
 /* Mac PowerPoint error for when we can't convert a PDF document into image data */
@@ -10204,7 +10206,7 @@
 "ERROR_SET_LOOP_DURATION" = "請輸入一個正數值的時長秒數。";
 
 /* Alert shown when ProPresenter could not create a DirectX context from any graphics device */
-"DIRECTX_ALERT_message" = "ProPresenter需要1個相容DirectX的顯示卡和驅動。請確保您系統中的顯示卡驅動是最新的。";
+"DIRECTX_ALERT_message" = "ProPresenter需要相容DirectX的顯示卡和驅動程式。請確保您系統中的顯示卡驅動程式是最新的。";
 
 /* Title for file input/output errors */
 "FILEIO_ERROR_title" = "檔案初始化錯誤";
@@ -10275,14 +10277,14 @@
 "TEXT_INSPECTOR_TEXT_BUILDS_WITH_TEXT_CUT_OUT_ENABLED_ALERT_info" = "您希望停用文字剪下以啟用文字建立嗎？";
 
 /* An alert message telling the user they cannot enable text scrolling because background effect, text cut out or media fill is already enabled. The two are mutually exclusive features. */
-"TEXT_INSPECTOR_SCROLLING_WITH_ADVANCED_TEXT_FILL_ENABLED_ALERT_message" = "已經啟用背景特效，文字剪下或媒體填充時無法再啟用文字滾動";
+"TEXT_INSPECTOR_SCROLLING_WITH_ADVANCED_TEXT_FILL_ENABLED_ALERT_message" = "已經啟用背景特效，文字剪下或媒體填滿時無法再啟用文字滾動";
 /* More information about enabling text scrolling. The user is allowed to click "Yes" to enable text scrolling, but this will disable text builds. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_SCROLLING_WITH_ADVANCED_TEXT_FILL_ENABLED_ALERT_info" = "您希望停用背景特效，文字剪下或媒體填充以啟用文字滾動嗎？";
+"TEXT_INSPECTOR_SCROLLING_WITH_ADVANCED_TEXT_FILL_ENABLED_ALERT_info" = "您希望停用背景特效，文字剪下或媒體填滿以啟用文字滾動嗎？";
 
 /* An alert message telling the user they cannot enable background effect, text cut out or media fill because text scrolling is already enabled. The two are mutually exclusive features. */
-"TEXT_INSPECTOR_ADVANCED_TEXT_FILL_WITH_SCROLLING_ENABLED_ALERT_message" = "已經啟用文字滾動時無法再啟用背景特效，文字剪下或媒體填充";
+"TEXT_INSPECTOR_ADVANCED_TEXT_FILL_WITH_SCROLLING_ENABLED_ALERT_message" = "已經啟用文字滾動時無法再啟用背景特效，文字剪下或媒體填滿";
 /* More information bout enabling text builds. The user is allowed to click "Yes" to enable text builds, but this will disable text scrolling. If they click "No", then everything is cancelled. */
-"TEXT_INSPECTOR_ADVANCED_TEXT_FILL_WITH_SCROLLING_ENABLED_ALERT_info" = "您希望停用文字滾動以啟用背景特效，文字剪下或媒體填充嗎？";
+"TEXT_INSPECTOR_ADVANCED_TEXT_FILL_WITH_SCROLLING_ENABLED_ALERT_info" = "您希望停用文字滾動以啟用背景特效，文字剪下或媒體填滿嗎？";
 
 
 /* Tooltip for the search button in an unlinked placeholder or planning center item header */
@@ -10329,7 +10331,7 @@
 /* Title for when there is no device selected */
 "TIMECODE_POPUP_NODEVICE_title" = "無裝置";
 /* Title for device selection when no audio source should be used */
-"TIMECODE_POPUP_NO_AUDIO_SOURCE_label" = "- 無音訊源 -";
+"TIMECODE_POPUP_NO_AUDIO_SOURCE_label" = "- 無音訊來源 -";
 /* String which contains the document's name and then the cue's name. Like so: "Document - Cue 1" */
 "TIMECODE_WINDOW_CUE_IDENTIFIER_title" = "%@ - %@";
 /* Timecode status when playback is stopped */
@@ -10377,9 +10379,9 @@
 /* Background Loops Text used to display the number of Background loops contained in a Media Pack (plural) */
 "PROCONTENT_DOWNLOAD_DIALOG_BACKGROUND_LOOPS_PLURAL_title" = "%i背景循環";
 /* Background Loops Text used to display the number of Countdowns contained in a Media Pack (singular) */
-"PROCONTENT_DOWNLOAD_DIALOG_COUNTDOWNS_SINGULAR_title" = "%i倒計時";
+"PROCONTENT_DOWNLOAD_DIALOG_COUNTDOWNS_SINGULAR_title" = "%i倒數計時";
 /* Background Loops Text used to display the number of Countdowns contained in a Media Pack (plural) */
-"PROCONTENT_DOWNLOAD_DIALOG_COUNTDOWNS_PLURAL_title" = "%i倒計時";
+"PROCONTENT_DOWNLOAD_DIALOG_COUNTDOWNS_PLURAL_title" = "%i倒數計時";
 /* Background Loops Text used to display the number of Image stills contained in a Media Pack (singular) */
 "PROCONTENT_DOWNLOAD_DIALOG_IMAGE_STILLS_SINGULAR_title" = "%i圖片靜止";
 /* Background Loops Text used to display the number of Image stills contained in a Media Pack (plural) */
@@ -10509,7 +10511,7 @@
 /* Alert message text for the cloud download alert shown at app launch when downloading essential content */
 "UBIQUITY_ICLOUD_ESSENTIALS_message" = "下載遠端內容";
 /* Alert information text for the cloud download alert shown at app launch when downloading essential content */
-"UBIQUITY_ICLOUD_ESSENTIALS_info" = "顯示目錄的部分重要部分儲存在第三方雲服務中，現在即將下載。";
+"UBIQUITY_ICLOUD_ESSENTIALS_info" = "部分重要內容儲存在第三方雲端服務中，現在將會下載。";
 
 /* Title of the Blend Grid test pattern in the test pattern window */
 "BLEND_GRID_TEST_PATTERN_title" = "混合網格";
@@ -10982,7 +10984,7 @@
 /* The title of the button in the activation code window to submit the code to the server for validation */
 "SETTINGS_ACCOUNT_CONFIRMATION_CODE_SUBMIT_title" = "提交";
 /* Label shown in Account tab of the Settings window for the current seat state */
-"SETTINGS_ACCOUNT_CURRENT_SEAT_STATE_label" = "當前席位狀態";
+"SETTINGS_ACCOUNT_CURRENT_SEAT_STATE_label" = "目前席位狀態";
 /* Label shown in Account tab of the Settings window for the device name */
 "SETTINGS_ACCOUNT_DEVICE_NAME_label" = "裝置名稱";
 /* Title shown in Account tab of the Settings window for the download previous version button title */
@@ -11404,7 +11406,7 @@
 /* A title for allowing to select video input device */
 "SETTINGS_INPUTS_VIDEO_INPUT_DEVICE_title" = "裝置";
 /* A title for allowing to select video input audio source */
-"SETTINGS_INPUTS_VIDEO_INPUT_AUDIO_SOURCE_title" = "音訊源";
+"SETTINGS_INPUTS_VIDEO_INPUT_AUDIO_SOURCE_title" = "音訊來源";
 /* A title for allowing to set the video input audio delay */
 "SETTINGS_INPUTS_VIDEO_INPUT_AUDIO_DELAY_title" = "音訊延遲";
 /* A title for allowing to set the video input audio level */
@@ -11442,7 +11444,7 @@
 /* the definition of the mode in the auto off state */
 "SETTINGS_INPUTS_AUDIO_INPUT_MODE_AUTO_OFF_definition" = "當帶有音訊的前景影片在播放時自動關閉音訊輸入。";
 /* A title for allowing to change the audio input device source */
-"SETTINGS_INPUTS_AUDIO_INPUT_SOURCE_title" = "源";
+"SETTINGS_INPUTS_AUDIO_INPUT_SOURCE_title" = "來源";
 /* A title for the AirCast Display Name shown to other devices */
 "SETTINGS_INPUTS_AUDIO_INPUT_AIRPLAY_DISPLAY_NAME_title" = "AirCast 顯示名稱";
 /* The placeholder text for allowing to rename the AirCast Display Name video input */
@@ -11520,7 +11522,7 @@
 /* Tooltip for the button that removes the custom thumbnail */
 "SETTINGS_INPUTS_VIDEO_CLEAR_THUMBNAIL_tooltip" = "清除縮圖";
 /* the menu item in the audio device popup button */
-"SETTINGS_INPUT_AUDIO_NO_DEVICE_MENU_title" = "- 無音訊源 -";
+"SETTINGS_INPUT_AUDIO_NO_DEVICE_MENU_title" = "- 無音訊來源 -";
 /* the menu item in the video device popup button */
 "SETTINGS_INPUT_VIDEO_AUDIO_DEFAULT_DEVICE_MENU_title" = "影片（嵌入式）";
 /* title for the audio source video device header in the audio input detail view */
@@ -11560,7 +11562,7 @@
 /* The label used in the Device Settings page to label the Auto Reconnect control */
 "SETTINGS_DEVICE_SETTINGS_PAGE_DEVICE_AUTO_RECONNECT_label" = "自動重新連線";
 /* The label used in the Device Settings page to label the Sources for the device */
-"SETTINGS_DEVICE_SETTINGS_PAGE_DEVICE_SOURCES_label" = "源";
+"SETTINGS_DEVICE_SETTINGS_PAGE_DEVICE_SOURCES_label" = "來源";
 /* The label used in the Device Settings page to label the Destination for the device */
 "SETTINGS_DEVICE_SETTINGS_PAGE_DEVICE_DESTINATIONS_label" = "終端";
 /* The label used in the Device Settings page to mark the Delete Device button */
@@ -11815,13 +11817,13 @@
 "SETTINGS_DEVICES_DMX_MAP_GO_TO_BEGINNING_TIMELINE_description" = "在啟用中的簡報中簡報時間軸回到開始";
 
 /* The title for the button that automatically sets MIDI values for each action ProPresenter can handle */
-"SETTINGS_DEVICES_MIDI_MAP_AUTO_FILL_title" = "自動填充";
+"SETTINGS_DEVICES_MIDI_MAP_AUTO_FILL_title" = "自動填滿";
 
 /* The description for the button that automatically sets MIDI values for each action. The user provides a starting value (number) and clicks the button to automatically set values for all actions. */
-"SETTINGS_DEVICES_MIDI_MAP_AUTO_FILL_label" = "輸入自動填充欄位的起始備註編號。";
+"SETTINGS_DEVICES_MIDI_MAP_AUTO_FILL_label" = "輸入自動填滿欄位的起始備註編號。";
 
 /* The title for the button that automatically sets MIDI values for each action based on the first value provided for each section. */
-"SETTINGS_DEVICES_MIDI_MAP_AUTO_FILL_FIRST_VALUE_title" = "使用每個表格的第一個值進行自動填充";
+"SETTINGS_DEVICES_MIDI_MAP_AUTO_FILL_FIRST_VALUE_title" = "使用每個表格的第一個值進行自動填滿";
 
 /* The header label for a section of commands which clear various things from the output */
 "SETTINGS_DEVICES_MIDI_MAP_CLEAR_COMMANDS_HEADER_label" = "清除命令";
@@ -11909,7 +11911,7 @@
 /* Alert message text for when a user enters an invalid MIDI autofill note number */
 "SETTINGS_DEVICES_MIDI_MAP_INVALID_AUTOFILL_VALUE_ALERT_message" = "您輸入的值無效";
 /* Alert details for when a user enters an invalid MIDI autofill note number */
-"SETTINGS_DEVICES_MIDI_MAP_INVALID_AUTOFILL_VALUE_ALERT_info" = "此自動填充值過高。自動填充的起始音符值範圍是0到99。";
+"SETTINGS_DEVICES_MIDI_MAP_INVALID_AUTOFILL_VALUE_ALERT_info" = "此自動填滿值過高。自動填滿的起始音符值範圍是0到99。";
 
 /* Alert message text for when a user enters an invalid MIDI note number */
 "SETTINGS_DEVICES_MIDI_MAP_INVALID_NOTE_VALUE_message" = "您輸入的值無效";
@@ -11979,7 +11981,7 @@
 /* Message shown when adding an invalid IP */
 "SETTINGS_PAGE_NETWORK_LINK_INVALID_IP_ERROR_message" = "無效IP";
 /* Info shown when adding yourself to your group. */
-"SETTINGS_PAGE_NETWORK_LINK_INVALID_IP_ERROR_info" = "無法新增連線至當前的機器。";
+"SETTINGS_PAGE_NETWORK_LINK_INVALID_IP_ERROR_info" = "無法新增連線至目前的機器。";
 /* Message shown when an unexpected error happens adding a connection. */
 "SETTINGS_PAGE_NETWORK_LINK_UNEXPECTED_ERROR_message" = "意外錯誤";
 /* Info shown when an unexpected error happens adding a connection. The first "%@" is the IP address we tried to connect to. The second "%@" is the port number. */
@@ -12013,9 +12015,9 @@
 /* The title for toggling to manage media automatically */
 "SETTINGS_MEDIA_MANAGE_MEDIA_AUTOMATICALLY_title" = "自動管理媒體";
 /* The description for toggling to manage media automatically */
-"SETTINGS_MEDIA_MANAGE_MEDIA_AUTOMATICALLY_description" = "這將把匯入的媒體檔案實際拷貝到媒體資原始檔夾中，防止原始檔案路徑被編輯時缺失任何媒體。";
+"SETTINGS_MEDIA_MANAGE_MEDIA_AUTOMATICALLY_description" = "這將把匯入的媒體檔案實際拷貝到媒體資源資料夾中，防止原始檔案路徑被編輯時缺失任何媒體。";
 /* The description for toggling to manage media automatically with cloud workspaces */
-"SETTINGS_MEDIA_CLOUD_MANAGE_MEDIA_AUTOMATICALLY_description" = "這將實際拷貝匯入的媒體檔案到媒體資原始檔夾，防止任何媒體在編輯原始檔案路徑時丟失。 雲端工作區需要自動管理媒體。";
+"SETTINGS_MEDIA_CLOUD_MANAGE_MEDIA_AUTOMATICALLY_description" = "這將實際拷貝匯入的媒體檔案到媒體資源資料夾，防止任何媒體在編輯原始檔案路徑時丟失。 雲端工作區需要自動管理媒體。";
 /* The title for toggling to relink missing media with alternative paths */
 "SETTINGS_MEDIA_MISSING_MEDIA_AUTO_RELINK_title" = "使用替換路徑重新關聯缺失的媒體";
 /* The description for toggling to relink missing media with alternative paths */
@@ -12059,7 +12061,7 @@
 /* Title for the downloads option */
 "SETTINGS_MEDIA_SEARCH_PATH_OPTION_DOWNLOADS_title" = "下載";
 /* Title for the desktop option */
-"SETTINGS_MEDIA_SEARCH_PATH_OPTION_DESKTOP_title" = "桌上型電腦";
+"SETTINGS_MEDIA_SEARCH_PATH_OPTION_DESKTOP_title" = "桌面";
 /* Title for the videos folder option */
 "SETTINGS_MEDIA_SEARCH_PATH_OPTION_VIDEOS_title" = "影片";
 /* Title for the videos folder option on Mac */
@@ -12069,17 +12071,17 @@
 /* Title for the picture folder option */
 "SETTINGS_MEDIA_SEARCH_PATH_OPTION_PICTURES_title" = "圖片";
 /* Title for the home option */
-"SETTINGS_MEDIA_SEARCH_PATH_OPTION_HOME_title" = "主頁";
+"SETTINGS_MEDIA_SEARCH_PATH_OPTION_HOME_title" = "使用者資料夾";
 /* Title for the show folder option */
 "SETTINGS_MEDIA_SEARCH_PATH_OPTION_SHOW_title" = "顯示目錄";
 /* Title for the shared files directory */
 "SETTINGS_MEDIA_SEARCH_PATH_OPTION_SHARED_title" = "已分享";
 /* Title for the boot volume option */
-"SETTINGS_MEDIA_SEARCH_PATH_OPTION_BOOT_VOLUME_title" = "啟動卷";
+"SETTINGS_MEDIA_SEARCH_PATH_OPTION_BOOT_VOLUME_title" = "啟動磁碟";
 /* Title for the application support folder option */
-"SETTINGS_MEDIA_SEARCH_PATH_OPTION_APP_SUPPORT_title" = "應用支援";
+"SETTINGS_MEDIA_SEARCH_PATH_OPTION_APP_SUPPORT_title" = "應用程式支援";
 /* Title for any external drives. Typically this would be a USB drive. */
-"SETTINGS_MEDIA_SEARCH_PATH_OPTION_EXTERNAL_VOLUME_title" = "外部音量";
+"SETTINGS_MEDIA_SEARCH_PATH_OPTION_EXTERNAL_VOLUME_title" = "外接磁碟";
 /* Title for the clean up unlinked media second of the media settings page. */
 "SETTINGS_MEDIA_CLEANUP_UNLINKED_MEDIA_title" = "清理未關聯媒體";
 /* Alternate titles for the media cleanup settings analytics. This is mainly used as synonyms for searching. */
@@ -12405,7 +12407,7 @@
 /* A title for the sync repository */
 "SETTINGS_SYNC_REPOSITORY_title" = "資源庫";
 /* A description for the sync repository */
-"SETTINGS_SYNC_REPOSITORY_description" = "到當前已安裝驅動的路徑";
+"SETTINGS_SYNC_REPOSITORY_description" = "到目前已安裝驅動的路徑";
 /* A title for the sync direction */
 "SETTINGS_SYNC_DIRECTION_title" = "同步方向";
 /* Title for the option to sync down from the repository */
@@ -12630,7 +12632,7 @@
 "TOOLBAR_EDITOR_INSERT_WEB_OBJECT_tooltip" = "插入網頁物件";
 
 /* The tooltip used for the editor toolbar for inserting a current slide object */
-"TOOLBAR_EDITOR_INSERT_CURRENT_SLIDE_OBJECT_tooltip" = "插入當前投影片物件";
+"TOOLBAR_EDITOR_INSERT_CURRENT_SLIDE_OBJECT_tooltip" = "插入目前投影片物件";
 
 /* The tooltip used for the editor toolbar for inserting a next slide object */
 "TOOLBAR_EDITOR_INSERT_NEXT_SLIDE_OBJECT_tooltip" = "插入下一個投影片物件";
@@ -12666,7 +12668,7 @@
 "TOOLBAR_EDITOR_WEB_label" = "網路";
 
 /* The label shown beneath the current slide button for the editor toolbar for inserting a current slide object */
-"TOOLBAR_EDITOR_CURRENT_SLIDE_label" = "當前投影片";
+"TOOLBAR_EDITOR_CURRENT_SLIDE_label" = "目前投影片";
 
 /* The label shown beneath the next slide button for the editor toolbar for inserting a next slide object */
 "TOOLBAR_EDITOR_NEXT_SLIDE_label" = "下一個投影片";
@@ -12708,7 +12710,7 @@
 "TOOLBAR_EDITOR_SHAPE_MENU_HEADER_title" = "形狀";
 
 /* The title of the header of the current slide menu in the editor toolbar */
-"TOOLBAR_EDITOR_CURRENT_SLIDE_MENU_HEADER_title" = "當前投影片";
+"TOOLBAR_EDITOR_CURRENT_SLIDE_MENU_HEADER_title" = "目前投影片";
 
 /* The title of the header of the next slide menu in the editor toolbar */
 "TOOLBAR_EDITOR_NEXT_SLIDE_MENU_HEADER_title" = "下一個投影片";
@@ -12886,7 +12888,7 @@
 /* The action button title on the import legacy workspace confirmation dialog */
 "LOCALWORKSPACE_IMPORT_LEGACY_FOLDER_DIALOG_IMPORT_button" = "匯入";
 /* The error that is shown to the user if they try to delete the active workspace */
-"LOCALWORKSPACE_DELETE_ACTIVE_WORKSPACE_ERROR_title" = "無法刪除當前活動的工作區。";
+"LOCALWORKSPACE_DELETE_ACTIVE_WORKSPACE_ERROR_title" = "無法刪除目前活動的工作區。";
 /* The menu item title for Duplicate */
 "LOCALWORKSPACE_DUPLICATE_WORKSPACE_MENU_ITEM_title" = "Duplicate…";
 /* The menu item title for Rename */
@@ -13195,7 +13197,7 @@
 /* title for cloud onboarding returning users value page */
 "CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_title" = "雲";
 /* description for cloud onboarding returning users value page */
-"CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_description" = "隨時隨地與團隊協作，透過所有裝置實時同步簡報、媒體檔案和設定。[瞭解更多](https://www.renewedvision.com/account/discover-cloud)";
+"CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_description" = "隨時隨地與團隊協作，透過所有裝置即時同步簡報、媒體檔案和設定。[瞭解更多](https://www.renewedvision.com/account/discover-cloud)";
 /* learn more button text for cloud onboarding returning users value page */
 "CLOUD_ONBOARDING_RETURNING_USERS_VALUE_PAGE_learn_more" = "瞭解更多";
 /* title for easy collaboration section in cloud onboarding returning users value page */
@@ -13232,7 +13234,7 @@
 /* convert to cloud button for cloud onboarding returning users options page */
 "CLOUD_ONBOARDING_RETURNING_USERS_CONVERT_TO_CLOUD_button" = "轉換為雲";
 /* description letting the user know the cloud plan they will be on when converting */
-"CLOUD_ONBOARDING_RETURNING_USERS_CONVERT_TO_CLOUD_description" = "轉換當前工作區將使您的組織保持在";
+"CLOUD_ONBOARDING_RETURNING_USERS_CONVERT_TO_CLOUD_description" = "轉換目前工作區將使您的組織保持在";
 /* disclaimer for converting to cloud in cloud onboarding returning users options page */
 "CLOUD_ONBOARDING_RETURNING_USERS_CONVERT_TO_CLOUD_disclaimer" = "若貴機構連續30天超出使用限額，我們將自動為您升級至更高套餐。在開始計費前，我們會提前通知您。";
 /* Basic plan subscription name */
@@ -13291,7 +13293,7 @@
 /* cloud onboarding pricing API error title */
 "CLOUD_ONBOARDING_ERROR_ALERT_title" = "無法載入定價資訊";
 /* cloud onboarding pricing API error message */
-"CLOUD_ONBOARDING_ERROR_ALERT_message" = "我們無法檢索您的雲服務計劃詳情。請稍後重試或暫時跳過此步驟。";
+"CLOUD_ONBOARDING_ERROR_ALERT_message" = "我們無法檢索您的雲端服務計劃詳情。請稍後重試或暫時跳過此步驟。";
 /* cloud onboarding pricing API error retry API call button title */
 "CLOUD_ONBOARDING_ERROR_ALERT_try_again" = "重試";
 /* cloud onboarding pricing API error skip onboarding flow button title */
@@ -13329,7 +13331,7 @@
 "UNDO_ACTIONS_CLEARED_info" = "對 %@ 的遠端修改已實施，導致您無法撤銷任何先前操作。";
 
 /* the main text of the cloud coming soon window that encourages the user to start using the cloud features */
-"CLOUD_COMING_SOON_PARAGRAPH_1" = "隨時隨地與團隊協作，所有裝置實時同步。\n搶先體驗雲服務，比公眾更早使用。";
+"CLOUD_COMING_SOON_PARAGRAPH_1" = "隨時隨地與團隊協作，所有裝置即時同步。\n搶先體驗雲端服務，比大眾更早使用。";
 /* the fine print at the bottom of the cloud coming soon window */
 "CLOUD_COMING_SOON_PARAGRAPH_2" = "在搶先體驗期間，所有云儲存方案均可免費試用。搶先體驗期結束後，\n您的雲端儲存方案可能產生的費用將開始計費。\n在產生任何潛在費用前，您將收到通知。";
 /* one of three actions the user can take, this one to learn more about the cloud features */
@@ -13343,5 +13345,5 @@
 /* the secondary title of the cloud coming soon window */
 "CLOUD_COMING_SOON_COMING_SOON_title" = "即將推出";
 /* the title in the settings cell for cloud coming soon */
-"CLOUD_COMING_SOON_SETTINGS_title" = "隨時隨地協同工作，透過實時同步在所有裝置上共享簡報、媒體檔案和設定。";
+"CLOUD_COMING_SOON_SETTINGS_title" = "隨時隨地協同工作，透過即時同步在所有裝置上共享簡報、媒體檔案和設定。";
 
