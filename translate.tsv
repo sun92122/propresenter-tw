@@ -5122,7 +5122,7 @@ BIBLE_HEADER_OPTIONS_BUTTON_title	選項	Title for button that opens the bible o
 		
 BIBLE_HEADER_LICENSE_BUTTON_title	授權	Title for the button that open the bible license info view
 		
-BIBLE_HEADER_WITH_VERSE_title	帶有主歌	Title for the option to include the reference with the verse text
+BIBLE_HEADER_WITH_VERSE_title	帶有經節	Title for the option to include the reference with the verse text
 		
 BIBLE_HEADER_UNTITLED_TEXT_BOX_title	（未命名文字框）	Placeholder title for a text box that doesn't have its own title
 		
@@ -5136,19 +5136,19 @@ BIBLE_FOOTER_SAVE_AS_MENU_PLAYLIST_title	儲存到播放清單	Title for the sav
 		
 BIBLE_FOOTER_ADD_VERSE_BUTTON_title	節	Title for the buttons that add either the next or previous verse. These are accompanied by an image arrow.
 		
-BIBLE_FOOTER_ADD_NEXT_VERSE_BUTTON_tooltip	新增下一個主歌	Tooltip for the footer button that adds the next verse to the range of selected scripture
+BIBLE_FOOTER_ADD_NEXT_VERSE_BUTTON_tooltip	新增下一節	Tooltip for the footer button that adds the next verse to the range of selected scripture
 		
-BIBLE_FOOTER_ADD_PREVIOUS_VERSE_BUTTON_tooltip	新增上一個主歌	Tooltip for the footer button that adds the previous verse to the range of selected scripture
+BIBLE_FOOTER_ADD_PREVIOUS_VERSE_BUTTON_tooltip	新增上一節	Tooltip for the footer button that adds the previous verse to the range of selected scripture
 		
 BIBLE_SETTINGS_SLIDE_OPTIONS_TAB_title	投影片選項	Title for the slide options tab
 		
-BIBLE_SETTINGS_SLIDE_OPTIONS_SHOW_VERSE_NUMBERS_title	顯示主歌編號	Title for the option to show verse numbers
+BIBLE_SETTINGS_SLIDE_OPTIONS_SHOW_VERSE_NUMBERS_title	顯示經節編號	Title for the option to show verse numbers
 		
-BIBLE_SETTINGS_SLIDE_OPTIONS_SHOW_VERSE_NUMBERS_tooltip	在每個主歌的起始都顯示主歌編號上標。	Tooltip for the option to show verse numbers
+BIBLE_SETTINGS_SLIDE_OPTIONS_SHOW_VERSE_NUMBERS_tooltip	在每一經節的起始都顯示經節編號上標。	Tooltip for the option to show verse numbers
 		
-BIBLE_SETTINGS_SLIDE_OPTIONS_BREAK_ON_NEW_VERSE_title	分隔新主歌	Title for the option to break on new verse
+BIBLE_SETTINGS_SLIDE_OPTIONS_BREAK_ON_NEW_VERSE_title	每節換頁	Title for the option to break on new verse
 		
-BIBLE_SETTINGS_SLIDE_OPTIONS_BREAK_ON_NEW_VERSE_tooltip	每個主歌都啟用一個新的投影片。	Tooltip for the option to break on new verse
+BIBLE_SETTINGS_SLIDE_OPTIONS_BREAK_ON_NEW_VERSE_tooltip	每一經節都啟用一張新投影片。	Tooltip for the option to break on new verse
 		
 BIBLE_SETTINGS_SLIDE_OPTIONS_DISPLAY_TRANSLATION_title	顯示翻譯	Title for the option to display the bible's translation
 		
@@ -5158,9 +5158,9 @@ BIBLE_SETTINGS_SLIDE_OPTIONS_PRESERVE_FONT_COLOR_title	保留字型色	Title for
 		
 BIBLE_SETTINGS_SLIDE_OPTIONS_PRESERVE_FONT_COLOR_tooltip	使用聖經的字型色替換了主題的字型色。這將保留紅色的文字。	Tooltip for the option to preserve font color
 		
-BIBLE_SETTINGS_SLIDE_OPTIONS_VERSE_REFERENCE_title	主歌引用	Title for the verse reference option
+BIBLE_SETTINGS_SLIDE_OPTIONS_VERSE_REFERENCE_title	經節引用	Title for the verse reference option
 		
-BIBLE_SETTINGS_SLIDE_OPTIONS_VERSE_REFERENCE_tooltip	在每張投影片上都新增該主歌的引用。	Tooltip for the button that selects the verse reference option
+BIBLE_SETTINGS_SLIDE_OPTIONS_VERSE_REFERENCE_tooltip	在每張投影片上都新增該經節的引用。	Tooltip for the button that selects the verse reference option
 		
 BIBLE_SETTINGS_SLIDE_OPTIONS_PASSAGE_EACH_title	每張投影片一段	Title for including the passage on each slide
 		
@@ -5201,10 +5201,10 @@ BIBLE_LOADING_label	正在載入…	Label for when Bibles are being loaded
 		
 BIBLE_SETTINGS_ERROR_CREATING_BIBLES_DIRECTORY_ALERT_message	無法在磁碟上儲存下載的聖經，因為終端目錄無法建立。	Alert shown when ProPresenter tries to download a Bible but cannot create the required directory to store that Bible in.
 		
-BIBLE_SETTINGS_FORCE_BREAK_ON_NEW_VERSE_ALERT_message	分隔新主歌	Alert shown when the user selects multiple translations but doesn't have the "Break on new verse" option selected. This is shown before the option is automatically enabled.
+BIBLE_SETTINGS_FORCE_BREAK_ON_NEW_VERSE_ALERT_message	每節換頁	Alert shown when the user selects multiple translations but doesn't have the "Break on new verse" option selected. This is shown before the option is automatically enabled.
 BIBLE_SLIDE_GENERATION_CANCELLED_title	投影片生成已取消！	Shown in bibles when user cancels generating bible slides .
 		
-BIBLE_SETTINGS_FORCE_BREAK_ON_NEW_VERSE_ALERT_info	目前，分隔新主歌的選項未啟用。當有多條譯文時，才能透過分隔新主歌來生成投影片。	
+BIBLE_SETTINGS_FORCE_BREAK_ON_NEW_VERSE_ALERT_info	目前，每節換頁的選項未啟用。當有多種譯本時，才能透過每節換頁來生成投影片。	
 		
 BIBLE_ADD_TRANSLATION_ALL_BIBLES_USED_ALERT_message	全部可用的聖經都在使用中。	Alert shown when the user tries to install a Bible translation but doesn't have any more available licenses for that translation.
 BIBLE_ADD_TRANSLATION_ALL_BIBLES_USED_ALERT_info	如果想要新增另一種譯文，請安裝更多聖經。	
