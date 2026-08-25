@@ -46,7 +46,7 @@
 | Alternate         | 替代         |
 | Announcement      | 公告         |
 | Arrange           | 排列         |
-| Arrangement       | 改編         |
+| Arrangement       | 編排         |
 | Aspect Ratio      | 長寬比       |
 | Assignment        | 分配         |
 | Audience          | 觀眾         |

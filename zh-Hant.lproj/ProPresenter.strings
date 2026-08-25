@@ -917,7 +917,7 @@
 /* Title for menu item that sets text to be vertically middle/center aligned */
 "MAIN_MENU_EDITOR_TEXT_ALIGNMENT_MIDDLE_title" = "中部對齊";
 /* Title for menu item that contains a submenu to modify the element's arrangement within the current slide */
-"MAIN_MENU_EDITOR_ARRANGEMENT_SUBMENU_title" = "改編";
+"MAIN_MENU_EDITOR_ARRANGEMENT_SUBMENU_title" = "編排";
 /* Title for menu item that moves the selected item up by one in the z-order */
 "MAIN_MENU_EDITOR_ARRANGEMENT_BRING_FORWARD_title" = "上移一層";
 /* Title for menu item that moves the selected item to the top of the z-order */
@@ -1259,7 +1259,7 @@
 /* Undo title for when the user changes the playlist item source */
 "UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM" = "設定播放清單項目來源";
 /* Undo title for when the user changes the show arrangement option */
-"UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM_SHOW_ARRANGEMENT" = "設定顯示改編";
+"UNDO_DATA_LINK_TEXT_PLAYLIST_ITEM_SHOW_ARRANGEMENT" = "設定顯示編排";
 /* Undo title for when the user changes auto advance source type */
 "UNDO_DATA_LINK_TEXT_AUTO_ADVANCE_SOURCE" = "設定自動換片來源";
 /* Undo title for when the user customizes the display format of the auto advance time remaining */
@@ -1547,7 +1547,7 @@
 /* Undo title for when the user sets up a slide show on a presentation */
 "UNDO_DOCUMENT_PRESENTATION_SET_SLIDE_SHOW_DURATION" = "設定投影片顯示時長";
 /* Undo title for when the user changes the presentation's arrangement */
-"UNDO_DOCUMENT_PRESENTATION_SET_ARRANGEMENT" = "設定選取的改編";
+"UNDO_DOCUMENT_PRESENTATION_SET_ARRANGEMENT" = "設定選取的編排";
 /* Undo title for when the user sets the document to display as a presentation or an announcement */
 "UNDO_DOCUMENT_PRESENTATION_SET_CONTENT_DESTINATION" = "設定內容終端";
 /* Undo title for when the user changes the presentation's chord chart */
@@ -1573,19 +1573,19 @@
 /* Undo title for when the user moves multiple groups within a presentation */
 "UNDO_DOCUMENT_PRESENTATION_GROUP_MOVE_plural" = "移動群組";
 /* Undo title for when the user adds an arrangement to a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD" = "新增改編";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD" = "新增編排";
 /* Undo title for when the user adds multiple arrangements to a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD_plural" = "新增改編";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_ADD_plural" = "新增編排";
 /* Undo title for when the user removes an arrangement from a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE" = "移除改編";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE" = "移除編排";
 /* Undo title for when the user removes multiple arrangements from a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_plural" = "移除改編";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_plural" = "移除編排";
 /* Undo title for when the user removes all arrangements from a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_ALL" = "移除全部改編";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_REMOVE_ALL" = "移除全部編排";
 /* Undo title for when the user sets the arrangements in a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_SET" = "設定改編";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_SET" = "設定編排";
 /* Undo title for when the user moves an arrangement within a presentation */
-"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_MOVE" = "移動改編";
+"UNDO_DOCUMENT_PRESENTATION_ARRANGEMENT_MOVE" = "移動編排";
 
 /* Undo title for when the user enables or disables the slide */
 "UNDO_DOCUMENT_PRESENTATION_SLIDE_SET_ENABLED" = "設定投影片已啟用";
@@ -1762,7 +1762,7 @@
 /* Undo title for when the user renames a ProScreen */
 "UNDO_SCREEN_SET_NAME" = "設定ProScreen名稱";
 /* Undo title for when the user changes the arrangement of outputs within a ProScreen */
-"UNDO_SCREEN_SET_ARRANGEMENT_TYPE" = "設定改編類型";
+"UNDO_SCREEN_SET_ARRANGEMENT_TYPE" = "設定編排類型";
 /* Undo title for when the user changes the background color of a ProScreen */
 "UNDO_SCREEN_SET_BACKGROUND_COLOR" = "設定螢幕背景顏色";
 /* Undo title for when the user enables or disables the background color of a ProScreen */
@@ -3518,7 +3518,7 @@
 /* Title for a menu item with specific links to the next slide's group text */
 "TEXT_LINK_GROUP_NAME_NEXT_SLIDE_title" = "下一個投影片";
 /* Title for a menu item with specific links to the next group text */
-"TEXT_LINK_GROUP_NAME_NEXT_GROUP_title" = "改編中的下一個";
+"TEXT_LINK_GROUP_NAME_NEXT_GROUP_title" = "編排中的下一個";
 /* Title for a menu item for current slide label data link in stage editor */
 "TEXT_LINK_SLIDE_LABEL_CURRENT_SLIDE_title" = "目前投影片";
 /* Title for a menu item for next slide label data link in stage editor */
@@ -3546,7 +3546,7 @@
 /* Placeholder for a text link to the current playlist */
 "TEXT_LINK_PLAYLIST_ITEM_PARENT_PLAYLIST_PLACEHOLDER_title" = "播放清單名稱";
 /* Name for the option to display the arrangement name along with the playlist item */
-"TEXT_LINK_PLAYLIST_ITEM_SHOW_ARRANGEMENT_title" = "顯示改編";
+"TEXT_LINK_PLAYLIST_ITEM_SHOW_ARRANGEMENT_title" = "顯示編排";
 /* Placeholder for a text link to either the current or next playlist item */
 "TEXT_LINK_PLAYLIST_ITEM_PLACEHOLDER_title" = "播放清單項目名稱";
 /* Placeholder for a text link to either the current or next playlist header */
@@ -4123,7 +4123,7 @@
 "LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_RESIZE_title" = "調整大小";
 
 /* Title for the menu item to change the arrangement of a presentation */
-"LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_ARRANGEMENT_title" = "改編";
+"LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_ARRANGEMENT_title" = "編排";
 
 /* Title for the master arrangement */
 "LIBRARY_PLAYLIST_ITEMS_CONTEXT_MENU_ARRANGEMENT_MASTER_title" = "母版";
@@ -4403,7 +4403,7 @@
 "CLOUD_DOWNLOAD_PRESENTATION_message" = "正在從雲端下載簡報。\n內容即將顯示。";
 
 /* Tooltip for the button to open the arrangements section */
-"PRESENTATION_HEADER_ARRANGEMENTS_tooltip" = "改編";
+"PRESENTATION_HEADER_ARRANGEMENTS_tooltip" = "編排";
 
 /* Tooltip for the button to open the timeline section */
 "PRESENTATION_HEADER_TIMELINE_tooltip" = "時間軸";
@@ -4475,31 +4475,31 @@
 "PRESENTATION_HEADER_ARRANGEMENTS_DEFAULT_GROUP_name" = "群組";
 
 /* Display name for an arrangement that doesn't have a name set */
-"PRESENTATION_HEADER_ARRANGEMENTS_DEFAULT_ARRANGEMENT_name" = "未命名改編";
+"PRESENTATION_HEADER_ARRANGEMENTS_DEFAULT_ARRANGEMENT_name" = "未命名編排";
 
 /* Label shown in the panel when there is no arrangement selected */
-"PRESENTATION_HEADER_ARRANGEMENTS_SELECT_ARRANGEMENT_label" = "母版 - 選擇一個改編來自訂簡報流程。";
+"PRESENTATION_HEADER_ARRANGEMENTS_SELECT_ARRANGEMENT_label" = "母版 - 選擇一個編排來自訂簡報流程。";
 
 /* Label shown in the panel when the selected arrangement has no groups in it */
-"PRESENTATION_HEADER_ARRANGEMENTS_EMPTY_label" = "空改編 - 把群組權杖拖曳到這裡可以開始。";
+"PRESENTATION_HEADER_ARRANGEMENTS_EMPTY_label" = "空編排 - 把群組拖曳到這裡可以開始。";
 
 /* Title for the menu item to return to the presentation's master/default arrangement */
 "PRESENTATION_HEADER_ARRANGEMENTS_MENU_MASTER_title" = "母版";
 
 /* Title for the menu item that opens the new arrangement dialog */
-"PRESENTATION_HEADER_ARRANGEMENTS_MENU_NEW_ARRANGEMENT_title" = "新建改編…";
+"PRESENTATION_HEADER_ARRANGEMENTS_MENU_NEW_ARRANGEMENT_title" = "新建編排…";
 
 /* Title for the menu item that opens arrangement editor. */
-"PRESENTATION_HEADER_ARRANGEMENTS_MENU_EDIT_ARRANGEMENTS_title" = "編輯改編…";
+"PRESENTATION_HEADER_ARRANGEMENTS_MENU_EDIT_ARRANGEMENTS_title" = "編輯編排…";
 
 /* Title for the new arrangement dialog */
-"PRESENTATION_HEADER_ARRANGEMENTS_NEW_ARRANGEMENT_title" = "新建改編";
+"PRESENTATION_HEADER_ARRANGEMENTS_NEW_ARRANGEMENT_title" = "新建編排";
 
 /* Title for the arrangement editor window */
-"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_title" = "%@改編";
+"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_title" = "%@編排";
 
 /* Alert shown when the user tries to create another arrangement with a name that already exists */
-"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_DUPLICATE_NAME_message" = "已經有相同名稱的改編。請選擇其他名稱。";
+"PRESENTATION_HEADER_ARRANGEMENTS_MANAGER_DUPLICATE_NAME_message" = "已經有相同名稱的編排。請選擇其他名稱。";
 
 /* Tooltip for the button to add a slide */
 "PRESENTATION_TOOLBAR_ADD_BUTTON_tooltip" = "新增投影片";
@@ -12237,7 +12237,7 @@
 /* A title for the planning center to show historical service plans */
 "SETTINGS_PLANNING_CENTER_SHOW_HISTORICAL_SERVICE_PLANS_title" = "顯示歷史服務計劃";
 /* A title for the planning center to make arrangements from the sequences */
-"SETTINGS_PLANNING_CENTER_MAKE_ARRANGEMENTS_title" = "從序列中建立改編";
+"SETTINGS_PLANNING_CENTER_MAKE_ARRANGEMENTS_title" = "從序列中建立編排";
 /* A title for the planning center to auto upload linked document/media */
 "SETTINGS_PLANNING_CENTER_AUTO_UPLOAD_title" = "自動上傳簡報和媒體";
 /* A title for the planning center to auto download linked document/media */
@@ -12345,7 +12345,7 @@
 /* A title for the groups settings Page */
 "SETTINGS_GROUPS_PAGE_title" = "群組";
 /* Alternate titles for the groups settings page name. This is mainly used as synonyms for searching. */
-"SETTINGS_GROUPS_PAGE_title_alternate" = "改編、主歌、副歌、橋段、鍵位對應、名稱、顏色";
+"SETTINGS_GROUPS_PAGE_title_alternate" = "編排、主歌、副歌、橋段、鍵位對應、名稱、顏色";
 /* A title for the column header for the group name */
 "SETTINGS_GROUPS_NAME_COLUMN_HEADER_title" = "群組名稱";
 /* A title for the column header for the group color */
