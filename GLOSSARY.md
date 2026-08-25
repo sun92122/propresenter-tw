@@ -37,133 +37,134 @@
 
 ## 詞彙表
 
-| 原文詞彙          | 建議翻譯     |
-| ----------------- | ------------ |
-| Account           | 帳戶         |
-| Action            | 動作         |
-| Active            | 啟用         |
-| All               | 全部         |
-| Alternate         | 替代         |
-| Announcement      | 公告         |
-| Arrange           | 排列         |
-| Arrangement       | 編排         |
-| Aspect Ratio      | 長寬比       |
-| Assignment        | 分配         |
-| Audience          | 觀眾         |
-| Audio             | 音訊         |
-| Audio Track       | 音訊軌道     |
-| Auto Advance Time | 自動前進時間 |
-| Background Color  | 背景顏色     |
-| Behavior          | 行為         |
-| Blend             | 混合         |
-| Bold              | 粗體         |
-| Bound             | 邊界         |
-| Break             | 中斷         |
-| Build             | 構建         |
-| Bundle            | 套件         |
-| Capture           | 擷取         |
-| Change            | 變更         |
-| Character Spacing | 字元間距     |
-| Clear             | 清除         |
-| Color             | 顏色         |
-| Communication     | 通訊         |
-| Configuration     | 配置         |
-| Convert           | 轉換         |
-| Copy              | 拷貝         |
-| Corner Pinning    | 邊角定位     |
-| Create            | 建立         |
-| Cue               | 提示         |
-| Description       | 描述         |
-| Display Element   | 顯示元素     |
-| Document          | 文件         |
-| Duplicate         | 複製         |
-| Duration          | 持續時間     |
-| Easy              | 簡易         |
-| Edge              | 邊緣         |
-| Edge Blend        | 邊緣混合     |
-| Effect            | 效果         |
-| Elapsed time      | 經過時間     |
-| Element           | 元素         |
-| Event             | 事件         |
-| Feathering        | 羽化         |
-| Fill              | 填充         |
-| Filter            | 篩選         |
-| Fit Canvas        | 適應畫布     |
-| Go to             | 前往         |
-| Grid              | 網格         |
-| Group             | 群組         |
-| Guideline         | 參考線       |
-| Guides            | 指南         |
-| Header            | 標題         |
-| Hotkey            | 快捷鍵       |
-| Identify          | 識別         |
-| Image             | 圖片         |
-| Inactive          | 未啟用       |
-| Inspector         | 檢查器       |
-| Intensity         | 強度         |
-| Item              | 項目         |
-| Layout            | 佈局         |
-| Level             | 等級         |
-| Library           | 資源庫       |
-| License           | 授權         |
-| Line              | 線條         |
-| Link              | 關聯         |
-| Live              | 直播         |
-| Log out           | 登出         |
-| Look              | 視圖         |
-| Looping Video     | 循環影片     |
-| Map               | 映射         |
-| Mask              | 遮罩         |
-| Media             | 媒體         |
-| Media Bin         | 媒體箱       |
-| Merge             | 合併         |
-| Message           | 訊息         |
-| Migration         | 遷移         |
-| Name              | 名稱         |
-| New               | 新增         |
-| Note              | 註記         |
-| Object            | 物件         |
-| Offset            | 偏移         |
-| Overrun           | 逾時         |
-| Palette           | 調整器       |
-| Pattern           | 圖案         |
-| Placeholder       | 佔位符       |
-| Playback          | 播放         |
-| Playlist          | 播放清單     |
-| Preferences       | 偏好設定     |
-| Presentation      | 簡報         |
-| Preserve          | 保留         |
-| Preset            | 預設         |
-| PreShow           | 預演         |
-| Producer          | 製作人       |
-| Prop              | 道具         |
-| Publisher         | 發行者       |
-| Reference         | 參考         |
-| Reflow            | 重排         |
-| Remove            | 移除         |
-| Renew             | 續訂         |
-| Replace           | 替換         |
-| Reset             | 重置         |
-| Resize            | 調整大小     |
-| Restore           | 恢復         |
-| Resume            | 繼續         |
-| Rewind            | 倒帶         |
-| Sample            | 範例         |
-| Scale             | 縮放         |
-| Show              | 顯示         |
-| Side              | 邊           |
-| Size              | 大小         |
-| Slide             | 投影片       |
-| Slide Show        | 投影片放映   |
-| Stage             | 舞台         |
-| Text              | 文字         |
-| Text Ticker       | 文字跑馬燈   |
-| Timer             | 計時器       |
-| Transformation    | 變形         |
-| Transition        | 轉換         |
-| Verse             | 節           |
-| View              | 檢視         |
-| Zoom              | 縮放         |
+| 原文詞彙          | 建議翻譯     | 備選翻譯   |
+| ----------------- | ------------ | ---------- |
+| Account           | 帳戶         |            |
+| Action            | 動作         | 操作       |
+| Active            | 啟用/活躍    |            |
+| All               | 全部         |            |
+| Alternate         | 替代         |            |
+| Announcement      | 公告         |            |
+| Arrange           | 排列         |            |
+| Arrangement       | 編排         | 編曲、改編 |
+| Aspect Ratio      | 長寬比       |            |
+| Assignment        | 分配         |            |
+| Audience          | 觀眾         |            |
+| Audio             | 音訊         |            |
+| Audio Track       | 音訊軌道     |            |
+| Auto Advance Time | 自動前進時間 |            |
+| Background Color  | 背景顏色     |            |
+| Behavior          | 行為         |            |
+| Blend             | 混合         |            |
+| Bold              | 粗體         |            |
+| Bound             | 邊界         |            |
+| Break             | 中斷         |            |
+| Build             | 構建         |            |
+| Bundle            | 套件         |            |
+| Capture           | 擷取         |            |
+| Change            | 變更         |            |
+| Character Spacing | 字元間距     |            |
+| Clear             | 清除         |            |
+| Color             | 顏色         |            |
+| Communication     | 通訊         |            |
+| Configuration     | 配置         |            |
+| Convert           | 轉換         |            |
+| Copy              | 拷貝         |            |
+| Corner Pinning    | 邊角定位     |            |
+| Create            | 建立         |            |
+| Cue               | 提示         |            |
+| Description       | 描述         |            |
+| Display Element   | 顯示元素     |            |
+| Document          | 文件         |            |
+| Duplicate         | 複製         |            |
+| Duration          | 持續時間     |            |
+| Easy              | 簡易         | 簡單       |
+| Edge              | 邊緣         |            |
+| Edge Blend        | 邊緣混合     |            |
+| Effect            | 效果         |            |
+| Elapsed time      | 經過時間     |            |
+| Element           | 元素         |            |
+| Event             | 事件         |            |
+| Feathering        | 羽化         |            |
+| Fill              | 填充         |            |
+| Filter            | 篩選         |            |
+| Fit Canvas        | 適應畫布     |            |
+| Go to             | 前往         |            |
+| Grid              | 網格         |            |
+| Group             | 群組         |            |
+| Guideline         | 參考線       |            |
+| Guides            | 指南         |            |
+| Header            | 標題         |            |
+| Hotkey            | 快捷鍵       |            |
+| Identify          | 識別         |            |
+| Image             | 圖片         |            |
+| Inactive          | 未啟用       |            |
+| Inspector         | 檢查器       |            |
+| Intensity         | 強度         |            |
+| Item              | 項目         |            |
+| Layout            | 佈局         |            |
+| Level             | 等級         |            |
+| Library           | 資源庫       |            |
+| License           | 授權         |            |
+| Line              | 線條         |            |
+| Link              | 關聯         |            |
+| Live              | 直播         |            |
+| Log out           | 登出         |            |
+| Look              | 視圖         |            |
+| Looping Video     | 循環影片     |            |
+| Map               | 映射         |            |
+| Mask              | 遮罩         |            |
+| Media             | 媒體         |            |
+| Media Bin         | 媒體箱       |            |
+| Merge             | 合併         |            |
+| Message           | 訊息         |            |
+| Migration         | 遷移         |            |
+| Name              | 名稱         |            |
+| New               | 新增         |            |
+| Note              | 註記         |            |
+| Object            | 物件         |            |
+| Offset            | 偏移         |            |
+| Overrun           | 逾時         |            |
+| Palette           | 調整器       |            |
+| Pattern           | 圖案         |            |
+| Placeholder       | 佔位符       |            |
+| Playback          | 播放         |            |
+| Playlist          | 播放清單     |            |
+| Preferences       | 偏好設定     |            |
+| Presentation      | 簡報         |            |
+| Preserve          | 保留         |            |
+| Preset            | 預設         |            |
+| PreShow           | 預演         |            |
+| Producer          | 製作人       |            |
+| Prop              | 道具         |            |
+| Publisher         | 發行者       |            |
+| Quit              | 退出         |            |
+| Reference         | 參考         |            |
+| Reflow            | 重排         |            |
+| Remove            | 移除         |            |
+| Renew             | 續訂         |            |
+| Replace           | 替換         |            |
+| Reset             | 重置         |            |
+| Resize            | 調整大小     |            |
+| Restore           | 恢復         |            |
+| Resume            | 繼續         |            |
+| Rewind            | 倒帶         |            |
+| Sample            | 範例         |            |
+| Scale             | 縮放         |            |
+| Show              | 顯示         |            |
+| Side              | 邊           |            |
+| Size              | 大小         |            |
+| Slide             | 投影片       |            |
+| Slide Show        | 投影片放映   |            |
+| Stage             | 舞台         |            |
+| Text              | 文字         |            |
+| Text Ticker       | 文字跑馬燈   |            |
+| Timer             | 計時器       |            |
+| Transformation    | 變形         |            |
+| Transition        | 轉換         |            |
+| Verse             | 節           |            |
+| View              | 檢視         |            |
+| Zoom              | 縮放         |            |
 
 <!-- 這裡的「Verse」是聖經經文的分節，非歌曲主歌 -->
 
